@@ -25010,26 +25010,26 @@
     },
     {
       "date": "2026-11-28",
-      "generatedAt": "2026-11-28T17:15:44Z",
+      "generatedAt": "2026-11-28T17:31:02Z",
       "pos": {
-        "total": 1707.0,
-        "count": 7
+        "total": 1737.0,
+        "count": 8
       },
       "regularSales": {
-        "total": 36115.0,
-        "count": 9
+        "total": 37395.0,
+        "count": 10
       },
       "pendingQuotations": {
-        "total": 30730.0,
-        "count": 6
+        "total": 29450.0,
+        "count": 5
       },
       "cash": {
         "total": 4148.0,
         "count": 7
       },
       "transfer": {
-        "total": 33674.0,
-        "count": 9
+        "total": 34984.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -25127,6 +25127,22 @@
               "name": "[70178] Bunk Bed with 2 Plywood",
               "qty": 1.0,
               "total": 2400.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00845",
+          "customer": "Island Greez  I 10",
+          "amount": 1280.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:19",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70091] Shopping Basket Red Large 605 S2",
+              "qty": 8.0,
+              "total": 1280.0
             }
           ]
         },
@@ -25353,6 +25369,22 @@
               "name": "[02105] Essential Oil Lavender 10ml#7",
               "qty": 1.0,
               "total": 35.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000758",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:24",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soft Napkin ARMAAN",
+              "qty": 2.0,
+              "total": 30.0
             }
           ]
         },
