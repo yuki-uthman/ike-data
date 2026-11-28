@@ -25010,7 +25010,7 @@
     },
     {
       "date": "2026-11-28",
-      "generatedAt": "2026-11-28T17:01:14Z",
+      "generatedAt": "2026-11-28T17:15:44Z",
       "pos": {
         "total": 1707.0,
         "count": 7
@@ -25020,8 +25020,8 @@
         "count": 9
       },
       "pendingQuotations": {
-        "total": 29450.0,
-        "count": 5
+        "total": 30730.0,
+        "count": 6
       },
       "cash": {
         "total": 4148.0,
