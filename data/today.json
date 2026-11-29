@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T12:31:02Z",
+  "generatedAt": "2026-11-29T12:45:44Z",
   "cash": {
-    "total": 7082.0,
-    "count": 9
+    "total": 7280.0,
+    "count": 10
   },
   "transfer": {
     "total": 26704.0,
@@ -170,6 +170,32 @@
           "name": "Bagasse Clamshell 6x6\" - bundle (50pcs)",
           "qty": 1.0,
           "total": 215.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00854 (Ike - 000768)",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 198.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:43",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02396] Spoon Small Stainless",
+          "qty": 10.0,
+          "total": 120.0
+        },
+        {
+          "name": "[90046] Flower Pot 20x17cm E250",
+          "qty": 7.0,
+          "total": 42.0
+        },
+        {
+          "name": "[70070] Glass Wiper A63",
+          "qty": 2.0,
+          "total": 36.0
         }
       ]
     },
@@ -348,8 +374,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 9,
-      "total": 7082.0
+      "count": 10,
+      "total": 7280.0
     },
     {
       "name": "Bank Transfer",
@@ -373,7 +399,7 @@
   ],
   "till": {
     "opening": 6695.0,
-    "expectedClosing": 1777.0,
+    "expectedClosing": 1975.0,
     "counted": null,
     "difference": null,
     "closed": false,
