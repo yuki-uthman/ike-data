@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-29T06:01:23Z",
+  "generatedAt": "2026-11-29T06:15:53Z",
   "openCount": 213,
-  "openTotal": 2617800.2,
-  "quotationCount": 135,
-  "quotationTotal": 1618829.75,
-  "orderCount": 78,
-  "orderTotal": 998970.45,
+  "openTotal": 2612935.2,
+  "quotationCount": 136,
+  "quotationTotal": 1619894.75,
+  "orderCount": 77,
+  "orderTotal": 993040.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -576,35 +576,11 @@
     {
       "date": "2026-11-29",
       "count": 3,
-      "outstanding": 10495.0,
-      "total": 10495.0
+      "outstanding": 5630.0,
+      "total": 5630.0
     }
   ],
   "quotations": [
-    {
-      "id": 1070,
-      "ref": "S01074",
-      "kind": "order",
-      "customer": "Fruteria  R-1",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-29",
-      "expires": "2026-12-29",
-      "total": 5930.0,
-      "settled": 0.0,
-      "outstanding": 5930.0,
-      "lines": [
-        {
-          "name": "[2C-BLK-SS-2000-X03] #2C Black Single Side 2000mm x3",
-          "qty": 1.0,
-          "total": 4850.0
-        },
-        {
-          "name": "2C Black Steel Barrier 900mm",
-          "qty": 18.0,
-          "total": 1080.0
-        }
-      ]
-    },
     {
       "id": 1069,
       "ref": "S01073",
@@ -650,6 +626,30 @@
           "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
           "qty": 1.0,
           "total": 885.0
+        }
+      ]
+    },
+    {
+      "id": 1071,
+      "ref": "S01075",
+      "kind": "quotation",
+      "customer": "U&V Mart O-8",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-11-29",
+      "expires": "2026-12-29",
+      "total": 1065.0,
+      "settled": 0.0,
+      "outstanding": 1065.0,
+      "lines": [
+        {
+          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+          "qty": 2.0,
+          "total": 710.0
         }
       ]
     },

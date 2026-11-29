@@ -2,20 +2,41 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T06:01:15Z",
+  "generatedAt": "2026-11-29T06:15:44Z",
   "cash": {
     "total": 142.0,
     "count": 2
   },
   "transfer": {
-    "total": 109.0,
-    "count": 1
+    "total": 6039.0,
+    "count": 2
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00846",
+      "customer": "Fruteria  R-1",
+      "amount": 5930.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:02",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[2C-BLK-SS-2000-X03] #2C Black Single Side 2000mm x3",
+          "qty": 1.0,
+          "total": 4850.0
+        },
+        {
+          "name": "2C Black Steel Barrier 900mm",
+          "qty": 18.0,
+          "total": 1080.0
+        }
+      ]
+    },
     {
       "ref": "Ike - 000760",
       "customer": "Walk-in",
@@ -76,6 +97,12 @@
     }
   ],
   "methodsSeen": [
+    {
+      "name": "Bank",
+      "method": "transfer",
+      "count": 1,
+      "total": 5930.0
+    },
     {
       "name": "Cash",
       "method": "cash",
