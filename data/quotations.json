@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-29T05:31:08Z",
-  "openCount": 212,
-  "openTotal": 2611870.2,
-  "quotationCount": 135,
-  "quotationTotal": 1618829.75,
+  "generatedAt": "2026-11-29T05:45:57Z",
+  "openCount": 213,
+  "openTotal": 2616720.2,
+  "quotationCount": 136,
+  "quotationTotal": 1623679.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -575,12 +575,31 @@
     },
     {
       "date": "2026-11-29",
-      "count": 2,
-      "outstanding": 4565.0,
-      "total": 4565.0
+      "count": 3,
+      "outstanding": 9415.0,
+      "total": 9415.0
     }
   ],
   "quotations": [
+    {
+      "id": 1070,
+      "ref": "S01074",
+      "kind": "quotation",
+      "customer": "Fruteria  R-1",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-11-29",
+      "expires": "2026-12-29",
+      "total": 4850.0,
+      "settled": 0.0,
+      "outstanding": 4850.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-SS-2000-X03] #2C Black Single Side 2000mm x3",
+          "qty": 1.0,
+          "total": 4850.0
+        }
+      ]
+    },
     {
       "id": 1069,
       "ref": "S01073",

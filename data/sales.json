@@ -24798,7 +24798,7 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T05:31:00Z",
+      "generatedAt": "2026-11-29T05:45:48Z",
       "pos": {
         "total": 142.0,
         "count": 2
@@ -24808,8 +24808,8 @@
         "count": 0
       },
       "pendingQuotations": {
-        "total": 4565.0,
-        "count": 2
+        "total": 9415.0,
+        "count": 3
       },
       "cash": {
         "total": 142.0,
@@ -24860,7 +24860,7 @@
           "source": "pos",
           "lines": [
             {
-              "name": "[8368] Aluminium Foil Box 8368 Loose",
+              "name": "[8368-OLD] Aluminium Foil Box 8368 (old)",
               "qty": 2.0,
               "total": 4.0
             }
