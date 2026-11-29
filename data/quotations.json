@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-29T08:31:13Z",
+  "generatedAt": "2026-11-29T08:45:53Z",
   "openCount": 214,
   "openTotal": 2613820.2,
-  "quotationCount": 137,
-  "quotationTotal": 1620779.75,
-  "orderCount": 77,
-  "orderTotal": 993040.45,
+  "quotationCount": 136,
+  "quotationTotal": 1619894.75,
+  "orderCount": 78,
+  "orderTotal": 993925.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -656,7 +656,7 @@
     {
       "id": 1073,
       "ref": "S01077",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Diamond Root",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-29",
