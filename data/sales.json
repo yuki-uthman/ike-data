@@ -24798,10 +24798,10 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T04:31:00Z",
+      "generatedAt": "2026-11-29T04:45:43Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 4.0,
+        "count": 1
       },
       "regularSales": {
         "total": 0,
@@ -24812,8 +24812,8 @@
         "count": 0
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 4.0,
+        "count": 1
       },
       "transfer": {
         "total": 0,
@@ -24823,7 +24823,24 @@
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "Ike - 000759",
+          "customer": "Walk-in",
+          "amount": 4.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "09:43",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[8368] Aluminium Foil Box 8368 Loose",
+              "qty": 2.0,
+              "total": 4.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
@@ -24831,7 +24848,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 6695.0,
-        "expectedClosing": 6695.0,
+        "expectedClosing": 6699.0,
         "counted": null,
         "difference": null,
         "closed": false,
