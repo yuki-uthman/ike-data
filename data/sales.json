@@ -24798,26 +24798,26 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T05:45:48Z",
+      "generatedAt": "2026-11-29T06:01:15Z",
       "pos": {
-        "total": 142.0,
-        "count": 2
+        "total": 251.0,
+        "count": 3
       },
       "regularSales": {
         "total": 0,
         "count": 0
       },
       "pendingQuotations": {
-        "total": 9415.0,
-        "count": 3
+        "total": 4565.0,
+        "count": 2
       },
       "cash": {
         "total": 142.0,
         "count": 2
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 109.0,
+        "count": 1
       },
       "other": {
         "total": 0,
@@ -24847,6 +24847,22 @@
               "name": "[70033] Pot Cleaner Brush Steel Wool Plastic 6 in # 1222",
               "qty": 1.0,
               "total": 15.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000761",
+          "customer": "Walk-in",
+          "amount": 109.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "10:51",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70128] Mop Bucket Plastic 505 #1",
+              "qty": 1.0,
+              "total": 109.0
             }
           ]
         },
