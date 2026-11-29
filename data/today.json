@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T10:01:11Z",
+  "generatedAt": "2026-11-29T10:15:43Z",
   "cash": {
-    "total": 6872.0,
-    "count": 6
+    "total": 6947.0,
+    "count": 7
   },
   "transfer": {
     "total": 8804.0,
@@ -206,6 +206,27 @@
       ]
     },
     {
+      "ref": "Ike - 000765",
+      "customer": "Walk-in",
+      "amount": 75.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "15:07",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Softener Starry New York (Blue) (820 ml)",
+          "qty": 2.0,
+          "total": 60.0
+        },
+        {
+          "name": "[731015129508] Sponge 5pcs WJ631",
+          "qty": 1.0,
+          "total": 15.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000763",
       "customer": "Walk-in",
       "amount": 25.0,
@@ -248,8 +269,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 6,
-      "total": 6872.0
+      "count": 7,
+      "total": 6947.0
     },
     {
       "name": "Bank Transfer",
@@ -273,7 +294,7 @@
   ],
   "till": {
     "opening": 6695.0,
-    "expectedClosing": 1567.0,
+    "expectedClosing": 1642.0,
     "counted": null,
     "difference": null,
     "closed": false,
