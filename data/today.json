@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T17:15:42Z",
+  "generatedAt": "2026-11-29T17:31:02Z",
   "cash": {
-    "total": 7324.0,
-    "count": 11
+    "total": 7354.0,
+    "count": 12
   },
   "transfer": {
     "total": 32462.0,
@@ -379,6 +379,22 @@
       ]
     },
     {
+      "ref": "Ike - 000770",
+      "customer": "Walk-in",
+      "amount": 30.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:20",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Softergent Rosy Pink (700 gr)",
+          "qty": 1.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000763",
       "customer": "Walk-in",
       "amount": 25.0,
@@ -437,8 +453,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 11,
-      "total": 7324.0
+      "count": 12,
+      "total": 7354.0
     },
     {
       "name": "Bank Transfer",
@@ -448,8 +464,8 @@
     }
   ],
   "cashOut": {
-    "total": 12000.0,
-    "count": 1
+    "total": 12020.0,
+    "count": 2
   },
   "cashOutTransactions": [
     {
@@ -458,11 +474,18 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "11:29"
+    },
+    {
+      "reason": "Gate pass--Nagarajn",
+      "amount": 20.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:18"
     }
   ],
   "till": {
     "opening": 6695.0,
-    "expectedClosing": 2019.0,
+    "expectedClosing": 2029.0,
     "counted": null,
     "difference": null,
     "closed": false,
