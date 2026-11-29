@@ -24798,14 +24798,14 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T17:01:17Z",
+      "generatedAt": "2026-11-29T17:15:42Z",
       "pos": {
         "total": 973.0,
         "count": 11
       },
       "regularSales": {
-        "total": 34063.0,
-        "count": 8
+        "total": 38813.0,
+        "count": 9
       },
       "pendingQuotations": {
         "total": 6665.0,
@@ -24816,8 +24816,8 @@
         "count": 11
       },
       "transfer": {
-        "total": 27712.0,
-        "count": 8
+        "total": 32462.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24899,6 +24899,32 @@
               "name": "2C Black Steel Barrier 900mm",
               "qty": 18.0,
               "total": 1080.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00856",
+          "customer": "Sales",
+          "amount": 4750.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:10",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 1.0,
+              "total": 2400.0
+            },
+            {
+              "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+              "qty": 1.0,
+              "total": 1200.0
+            },
+            {
+              "name": "Mattress Foam 1900x900x90mm",
+              "qty": 1.0,
+              "total": 1150.0
             }
           ]
         },
