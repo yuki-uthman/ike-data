@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T12:01:13Z",
+  "generatedAt": "2026-11-29T12:15:43Z",
   "cash": {
-    "total": 6962.0,
-    "count": 8
+    "total": 7082.0,
+    "count": 9
   },
   "transfer": {
     "total": 26704.0,
@@ -221,6 +221,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00853 (Ike - 000767)",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 120.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:05",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[GREENTEA200] Green Tea 200g",
+          "qty": 1.0,
+          "total": 120.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000761",
       "customer": "Walk-in",
       "amount": 109.0,
@@ -332,8 +348,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 8,
-      "total": 6962.0
+      "count": 9,
+      "total": 7082.0
     },
     {
       "name": "Bank Transfer",
@@ -357,7 +373,7 @@
   ],
   "till": {
     "opening": 6695.0,
-    "expectedClosing": 1657.0,
+    "expectedClosing": 1777.0,
     "counted": null,
     "difference": null,
     "closed": false,
