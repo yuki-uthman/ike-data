@@ -24798,14 +24798,14 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T09:42:05Z",
+      "generatedAt": "2026-11-29T09:45:47Z",
       "pos": {
         "total": 521.0,
         "count": 6
       },
       "regularSales": {
-        "total": 14340.0,
-        "count": 4
+        "total": 15155.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 4565.0,
@@ -24816,8 +24816,8 @@
         "count": 6
       },
       "transfer": {
-        "total": 7989.0,
-        "count": 4
+        "total": 8804.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24910,6 +24910,27 @@
               "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
               "qty": 1.0,
               "total": 885.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00850",
+          "customer": "Raya 808",
+          "amount": 815.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:42",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[BC8C] Bagasse Clamshell 8\" [case]",
+              "qty": 1.0,
+              "total": 600.0
+            },
+            {
+              "name": "Bagasse Clamshell 6x6\" - bundle (50pcs)",
+              "qty": 1.0,
+              "total": 215.0
             }
           ]
         },
