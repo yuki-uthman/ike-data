@@ -24798,22 +24798,22 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T06:45:46Z",
+      "generatedAt": "2026-11-29T07:01:14Z",
       "pos": {
-        "total": 251.0,
-        "count": 3
+        "total": 356.0,
+        "count": 5
       },
       "regularSales": {
         "total": 12390.0,
         "count": 2
       },
       "pendingQuotations": {
-        "total": 5630.0,
-        "count": 3
+        "total": 6515.0,
+        "count": 4
       },
       "cash": {
-        "total": 6602.0,
-        "count": 3
+        "total": 6707.0,
+        "count": 5
       },
       "transfer": {
         "total": 6039.0,
@@ -24919,6 +24919,38 @@
           ]
         },
         {
+          "ref": "Ike - 000762",
+          "customer": "Walk-in",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:46",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02070] Flower Pot 33x31cm E360x320",
+              "qty": 4.0,
+              "total": 80.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000763",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:57",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70066] Sponges 3pcs*200pcs#24",
+              "qty": 1.0,
+              "total": 25.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000759",
           "customer": "Walk-in",
           "amount": 4.0,
@@ -24950,7 +24982,7 @@
       ],
       "till": {
         "opening": 6695.0,
-        "expectedClosing": 1297.0,
+        "expectedClosing": 1402.0,
         "counted": null,
         "difference": null,
         "closed": false,
