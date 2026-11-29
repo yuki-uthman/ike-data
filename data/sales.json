@@ -24798,10 +24798,10 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T09:01:15Z",
+      "generatedAt": "2026-11-29T09:15:44Z",
       "pos": {
-        "total": 356.0,
-        "count": 5
+        "total": 521.0,
+        "count": 6
       },
       "regularSales": {
         "total": 14340.0,
@@ -24812,8 +24812,8 @@
         "count": 2
       },
       "cash": {
-        "total": 6707.0,
-        "count": 5
+        "total": 6872.0,
+        "count": 6
       },
       "transfer": {
         "total": 7989.0,
@@ -24910,6 +24910,27 @@
               "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
               "qty": 1.0,
               "total": 885.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000764",
+          "customer": "Walk-in",
+          "amount": 165.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:01",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70059] Dust Pan Dm-044",
+              "qty": 2.0,
+              "total": 100.0
+            },
+            {
+              "name": "[70025] Deck Brush T-5908",
+              "qty": 1.0,
+              "total": 65.0
             }
           ]
         },
@@ -25019,7 +25040,7 @@
       ],
       "till": {
         "opening": 6695.0,
-        "expectedClosing": 1402.0,
+        "expectedClosing": 1567.0,
         "counted": null,
         "difference": null,
         "closed": false,
