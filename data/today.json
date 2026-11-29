@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T16:15:46Z",
+  "generatedAt": "2026-11-29T16:31:01Z",
   "cash": {
     "total": 7324.0,
     "count": 11
   },
   "transfer": {
-    "total": 26704.0,
-    "count": 7
+    "total": 27712.0,
+    "count": 8
   },
   "other": {
     "total": 0,
@@ -133,6 +133,22 @@
           "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
           "qty": 1.0,
           "total": 355.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00855",
+      "customer": "Ga. Maamendhoo School  P-3",
+      "amount": 1008.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:28",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[LG103009-C72] Glass LG-103009 (LG-30) 250ml (Case 72pcs)",
+          "qty": 1.0,
+          "total": 1008.0
         }
       ]
     },
@@ -389,8 +405,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 6,
-      "total": 26595.0
+      "count": 7,
+      "total": 27603.0
     },
     {
       "name": "Cash",

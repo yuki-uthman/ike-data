@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-29T16:16:01Z",
-  "openCount": 213,
-  "openTotal": 2613970.2,
-  "quotationCount": 136,
-  "quotationTotal": 1620929.75,
+  "generatedAt": "2026-11-29T16:31:09Z",
+  "openCount": 212,
+  "openTotal": 2612962.2,
+  "quotationCount": 135,
+  "quotationTotal": 1619921.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -527,9 +527,9 @@
     },
     {
       "date": "2026-11-21",
-      "count": 4,
-      "outstanding": 67710.0,
-      "total": 67710.0
+      "count": 3,
+      "outstanding": 66702.0,
+      "total": 66702.0
     },
     {
       "date": "2026-11-22",
@@ -1019,25 +1019,6 @@
           "name": "[01957] Glass Fin Line 355ML",
           "qty": 12.0,
           "total": 228.0
-        }
-      ]
-    },
-    {
-      "id": 985,
-      "ref": "S00989",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-11-21",
-      "expires": "2026-12-21",
-      "total": 1008.0,
-      "settled": 0.0,
-      "outstanding": 1008.0,
-      "lines": [
-        {
-          "name": "[LG103009-C72] Glass LG-103009 (LG-30) 250ml (Case 72pcs)",
-          "qty": 1.0,
-          "total": 1008.0
         }
       ]
     },
