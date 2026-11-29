@@ -24798,10 +24798,10 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T15:45:45Z",
+      "generatedAt": "2026-11-29T16:01:14Z",
       "pos": {
-        "total": 929.0,
-        "count": 10
+        "total": 973.0,
+        "count": 11
       },
       "regularSales": {
         "total": 33055.0,
@@ -24812,8 +24812,8 @@
         "count": 3
       },
       "cash": {
-        "total": 7280.0,
-        "count": 10
+        "total": 7324.0,
+        "count": 11
       },
       "transfer": {
         "total": 26704.0,
@@ -25124,6 +25124,27 @@
           ]
         },
         {
+          "ref": "Ike - 000769",
+          "customer": "Walk-in",
+          "amount": 44.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:46",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01798] Hair comb Plastic#M86",
+              "qty": 1.0,
+              "total": 29.0
+            },
+            {
+              "name": "[01907] Toilet Brush Plastic #36",
+              "qty": 1.0,
+              "total": 15.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000763",
           "customer": "Walk-in",
           "amount": 25.0,
@@ -25187,7 +25208,7 @@
       ],
       "till": {
         "opening": 6695.0,
-        "expectedClosing": 1975.0,
+        "expectedClosing": 2019.0,
         "counted": null,
         "difference": null,
         "closed": false,
