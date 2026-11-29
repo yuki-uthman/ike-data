@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T11:15:42Z",
+  "generatedAt": "2026-11-29T11:31:01Z",
   "cash": {
     "total": 6947.0,
     "count": 7
   },
   "transfer": {
-    "total": 22004.0,
-    "count": 6
+    "total": 26704.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -91,6 +91,27 @@
           "name": "2C Black Steel Barrier 900mm",
           "qty": 18.0,
           "total": 1080.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00852",
+      "customer": "Sales",
+      "amount": 4700.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:17",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 1.0,
+          "total": 2400.0
+        },
+        {
+          "name": "Mattress Foam 1900x900x90mm",
+          "qty": 2.0,
+          "total": 2300.0
         }
       ]
     },
@@ -289,8 +310,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 5,
-      "total": 21895.0
+      "count": 6,
+      "total": 26595.0
     },
     {
       "name": "Cash",
