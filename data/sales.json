@@ -24798,26 +24798,26 @@
     },
     {
       "date": "2026-11-29",
-      "generatedAt": "2026-11-29T08:45:42Z",
+      "generatedAt": "2026-11-29T09:01:15Z",
       "pos": {
         "total": 356.0,
         "count": 5
       },
       "regularSales": {
-        "total": 12390.0,
-        "count": 2
+        "total": 14340.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 5630.0,
-        "count": 3
+        "total": 4565.0,
+        "count": 2
       },
       "cash": {
         "total": 6707.0,
         "count": 5
       },
       "transfer": {
-        "total": 6039.0,
-        "count": 2
+        "total": 7989.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24873,6 +24873,43 @@
               "name": "2C Black Steel Barrier 900mm",
               "qty": 18.0,
               "total": 1080.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00849",
+          "customer": "U&V Mart O-8",
+          "amount": 1065.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+              "qty": 2.0,
+              "total": 710.0
+            },
+            {
+              "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00848",
+          "customer": "Diamond Root",
+          "amount": 885.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
+              "qty": 1.0,
+              "total": 885.0
             }
           ]
         },
