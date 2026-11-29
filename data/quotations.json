@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-29T11:01:35Z",
-  "openCount": 212,
-  "openTotal": 2611870.2,
-  "quotationCount": 135,
-  "quotationTotal": 1618829.75,
+  "generatedAt": "2026-11-29T11:15:52Z",
+  "openCount": 213,
+  "openTotal": 2616570.2,
+  "quotationCount": 136,
+  "quotationTotal": 1623529.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -575,12 +575,36 @@
     },
     {
       "date": "2026-11-29",
-      "count": 2,
-      "outstanding": 4565.0,
-      "total": 4565.0
+      "count": 3,
+      "outstanding": 9265.0,
+      "total": 9265.0
     }
   ],
   "quotations": [
+    {
+      "id": 1075,
+      "ref": "S01079",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-11-29",
+      "expires": "2026-12-29",
+      "total": 4700.0,
+      "settled": 0.0,
+      "outstanding": 4700.0,
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 1.0,
+          "total": 2400.0
+        },
+        {
+          "name": "Mattress Foam 1900x900x90mm",
+          "qty": 2.0,
+          "total": 2300.0
+        }
+      ]
+    },
     {
       "id": 1069,
       "ref": "S01073",
