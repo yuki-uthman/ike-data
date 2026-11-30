@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-30T08:45:59Z",
-  "openCount": 214,
-  "openTotal": 2618707.2,
-  "quotationCount": 136,
-  "quotationTotal": 1624846.75,
-  "orderCount": 78,
-  "orderTotal": 993860.45,
+  "generatedAt": "2026-11-30T08:59:33Z",
+  "openCount": 212,
+  "openTotal": 2613287.2,
+  "quotationCount": 135,
+  "quotationTotal": 1620246.75,
+  "orderCount": 77,
+  "orderTotal": 993040.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -581,31 +581,12 @@
     },
     {
       "date": "2026-11-30",
-      "count": 3,
-      "outstanding": 8720.0,
-      "total": 8720.0
+      "count": 1,
+      "outstanding": 3300.0,
+      "total": 3300.0
     }
   ],
   "quotations": [
-    {
-      "id": 1086,
-      "ref": "S01090",
-      "kind": "quotation",
-      "customer": "Office Plus Pvt Ltd.",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-30",
-      "expires": "2026-12-30",
-      "total": 4600.0,
-      "settled": 0.0,
-      "outstanding": 4600.0,
-      "lines": [
-        {
-          "name": "[RACK52] 52 Warehouse Rack Blue 2000x600x2000mm",
-          "qty": 2.0,
-          "total": 4600.0
-        }
-      ]
-    },
     {
       "id": 1082,
       "ref": "S01086",
@@ -622,25 +603,6 @@
           "name": "[2C-BLK-SS-2000-X02] #2C Black Single Side 2000mm x2",
           "qty": 1.0,
           "total": 3300.0
-        }
-      ]
-    },
-    {
-      "id": 1085,
-      "ref": "S01089",
-      "kind": "order",
-      "customer": "Downtown View Mart H-3",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-30",
-      "expires": "2026-12-30",
-      "total": 820.0,
-      "settled": 0.0,
-      "outstanding": 820.0,
-      "lines": [
-        {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 2.0,
-          "total": 820.0
         }
       ]
     },
