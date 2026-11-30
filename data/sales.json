@@ -24846,26 +24846,26 @@
     },
     {
       "date": "2026-11-30",
-      "generatedAt": "2026-11-30T11:01:22Z",
+      "generatedAt": "2026-11-30T11:15:48Z",
       "pos": {
-        "total": 209.0,
-        "count": 3
+        "total": 339.0,
+        "count": 4
       },
       "regularSales": {
         "total": 34237.0,
         "count": 10
       },
       "pendingQuotations": {
-        "total": 3300.0,
-        "count": 1
+        "total": 4520.0,
+        "count": 3
       },
       "cash": {
         "total": 7219.0,
         "count": 5
       },
       "transfer": {
-        "total": 27227.0,
-        "count": 8
+        "total": 27357.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -25089,6 +25089,22 @@
               "name": "[02396] Spoon Small Stainless",
               "qty": 2.0,
               "total": 24.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000774",
+          "customer": "Walk-in",
+          "amount": 130.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "16:08",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid White (1 liter)",
+              "qty": 2.0,
+              "total": 130.0
             }
           ]
         },

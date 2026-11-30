@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-30T11:01:35Z",
-  "openCount": 212,
-  "openTotal": 2613287.2,
-  "quotationCount": 135,
-  "quotationTotal": 1620246.75,
+  "generatedAt": "2026-11-30T11:15:57Z",
+  "openCount": 214,
+  "openTotal": 2614507.2,
+  "quotationCount": 137,
+  "quotationTotal": 1621466.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -581,9 +581,9 @@
     },
     {
       "date": "2026-11-30",
-      "count": 1,
-      "outstanding": 3300.0,
-      "total": 3300.0
+      "count": 3,
+      "outstanding": 4520.0,
+      "total": 4520.0
     }
   ],
   "quotations": [
@@ -603,6 +603,44 @@
           "name": "[2C-BLK-SS-2000-X02] #2C Black Single Side 2000mm x2",
           "qty": 1.0,
           "total": 3300.0
+        }
+      ]
+    },
+    {
+      "id": 1089,
+      "ref": "S01093",
+      "kind": "quotation",
+      "customer": "Fathimath Zeena  Tharaha B.Dharavandhoo",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-11-30",
+      "expires": "2026-12-30",
+      "total": 900.0,
+      "settled": 0.0,
+      "outstanding": 900.0,
+      "lines": [
+        {
+          "name": "[79687] Hook Slat with 7 Pegs",
+          "qty": 20.0,
+          "total": 900.0
+        }
+      ]
+    },
+    {
+      "id": 1090,
+      "ref": "S01094",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-11-30",
+      "expires": "2026-12-30",
+      "total": 320.0,
+      "settled": 0.0,
+      "outstanding": 320.0,
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 1.0,
+          "total": 320.0
         }
       ]
     },
