@@ -24846,10 +24846,10 @@
     },
     {
       "date": "2026-11-30",
-      "generatedAt": "2026-11-30T16:45:49Z",
+      "generatedAt": "2026-11-30T17:01:21Z",
       "pos": {
-        "total": 650.0,
-        "count": 9
+        "total": 668.0,
+        "count": 10
       },
       "regularSales": {
         "total": 35037.0,
@@ -24860,8 +24860,8 @@
         "count": 4
       },
       "cash": {
-        "total": 8096.0,
-        "count": 9
+        "total": 8114.0,
+        "count": 10
       },
       "transfer": {
         "total": 27591.0,
@@ -25235,6 +25235,22 @@
           ]
         },
         {
+          "ref": "Ike - 000780",
+          "customer": "Walk-in",
+          "amount": 18.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:00",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70065] Sponges 5pcs YQE07",
+              "qty": 1.0,
+              "total": 18.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000779",
           "customer": "Walk-in",
           "amount": 18.0,
@@ -25305,7 +25321,7 @@
       ],
       "till": {
         "opening": 2029.0,
-        "expectedClosing": 10075.0,
+        "expectedClosing": 10093.0,
         "counted": null,
         "difference": null,
         "closed": false,
