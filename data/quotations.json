@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-11-30T17:15:54Z",
-  "openCount": 216,
-  "openTotal": 2635982.2,
-  "quotationCount": 139,
-  "quotationTotal": 1642941.75,
+  "generatedAt": "2026-11-30T17:31:17Z",
+  "openCount": 215,
+  "openTotal": 2629507.2,
+  "quotationCount": 138,
+  "quotationTotal": 1636466.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -581,9 +581,9 @@
     },
     {
       "date": "2026-11-30",
-      "count": 5,
-      "outstanding": 25995.0,
-      "total": 25995.0
+      "count": 4,
+      "outstanding": 19520.0,
+      "total": 19520.0
     }
   ],
   "quotations": [
@@ -613,30 +613,6 @@
           "name": "[70216] RD8 Price Border Strip White 900mm (875)",
           "qty": 40.0,
           "total": 1000.0
-        }
-      ]
-    },
-    {
-      "id": 1094,
-      "ref": "S01098",
-      "kind": "quotation",
-      "customer": "Family Two Mart M-8",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-30",
-      "expires": "2026-12-30",
-      "total": 6475.0,
-      "settled": 0.0,
-      "outstanding": 6475.0,
-      "lines": [
-        {
-          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
-          "qty": 5.0,
-          "total": 4425.0
-        },
-        {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 5.0,
-          "total": 2050.0
         }
       ]
     },
