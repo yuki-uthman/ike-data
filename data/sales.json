@@ -24846,26 +24846,26 @@
     },
     {
       "date": "2026-11-30",
-      "generatedAt": "2026-11-30T04:45:44Z",
+      "generatedAt": "2026-11-30T05:01:17Z",
       "pos": {
         "total": 162.0,
         "count": 1
       },
       "regularSales": {
-        "total": 6760.0,
-        "count": 1
+        "total": 7810.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 6922.0,
-        "count": 2
+        "total": 7172.0,
+        "count": 3
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 800.0,
+        "count": 1
       },
       "other": {
         "total": 0,
@@ -24909,6 +24909,38 @@
           ]
         },
         {
+          "ref": "INV/2026/00859",
+          "customer": "Sales",
+          "amount": 800.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:56",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[01818] Rain Coat Polyester#5",
+              "qty": 1.0,
+              "total": 800.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00858",
+          "customer": "Bluebell Solutions Pvt Ltd",
+          "amount": 250.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "09:51",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Paper Plate 9'' 100pcs Bundle",
+              "qty": 5.0,
+              "total": 250.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000771",
           "customer": "Walk-in",
           "amount": 162.0,
@@ -24937,7 +24969,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2029.0,
-        "expectedClosing": 8951.0,
+        "expectedClosing": 9201.0,
         "counted": null,
         "difference": null,
         "closed": false,
