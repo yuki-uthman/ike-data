@@ -24846,22 +24846,22 @@
     },
     {
       "date": "2026-11-30",
-      "generatedAt": "2026-11-30T17:01:21Z",
+      "generatedAt": "2026-11-30T17:15:46Z",
       "pos": {
         "total": 668.0,
         "count": 10
       },
       "regularSales": {
-        "total": 35037.0,
-        "count": 11
+        "total": 36262.0,
+        "count": 12
       },
       "pendingQuotations": {
-        "total": 19520.0,
-        "count": 4
+        "total": 25995.0,
+        "count": 5
       },
       "cash": {
-        "total": 8114.0,
-        "count": 10
+        "total": 9339.0,
+        "count": 11
       },
       "transfer": {
         "total": 27591.0,
@@ -25004,6 +25004,27 @@
               "name": "[6251136019358] Pomegranate Sauce 4kg Durra",
               "qty": 1.0,
               "total": 1200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00868",
+          "customer": "Ahmed Mamun",
+          "amount": 1225.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:06",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70182] Gas Burner ( High Pressure )",
+              "qty": 1.0,
+              "total": 800.0
+            },
+            {
+              "name": "Gas Burner Table",
+              "qty": 1.0,
+              "total": 425.0
             }
           ]
         },
@@ -25321,7 +25342,7 @@
       ],
       "till": {
         "opening": 2029.0,
-        "expectedClosing": 10093.0,
+        "expectedClosing": 11318.0,
         "counted": null,
         "difference": null,
         "closed": false,
