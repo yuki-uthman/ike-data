@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T15:01:18Z",
+  "generatedAt": "2026-12-01T15:15:59Z",
   "cash": {
     "total": 4225.0,
     "count": 5
@@ -249,13 +249,21 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 8000.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Owners Drawing--Rashad boss",
+      "amount": 8000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:16"
+    }
+  ],
   "till": {
     "opening": 11318.0,
-    "expectedClosing": 15543.0,
+    "expectedClosing": 7543.0,
     "counted": null,
     "difference": null,
     "closed": false,
