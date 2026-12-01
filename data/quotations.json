@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-01T05:45:55Z",
-  "openCount": 216,
-  "openTotal": 2631827.2,
-  "quotationCount": 139,
-  "quotationTotal": 1638786.75,
+  "generatedAt": "2026-12-01T06:01:26Z",
+  "openCount": 215,
+  "openTotal": 2629507.2,
+  "quotationCount": 138,
+  "quotationTotal": 1636466.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -587,46 +587,12 @@
     },
     {
       "date": "2026-12-01",
-      "count": 1,
-      "outstanding": 2320.0,
-      "total": 2320.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1095,
-      "ref": "S01099",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-01",
-      "expires": "2026-12-31",
-      "total": 2320.0,
-      "settled": 0.0,
-      "outstanding": 2320.0,
-      "lines": [
-        {
-          "name": "[90037] Milkshake Powder Blueberry",
-          "qty": 4.0,
-          "total": 880.0
-        },
-        {
-          "name": "[90051] Milkshake Powder Hazelnut Chocolate",
-          "qty": 2.0,
-          "total": 440.0
-        },
-        {
-          "name": "[3039] Mix-Lah Iced Tea Premix Peach Tea",
-          "qty": 2.0,
-          "total": 500.0
-        },
-        {
-          "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
-          "qty": 2.0,
-          "total": 500.0
-        }
-      ]
-    },
     {
       "id": 1092,
       "ref": "S01096",
