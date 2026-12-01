@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-01T09:16:02Z",
-  "openCount": 215,
-  "openTotal": 2630307.2,
-  "quotationCount": 138,
-  "quotationTotal": 1637266.75,
+  "generatedAt": "2026-12-01T09:31:18Z",
+  "openCount": 214,
+  "openTotal": 2627007.2,
+  "quotationCount": 137,
+  "quotationTotal": 1633966.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -581,9 +581,9 @@
     },
     {
       "date": "2026-11-30",
-      "count": 4,
-      "outstanding": 19520.0,
-      "total": 19520.0
+      "count": 3,
+      "outstanding": 16220.0,
+      "total": 16220.0
     },
     {
       "date": "2026-12-01",
@@ -619,25 +619,6 @@
           "name": "[70216] RD8 Price Border Strip White 900mm (875)",
           "qty": 40.0,
           "total": 1000.0
-        }
-      ]
-    },
-    {
-      "id": 1082,
-      "ref": "S01086",
-      "kind": "quotation",
-      "customer": "Sandun",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-30",
-      "expires": "2026-12-30",
-      "total": 3300.0,
-      "settled": 0.0,
-      "outstanding": 3300.0,
-      "lines": [
-        {
-          "name": "[2C-BLK-SS-2000-X02] #2C Black Single Side 2000mm x2",
-          "qty": 1.0,
-          "total": 3300.0
         }
       ]
     },
