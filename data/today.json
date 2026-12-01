@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T15:15:59Z",
+  "generatedAt": "2026-12-01T15:31:06Z",
   "cash": {
     "total": 4225.0,
     "count": 5
   },
   "transfer": {
-    "total": 13032.0,
-    "count": 6
+    "total": 13182.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -154,6 +154,27 @@
       ]
     },
     {
+      "ref": "Ike - 000787",
+      "customer": "Walk-in",
+      "amount": 150.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "20:26",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "PET Lid 90 Dome Lid",
+          "qty": 50.0,
+          "total": 75.0
+        },
+        {
+          "name": "PET Cup 90U - 12oz",
+          "qty": 50.0,
+          "total": 75.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000782",
       "customer": "Walk-in",
       "amount": 70.0,
@@ -244,13 +265,13 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 3,
-      "total": 312.0
+      "count": 4,
+      "total": 462.0
     }
   ],
   "cashOut": {
-    "total": 8000.0,
-    "count": 1
+    "total": 9912.0,
+    "count": 6
   },
   "cashOutTransactions": [
     {
@@ -259,11 +280,46 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "20:16"
+    },
+    {
+      "reason": "Rashad boss said to give  \u00b7 *(Felivaru steak in olive oil 180x12) 2 case*(Bill received 506/-)*",
+      "amount": 1012.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:23"
+    },
+    {
+      "reason": "Diesel -- Nagarajan",
+      "amount": 495.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:19"
+    },
+    {
+      "reason": "Diesel--Nagarajn",
+      "amount": 190.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:18"
+    },
+    {
+      "reason": "Huilevinas pad lock 2NOS",
+      "amount": 190.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:17"
+    },
+    {
+      "reason": "Gate pass--Nagarajan",
+      "amount": 25.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:16"
     }
   ],
   "till": {
     "opening": 11318.0,
-    "expectedClosing": 7543.0,
+    "expectedClosing": 5631.0,
     "counted": null,
     "difference": null,
     "closed": false,
