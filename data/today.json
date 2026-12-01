@@ -2,20 +2,46 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T16:31:09Z",
+  "generatedAt": "2026-12-01T16:45:48Z",
   "cash": {
-    "total": 4225.0,
-    "count": 5
+    "total": 4232.0,
+    "count": 6
   },
   "transfer": {
-    "total": 13182.0,
-    "count": 7
+    "total": 28182.0,
+    "count": 8
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00875",
+      "customer": "Ts Mart",
+      "amount": 15000.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:45",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RD8-WHT-DSP-1950-X03] #RD8 White Double Side Perforated 1950mm x3",
+          "qty": 1.0,
+          "total": 10100.0
+        },
+        {
+          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+          "qty": 2.0,
+          "total": 3900.0
+        },
+        {
+          "name": "[70216] RD8 Price Border Strip White 900mm (875)",
+          "qty": 40.0,
+          "total": 1000.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/00874",
       "customer": "Sales",
@@ -247,20 +273,36 @@
           "total": 15.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000788",
+      "customer": "Walk-in",
+      "amount": 7.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:42",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[X0001] Damaged Aluminum Foil Container",
+          "qty": 7.0,
+          "total": 7.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 12720.0
+      "count": 4,
+      "total": 27720.0
     },
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 4225.0
+      "count": 6,
+      "total": 4232.0
     },
     {
       "name": "Bank Transfer",
@@ -319,7 +361,7 @@
   ],
   "till": {
     "opening": 11318.0,
-    "expectedClosing": 5821.0,
+    "expectedClosing": 5828.0,
     "counted": null,
     "difference": null,
     "closed": false,
