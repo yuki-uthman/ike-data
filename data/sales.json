@@ -25195,14 +25195,14 @@
     },
     {
       "date": "2026-12-01",
-      "generatedAt": "2026-12-01T06:15:43Z",
+      "generatedAt": "2026-12-01T06:31:04Z",
       "pos": {
         "total": 70.0,
         "count": 1
       },
       "regularSales": {
-        "total": 2540.0,
-        "count": 2
+        "total": 3740.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 0.0,
@@ -25213,8 +25213,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 2320.0,
-        "count": 1
+        "total": 3520.0,
+        "count": 2
       },
       "other": {
         "total": 0,
@@ -25249,6 +25249,22 @@
               "name": "[90051] Milkshake Powder Hazelnut Chocolate",
               "qty": 2.0,
               "total": 440.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00872",
+          "customer": "Sales",
+          "amount": 1200.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:21",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[33379] Bracket For Slotted Bar 12\"",
+              "qty": 30.0,
+              "total": 1200.0
             }
           ]
         },
