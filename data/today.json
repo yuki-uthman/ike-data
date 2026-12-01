@@ -2,20 +2,36 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T11:31:06Z",
+  "generatedAt": "2026-12-01T11:45:46Z",
   "cash": {
-    "total": 3760.0,
-    "count": 3
+    "total": 4160.0,
+    "count": 4
   },
   "transfer": {
-    "total": 3760.0,
-    "count": 3
+    "total": 12960.0,
+    "count": 4
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00874",
+      "customer": "Sales",
+      "amount": 9200.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:39",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 4.0,
+          "total": 9600.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/00873",
       "customer": "Sandun",
@@ -90,6 +106,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00874",
+      "customer": "Sales",
+      "amount": 400.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:39",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 4.0,
+          "total": 9600.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000783",
       "customer": "Walk-in",
       "amount": 240.0,
@@ -140,16 +172,16 @@
   ],
   "methodsSeen": [
     {
-      "name": "Cash",
-      "method": "cash",
-      "count": 3,
-      "total": 3760.0
-    },
-    {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 3520.0
+      "count": 3,
+      "total": 12720.0
+    },
+    {
+      "name": "Cash",
+      "method": "cash",
+      "count": 4,
+      "total": 4160.0
     },
     {
       "name": "Bank Transfer",
@@ -165,7 +197,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 11318.0,
-    "expectedClosing": 15078.0,
+    "expectedClosing": 15478.0,
     "counted": null,
     "difference": null,
     "closed": false,
