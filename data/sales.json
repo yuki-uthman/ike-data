@@ -25195,10 +25195,10 @@
     },
     {
       "date": "2026-12-01",
-      "generatedAt": "2026-12-01T12:15:51Z",
+      "generatedAt": "2026-12-01T12:31:06Z",
       "pos": {
-        "total": 417.0,
-        "count": 4
+        "total": 447.0,
+        "count": 5
       },
       "regularSales": {
         "total": 16810.0,
@@ -25213,8 +25213,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 13002.0,
-        "count": 5
+        "total": 13032.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -25408,6 +25408,27 @@
               "name": "[70065] Sponges 5pcs YQE07",
               "qty": 1.0,
               "total": 18.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000786",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:21",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soft Napkin ARMAAN",
+              "qty": 1.0,
+              "total": 15.0
+            },
+            {
+              "name": "[09041] Towel 042-02 30*40cm",
+              "qty": 1.0,
+              "total": 15.0
             }
           ]
         }
