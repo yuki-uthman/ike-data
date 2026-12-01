@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-01T17:46:05Z",
+  "generatedAt": "2026-12-01T18:01:26Z",
   "openCount": 213,
-  "openTotal": 2612007.2,
+  "openTotal": 2609337.2,
   "quotationCount": 136,
-  "quotationTotal": 1618966.75,
+  "quotationTotal": 1616296.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -516,8 +516,8 @@
     {
       "date": "2026-11-19",
       "count": 3,
-      "outstanding": 28258.0,
-      "total": 28258.0
+      "outstanding": 25588.0,
+      "total": 25588.0
     },
     {
       "date": "2026-11-20",
@@ -1114,9 +1114,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-19",
       "expires": "2026-12-19",
-      "total": 25710.0,
+      "total": 23040.0,
       "settled": 0.0,
-      "outstanding": 25710.0,
+      "outstanding": 23040.0,
       "lines": [
         {
           "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
@@ -1124,14 +1124,9 @@
           "total": 460.0
         },
         {
-          "name": "Salad Bowl 750ml - Case (300pcs)",
-          "qty": 3.0,
-          "total": 2070.0
-        },
-        {
           "name": "Salad Bowl Lid - Case (300pcs)",
-          "qty": 6.0,
-          "total": 1200.0
+          "qty": 3.0,
+          "total": 600.0
         },
         {
           "name": "Paper Straw Wrapped 8mm - case (3000pcs)",
