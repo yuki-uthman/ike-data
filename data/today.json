@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T11:45:46Z",
+  "generatedAt": "2026-12-01T12:01:18Z",
   "cash": {
-    "total": 4160.0,
-    "count": 4
+    "total": 4225.0,
+    "count": 5
   },
   "transfer": {
-    "total": 12960.0,
-    "count": 4
+    "total": 13002.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -168,6 +168,43 @@
           "total": 70.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000784",
+      "customer": "Walk-in",
+      "amount": 65.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:53",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White (1 liter)",
+          "qty": 1.0,
+          "total": 65.0
+        }
+      ]
+    },
+    {
+      "ref": "Ike - 000785",
+      "customer": "Walk-in",
+      "amount": 42.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "16:54",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02254] Steel Wool 2pcs",
+          "qty": 2.0,
+          "total": 24.0
+        },
+        {
+          "name": "[70065] Sponges 5pcs YQE07",
+          "qty": 1.0,
+          "total": 18.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -180,14 +217,14 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 4,
-      "total": 4160.0
+      "count": 5,
+      "total": 4225.0
     },
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 1,
-      "total": 240.0
+      "count": 2,
+      "total": 282.0
     }
   ],
   "cashOut": {
@@ -197,7 +234,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 11318.0,
-    "expectedClosing": 15478.0,
+    "expectedClosing": 15543.0,
     "counted": null,
     "difference": null,
     "closed": false,
