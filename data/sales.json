@@ -25195,10 +25195,10 @@
     },
     {
       "date": "2026-12-01",
-      "generatedAt": "2026-12-01T09:45:46Z",
+      "generatedAt": "2026-12-01T10:01:18Z",
       "pos": {
-        "total": 70.0,
-        "count": 1
+        "total": 310.0,
+        "count": 2
       },
       "regularSales": {
         "total": 7210.0,
@@ -25213,8 +25213,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 3520.0,
-        "count": 2
+        "total": 3760.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -25291,6 +25291,22 @@
               "name": "[33379] Bracket For Slotted Bar 12\"",
               "qty": 30.0,
               "total": 1200.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000783",
+          "customer": "Walk-in",
+          "amount": 240.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:55",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70146] Hook Slat 12\"",
+              "qty": 15.0,
+              "total": 240.0
             }
           ]
         },
