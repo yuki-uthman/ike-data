@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-01T08:45:57Z",
+  "generatedAt": "2026-12-01T09:01:32Z",
   "openCount": 215,
-  "openTotal": 2629507.2,
+  "openTotal": 2630307.2,
   "quotationCount": 138,
-  "quotationTotal": 1636466.75,
+  "quotationTotal": 1637266.75,
   "orderCount": 77,
   "orderTotal": 993040.45,
   "days": [
@@ -516,8 +516,8 @@
     {
       "date": "2026-11-19",
       "count": 3,
-      "outstanding": 27458.0,
-      "total": 27458.0
+      "outstanding": 28258.0,
+      "total": 28258.0
     },
     {
       "date": "2026-11-20",
@@ -1162,9 +1162,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-19",
       "expires": "2026-12-19",
-      "total": 24910.0,
+      "total": 25710.0,
       "settled": 0.0,
-      "outstanding": 24910.0,
+      "outstanding": 25710.0,
       "lines": [
         {
           "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
@@ -1217,9 +1217,14 @@
           "total": 1770.0
         },
         {
-          "name": "[8342C] Aluminium Foil Box 8342 [case]",
+          "name": "PET Cup 90U - 12oz (Case 1000pcs)",
           "qty": 1.0,
-          "total": 1900.0
+          "total": 2200.0
+        },
+        {
+          "name": "PET Lid 90 Dome Lid (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 500.0
         }
       ]
     },
