@@ -25027,14 +25027,14 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T09:31:12Z",
+      "generatedAt": "2026-12-02T09:45:47Z",
       "pos": {
         "total": 1269.0,
         "count": 6
       },
       "regularSales": {
-        "total": 10139.0,
-        "count": 6
+        "total": 20719.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 1470.0,
@@ -25045,14 +25045,35 @@
         "count": 6
       },
       "transfer": {
-        "total": 10139.0,
-        "count": 6
+        "total": 20719.0,
+        "count": 7
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00882",
+          "customer": "B. Maalhos / F-9 Sappe",
+          "amount": 10580.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:34",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 2.0,
+              "total": 5780.0
+            },
+            {
+              "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+              "qty": 4.0,
+              "total": 4800.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00877",
           "customer": "Zilaal Mart R-1",
