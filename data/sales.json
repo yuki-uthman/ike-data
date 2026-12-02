@@ -25027,10 +25027,10 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T09:15:50Z",
+      "generatedAt": "2026-12-02T09:31:12Z",
       "pos": {
-        "total": 1149.0,
-        "count": 5
+        "total": 1269.0,
+        "count": 6
       },
       "regularSales": {
         "total": 10139.0,
@@ -25041,8 +25041,8 @@
         "count": 1
       },
       "cash": {
-        "total": 1149.0,
-        "count": 5
+        "total": 1269.0,
+        "count": 6
       },
       "transfer": {
         "total": 10139.0,
@@ -25297,6 +25297,22 @@
           ]
         },
         {
+          "ref": "Ike - 000794",
+          "customer": "Walk-in",
+          "amount": 120.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:20",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
+              "qty": 2.0,
+              "total": 120.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000789",
           "customer": "Walk-in",
           "amount": 49.0,
@@ -25352,7 +25368,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1828.0,
-        "expectedClosing": 2977.0,
+        "expectedClosing": 3097.0,
         "counted": null,
         "difference": null,
         "closed": false,
