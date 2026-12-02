@@ -25027,10 +25027,10 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T16:01:21Z",
+      "generatedAt": "2026-12-02T16:15:46Z",
       "pos": {
-        "total": 1552.0,
-        "count": 10
+        "total": 1577.0,
+        "count": 11
       },
       "regularSales": {
         "total": 23594.0,
@@ -25045,8 +25045,8 @@
         "count": 10
       },
       "transfer": {
-        "total": 22338.0,
-        "count": 10
+        "total": 22363.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -25504,6 +25504,22 @@
               "name": "[02133] Glass Container 01599 Loose Pcs 400 Ml",
               "qty": 1.0,
               "total": 35.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000799",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "21:12",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[6291101711597] Gloves PE Large hotpack",
+              "qty": 1.0,
+              "total": 25.0
             }
           ]
         },

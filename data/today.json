@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T16:01:21Z",
+  "generatedAt": "2026-12-02T16:15:46Z",
   "cash": {
     "total": 2808.0,
     "count": 10
   },
   "transfer": {
-    "total": 22338.0,
-    "count": 10
+    "total": 22363.0,
+    "count": 11
   },
   "other": {
     "total": 0,
@@ -471,6 +471,22 @@
       ]
     },
     {
+      "ref": "Ike - 000799",
+      "customer": "Walk-in",
+      "amount": 25.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "21:12",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[6291101711597] Gloves PE Large hotpack",
+          "qty": 1.0,
+          "total": 25.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000790",
       "customer": "Walk-in",
       "amount": 25.0,
@@ -503,8 +519,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 1,
-      "total": 49.0
+      "count": 2,
+      "total": 74.0
     }
   ],
   "cashOut": {
