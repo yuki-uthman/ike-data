@@ -25027,10 +25027,10 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T15:31:06Z",
+      "generatedAt": "2026-12-02T15:45:51Z",
       "pos": {
-        "total": 1448.0,
-        "count": 8
+        "total": 1483.0,
+        "count": 9
       },
       "regularSales": {
         "total": 23594.0,
@@ -25041,8 +25041,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2704.0,
-        "count": 8
+        "total": 2739.0,
+        "count": 9
       },
       "transfer": {
         "total": 22338.0,
@@ -25466,6 +25466,22 @@
           ]
         },
         {
+          "ref": "Ike - 000797",
+          "customer": "Walk-in",
+          "amount": 35.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:43",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02133] Glass Container 01599 Loose Pcs 400 Ml",
+              "qty": 1.0,
+              "total": 35.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000790",
           "customer": "Walk-in",
           "amount": 25.0,
@@ -25483,13 +25499,35 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 315.0,
+        "count": 3
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Shopping bags XXL 2 Bundles--Jafar",
+          "amount": 270.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:34"
+        },
+        {
+          "reason": "Nurata watch battery 2025 (for rashad boss car)--Nagarajn",
+          "amount": 35.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:35"
+        },
+        {
+          "reason": "Gate pass--Nagarajan",
+          "amount": 10.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:35"
+        }
+      ],
       "till": {
         "opening": 1828.0,
-        "expectedClosing": 4532.0,
+        "expectedClosing": 4252.0,
         "counted": null,
         "difference": null,
         "closed": false,
