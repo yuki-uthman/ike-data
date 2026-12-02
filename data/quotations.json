@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-02T05:31:07Z",
-  "openCount": 214,
-  "openTotal": 2610346.2,
-  "quotationCount": 136,
-  "quotationTotal": 1597765.75,
+  "generatedAt": "2026-12-02T05:45:53Z",
+  "openCount": 213,
+  "openTotal": 2606376.2,
+  "quotationCount": 135,
+  "quotationTotal": 1593795.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -575,9 +575,9 @@
     },
     {
       "date": "2026-11-29",
-      "count": 3,
-      "outstanding": 7485.0,
-      "total": 7485.0
+      "count": 2,
+      "outstanding": 4990.0,
+      "total": 4990.0
     },
     {
       "date": "2026-11-30",
@@ -594,8 +594,8 @@
     {
       "date": "2026-12-02",
       "count": 2,
-      "outstanding": 23229.0,
-      "total": 26729.0
+      "outstanding": 21754.0,
+      "total": 25254.0
     }
   ],
   "quotations": [
@@ -676,9 +676,9 @@
       "salesperson": "Ike.Retail.Sales@Gmail.Com",
       "date": "2026-12-02",
       "expires": "2027-01-01",
-      "total": 3689.0,
+      "total": 2214.0,
       "settled": 0.0,
-      "outstanding": 3689.0,
+      "outstanding": 2214.0,
       "lines": [
         {
           "name": "[70182] Gas Burner ( High Pressure )",
@@ -701,14 +701,14 @@
           "total": 75.0
         },
         {
-          "name": "[2140BLACK] Chair DIAMOND STYLE - BLACK #2140",
-          "qty": 6.0,
-          "total": 1770.0
-        },
-        {
           "name": "[70021] Dish Drying Rack Plastic 515x230x150mm #238",
           "qty": 1.0,
           "total": 259.0
+        },
+        {
+          "name": "[2140WHITE] Chair DIAMOND STYLE - White #2140",
+          "qty": 1.0,
+          "total": 295.0
         }
       ]
     },
@@ -766,45 +766,6 @@
           "name": "[8389C] Aluminium Foil Box 8389 [case]",
           "qty": 1.0,
           "total": 2890.0
-        }
-      ]
-    },
-    {
-      "id": 1068,
-      "ref": "S01072",
-      "kind": "quotation",
-      "customer": "Green Island Taste  I-02",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-29",
-      "expires": "2026-12-29",
-      "total": 2495.0,
-      "settled": 0.0,
-      "outstanding": 2495.0,
-      "lines": [
-        {
-          "name": "Salad Bowl 500ml (Case 300pcs)",
-          "qty": 1.0,
-          "total": 590.0
-        },
-        {
-          "name": "Salad Bowl Lid (Case 300pcs)",
-          "qty": 1.0,
-          "total": 200.0
-        },
-        {
-          "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
-          "qty": 1.0,
-          "total": 885.0
-        },
-        {
-          "name": "[01010] Paper Straw 8mm",
-          "qty": 600.0,
-          "total": 390.0
-        },
-        {
-          "name": "Bagasse Clamshell 6x6\" - bundle (50pcs)",
-          "qty": 2.0,
-          "total": 430.0
         }
       ]
     },
