@@ -25027,10 +25027,10 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T06:01:13Z",
+      "generatedAt": "2026-12-02T06:15:43Z",
       "pos": {
-        "total": 209.0,
-        "count": 3
+        "total": 249.0,
+        "count": 4
       },
       "regularSales": {
         "total": 9009.0,
@@ -25041,8 +25041,8 @@
         "count": 0
       },
       "cash": {
-        "total": 209.0,
-        "count": 3
+        "total": 249.0,
+        "count": 4
       },
       "transfer": {
         "total": 9009.0,
@@ -25250,6 +25250,22 @@
           ]
         },
         {
+          "ref": "Ike - 000792",
+          "customer": "Walk-in",
+          "amount": 40.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:12",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02070] Flower Pot 33x31cm E360x320",
+              "qty": 2.0,
+              "total": 40.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000790",
           "customer": "Walk-in",
           "amount": 25.0,
@@ -25273,7 +25289,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1828.0,
-        "expectedClosing": 2037.0,
+        "expectedClosing": 2077.0,
         "counted": null,
         "difference": null,
         "closed": false,
