@@ -25027,26 +25027,26 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T09:45:47Z",
+      "generatedAt": "2026-12-02T10:01:19Z",
       "pos": {
-        "total": 1269.0,
-        "count": 6
+        "total": 1318.0,
+        "count": 7
       },
       "regularSales": {
         "total": 20719.0,
         "count": 7
       },
       "pendingQuotations": {
-        "total": 1470.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 1269.0,
         "count": 6
       },
       "transfer": {
-        "total": 20719.0,
-        "count": 7
+        "total": 20768.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -25330,6 +25330,22 @@
               "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
               "qty": 2.0,
               "total": 120.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000795",
+          "customer": "Walk-in",
+          "amount": 49.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:46",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70132] Hook Adhesive 2 In 1 #2878",
+              "qty": 1.0,
+              "total": 49.0
             }
           ]
         },

@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-02T09:46:01Z",
+  "generatedAt": "2026-12-02T10:01:30Z",
   "openCount": 213,
   "openTotal": 2605632.2,
-  "quotationCount": 135,
-  "quotationTotal": 1593051.75,
-  "orderCount": 78,
-  "orderTotal": 1012580.45,
+  "quotationCount": 134,
+  "quotationTotal": 1591581.75,
+  "orderCount": 79,
+  "orderTotal": 1014050.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -671,7 +671,7 @@
     {
       "id": 1106,
       "ref": "S01110",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Snap Buy",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-02",
