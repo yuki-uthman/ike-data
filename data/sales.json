@@ -25027,7 +25027,7 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T17:31:06Z",
+      "generatedAt": "2026-12-02T17:45:49Z",
       "pos": {
         "total": 1595.0,
         "count": 12
@@ -25557,10 +25557,17 @@
         }
       ],
       "cashOut": {
-        "total": 315.0,
-        "count": 3
+        "total": 2815.0,
+        "count": 4
       },
       "cashOutTransactions": [
+        {
+          "reason": "Owners drawing--Fathu mam.",
+          "amount": 2500.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:33"
+        },
         {
           "reason": "Shopping bags XXL 2 Bundles--Jafar",
           "amount": 270.0,
@@ -25585,7 +25592,7 @@
       ],
       "till": {
         "opening": 1828.0,
-        "expectedClosing": 4339.0,
+        "expectedClosing": 1839.0,
         "counted": null,
         "difference": null,
         "closed": false,
