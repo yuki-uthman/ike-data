@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:45:55Z",
+  "generatedAt": "2026-12-02T12:01:17Z",
   "cash": {
     "total": 1269.0,
     "count": 6
   },
   "transfer": {
-    "total": 22238.0,
-    "count": 9
+    "total": 22338.0,
+    "count": 10
   },
   "other": {
     "total": 0,
@@ -313,6 +313,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00884",
+      "customer": "Auguste Maldives",
+      "amount": 100.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:58",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 10.0,
+          "total": 100.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000795",
       "customer": "Walk-in",
       "amount": 49.0,
@@ -381,8 +397,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 8,
-      "total": 22189.0
+      "count": 9,
+      "total": 22289.0
     },
     {
       "name": "Cash",
