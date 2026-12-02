@@ -25027,14 +25027,14 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T06:15:43Z",
+      "generatedAt": "2026-12-02T06:31:02Z",
       "pos": {
         "total": 249.0,
         "count": 4
       },
       "regularSales": {
-        "total": 9009.0,
-        "count": 4
+        "total": 9639.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 0,
@@ -25045,8 +25045,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 9009.0,
-        "count": 4
+        "total": 9639.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -25209,6 +25209,32 @@
               "name": "[70146] Hook Slat 12\"",
               "qty": 50.0,
               "total": 800.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00880",
+          "customer": "Blooms Supplies",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:17",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90037] Milkshake Powder Blueberry",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[90043] Milkshake Powder Butterscotch",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[90035] Milkshake Powder Strawberry",
+              "qty": 1.0,
+              "total": 210.0
             }
           ]
         },
