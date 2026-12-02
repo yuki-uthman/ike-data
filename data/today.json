@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T15:01:20Z",
+  "generatedAt": "2026-12-02T15:15:48Z",
   "cash": {
-    "total": 2574.0,
-    "count": 7
+    "total": 2704.0,
+    "count": 8
   },
   "transfer": {
     "total": 22338.0,
@@ -323,6 +323,32 @@
       ]
     },
     {
+      "ref": "Ike - 000796",
+      "customer": "Walk-in",
+      "amount": 130.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:14",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White (1 liter)",
+          "qty": 1.0,
+          "total": 65.0
+        },
+        {
+          "name": "Wings Porcelain Cleaner Blue (750 ml)",
+          "qty": 1.0,
+          "total": 35.0
+        },
+        {
+          "name": "Soklin Softener Starry New York (Blue) (820 ml)",
+          "qty": 1.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000794",
       "customer": "Walk-in",
       "amount": 120.0,
@@ -429,8 +455,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 7,
-      "total": 2574.0
+      "count": 8,
+      "total": 2704.0
     },
     {
       "name": "Bank Transfer",
@@ -446,7 +472,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 1828.0,
-    "expectedClosing": 4402.0,
+    "expectedClosing": 4532.0,
     "counted": null,
     "difference": null,
     "closed": false,
