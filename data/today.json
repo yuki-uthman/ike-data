@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T10:01:19Z",
+  "generatedAt": "2026-12-02T10:15:45Z",
   "cash": {
     "total": 1269.0,
     "count": 6
   },
   "transfer": {
-    "total": 20768.0,
-    "count": 8
+    "total": 22238.0,
+    "count": 9
   },
   "other": {
     "total": 0,
@@ -177,6 +177,22 @@
           "name": "[70215] Gas Pipe ( Yellow )",
           "qty": 5.0,
           "total": 75.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00883",
+      "customer": "Snap Buy",
+      "amount": 1470.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "15:01",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90051] Milkshake Powder Hazelnut Chocolate",
+          "qty": 7.0,
+          "total": 1470.0
         }
       ]
     },
@@ -365,8 +381,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 7,
-      "total": 20719.0
+      "count": 8,
+      "total": 22189.0
     },
     {
       "name": "Cash",
