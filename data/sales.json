@@ -25027,10 +25027,10 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T15:45:51Z",
+      "generatedAt": "2026-12-02T16:01:21Z",
       "pos": {
-        "total": 1483.0,
-        "count": 9
+        "total": 1552.0,
+        "count": 10
       },
       "regularSales": {
         "total": 23594.0,
@@ -25041,8 +25041,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2739.0,
-        "count": 9
+        "total": 2808.0,
+        "count": 10
       },
       "transfer": {
         "total": 22338.0,
@@ -25418,6 +25418,32 @@
           ]
         },
         {
+          "ref": "Ike - 000798",
+          "customer": "Walk-in",
+          "amount": 69.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:46",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70066] Sponges 3pcs*200pcs#24",
+              "qty": 1.0,
+              "total": 25.0
+            },
+            {
+              "name": "[01010] Paper Straw 8mm",
+              "qty": 1.0,
+              "total": 25.0
+            },
+            {
+              "name": "[70071] Sponge 5pcs X 6pkts #23",
+              "qty": 1.0,
+              "total": 19.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000795",
           "customer": "Walk-in",
           "amount": 49.0,
@@ -25527,7 +25553,7 @@
       ],
       "till": {
         "opening": 1828.0,
-        "expectedClosing": 4252.0,
+        "expectedClosing": 4321.0,
         "counted": null,
         "difference": null,
         "closed": false,
