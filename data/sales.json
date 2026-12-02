@@ -25027,26 +25027,26 @@
     },
     {
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T05:45:43Z",
+      "generatedAt": "2026-12-02T06:01:13Z",
       "pos": {
         "total": 209.0,
         "count": 3
       },
       "regularSales": {
-        "total": 6795.0,
-        "count": 3
+        "total": 9009.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 2214.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 209.0,
         "count": 3
       },
       "transfer": {
-        "total": 6795.0,
-        "count": 3
+        "total": 9009.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -25152,6 +25152,47 @@
               "name": "Salad Bowl Lid (Case 300pcs)",
               "qty": 1.0,
               "total": 200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00879",
+          "customer": "Navai Mart",
+          "amount": 2214.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:53",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70182] Gas Burner ( High Pressure )",
+              "qty": 1.0,
+              "total": 800.0
+            },
+            {
+              "name": "Gas Burner Table",
+              "qty": 1.0,
+              "total": 425.0
+            },
+            {
+              "name": "[70037] Gas Regulator (High Pressure)",
+              "qty": 1.0,
+              "total": 360.0
+            },
+            {
+              "name": "[2140WHITE] Chair DIAMOND STYLE - White #2140",
+              "qty": 1.0,
+              "total": 295.0
+            },
+            {
+              "name": "[70021] Dish Drying Rack Plastic 515x230x150mm #238",
+              "qty": 1.0,
+              "total": 259.0
+            },
+            {
+              "name": "[70215] Gas Pipe ( Yellow )",
+              "qty": 5.0,
+              "total": 75.0
             }
           ]
         },
