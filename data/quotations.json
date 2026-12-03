@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T08:45:53Z",
-  "openCount": 213,
-  "openTotal": 2607602.2,
-  "quotationCount": 135,
-  "quotationTotal": 1595021.75,
+  "generatedAt": "2026-12-03T09:01:28Z",
+  "openCount": 214,
+  "openTotal": 2608106.2,
+  "quotationCount": 136,
+  "quotationTotal": 1595525.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -599,9 +599,9 @@
     },
     {
       "date": "2026-12-03",
-      "count": 1,
-      "outstanding": 3440.0,
-      "total": 3440.0
+      "count": 2,
+      "outstanding": 3944.0,
+      "total": 3944.0
     }
   ],
   "quotations": [
@@ -631,6 +631,45 @@
           "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
           "qty": 1.0,
           "total": 180.0
+        }
+      ]
+    },
+    {
+      "id": 1118,
+      "ref": "S01122",
+      "kind": "quotation",
+      "customer": "V Choice O-8",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-03",
+      "expires": "2027-01-02",
+      "total": 504.0,
+      "settled": 0.0,
+      "outstanding": 504.0,
+      "lines": [
+        {
+          "name": "[02033] Plastic Strainer Green",
+          "qty": 6.0,
+          "total": 150.0
+        },
+        {
+          "name": "[02034] Plastic Strainer red",
+          "qty": 6.0,
+          "total": 114.0
+        },
+        {
+          "name": "[02035] Plastic Strainer Orange",
+          "qty": 6.0,
+          "total": 90.0
+        },
+        {
+          "name": "[02036] PLASTIC STRAINER BLUE",
+          "qty": 8.0,
+          "total": 96.0
+        },
+        {
+          "name": "[02037] Plastic Strainer Yellow",
+          "qty": 6.0,
+          "total": 54.0
         }
       ]
     },

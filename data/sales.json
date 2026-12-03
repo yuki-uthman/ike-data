@@ -25094,22 +25094,22 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T08:45:44Z",
+      "generatedAt": "2026-12-03T09:01:20Z",
       "pos": {
         "total": 64.0,
         "count": 2
       },
       "regularSales": {
-        "total": 12875.0,
-        "count": 7
+        "total": 13295.0,
+        "count": 8
       },
       "pendingQuotations": {
-        "total": 3440.0,
-        "count": 1
+        "total": 3944.0,
+        "count": 2
       },
       "cash": {
-        "total": 2289.0,
-        "count": 3
+        "total": 2709.0,
+        "count": 4
       },
       "transfer": {
         "total": 10650.0,
@@ -25242,6 +25242,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00893",
+          "customer": "Blooms Supplies",
+          "amount": 420.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "13:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90043] Milkshake Powder Butterscotch",
+              "qty": 2.0,
+              "total": 420.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00891",
           "customer": "Blooms Supplies",
           "amount": 210.0,
@@ -25297,7 +25313,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1839.0,
-        "expectedClosing": 4128.0,
+        "expectedClosing": 4548.0,
         "counted": null,
         "difference": null,
         "closed": false,
