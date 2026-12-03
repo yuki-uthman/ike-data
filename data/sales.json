@@ -25094,17 +25094,17 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T08:31:13Z",
+      "generatedAt": "2026-12-03T08:45:44Z",
       "pos": {
         "total": 64.0,
         "count": 2
       },
       "regularSales": {
-        "total": 11675.0,
-        "count": 6
+        "total": 12875.0,
+        "count": 7
       },
       "pendingQuotations": {
-        "total": 1200.0,
+        "total": 3440.0,
         "count": 1
       },
       "cash": {
@@ -25112,8 +25112,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 9450.0,
-        "count": 5
+        "total": 10650.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -25201,6 +25201,22 @@
               "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
               "qty": 2.0,
               "total": 1770.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00892",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 1200.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:43",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+              "qty": 1.0,
+              "total": 1200.0
             }
           ]
         },

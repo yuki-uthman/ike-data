@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T08:31:27Z",
+  "generatedAt": "2026-12-03T08:45:53Z",
   "openCount": 213,
-  "openTotal": 2605362.2,
+  "openTotal": 2607602.2,
   "quotationCount": 135,
-  "quotationTotal": 1592781.75,
+  "quotationTotal": 1595021.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -600,27 +600,37 @@
     {
       "date": "2026-12-03",
       "count": 1,
-      "outstanding": 1200.0,
-      "total": 1200.0
+      "outstanding": 3440.0,
+      "total": 3440.0
     }
   ],
   "quotations": [
     {
-      "id": 1115,
-      "ref": "S01119",
+      "id": 1117,
+      "ref": "S01121",
       "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
+      "customer": "Gems View / C-15",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-03",
       "expires": "2027-01-02",
-      "total": 1200.0,
+      "total": 3440.0,
       "settled": 0.0,
-      "outstanding": 1200.0,
+      "outstanding": 3440.0,
       "lines": [
         {
-          "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+          "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
           "qty": 1.0,
-          "total": 1200.0
+          "total": 2800.0
+        },
+        {
+          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
+          "qty": 1.0,
+          "total": 460.0
+        },
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 1.0,
+          "total": 180.0
         }
       ]
     },
