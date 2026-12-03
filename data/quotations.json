@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T11:01:28Z",
-  "openCount": 214,
-  "openTotal": 2607459.2,
-  "quotationCount": 135,
-  "quotationTotal": 1594431.75,
-  "orderCount": 79,
-  "orderTotal": 1013027.45,
+  "generatedAt": "2026-12-03T11:15:56Z",
+  "openCount": 212,
+  "openTotal": 2604162.2,
+  "quotationCount": 134,
+  "quotationTotal": 1591581.75,
+  "orderCount": 78,
+  "orderTotal": 1012580.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -599,70 +599,12 @@
     },
     {
       "date": "2026-12-03",
-      "count": 2,
-      "outstanding": 3297.0,
-      "total": 3297.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1120,
-      "ref": "S01124",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-03",
-      "expires": "2027-01-02",
-      "total": 2850.0,
-      "settled": 0.0,
-      "outstanding": 2850.0,
-      "lines": [
-        {
-          "name": "[70161] Vegetable Rack 4 Square Baskets",
-          "qty": 1.0,
-          "total": 2850.0
-        }
-      ]
-    },
-    {
-      "id": 1118,
-      "ref": "S01122",
-      "kind": "order",
-      "customer": "V Choice O-8",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-03",
-      "expires": "2027-01-02",
-      "total": 447.0,
-      "settled": 0.0,
-      "outstanding": 447.0,
-      "lines": [
-        {
-          "name": "[02033] Plastic Strainer Green",
-          "qty": 6.0,
-          "total": 150.0
-        },
-        {
-          "name": "[02034] Plastic Strainer red",
-          "qty": 6.0,
-          "total": 114.0
-        },
-        {
-          "name": "[02035] Plastic Strainer Orange",
-          "qty": 6.0,
-          "total": 90.0
-        },
-        {
-          "name": "[02036] PLASTIC STRAINER BLUE",
-          "qty": 4.0,
-          "total": 48.0
-        },
-        {
-          "name": "[02037] Plastic Strainer Yellow",
-          "qty": 5.0,
-          "total": 45.0
-        }
-      ]
-    },
     {
       "id": 964,
       "ref": "S00968",

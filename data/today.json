@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T11:01:18Z",
+  "generatedAt": "2026-12-03T11:15:47Z",
   "cash": {
-    "total": 2780.0,
-    "count": 5
+    "total": 4580.0,
+    "count": 6
   },
   "transfer": {
-    "total": 14149.0,
-    "count": 8
+    "total": 17446.0,
+    "count": 10
   },
   "other": {
     "total": 0,
@@ -69,6 +69,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00895",
+      "customer": "Thandiya Fihaara Adh.Dhangethi 791-6047",
+      "amount": 2850.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:05",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70161] Vegetable Rack 4 Square Baskets",
+          "qty": 1.0,
+          "total": 2850.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00887",
       "customer": "Ilios B. Fulhadhoo/F14",
       "amount": 2850.0,
@@ -107,6 +123,22 @@
           "name": "[10007] Plastic Container T2 [case]",
           "qty": 1.0,
           "total": 1000.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00896",
+      "customer": "mandara spa Maldives Pvt Ltd",
+      "amount": 1800.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:10",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70175] 51 Warehouse Rack White Medium",
+          "qty": 1.0,
+          "total": 1800.0
         }
       ]
     },
@@ -160,6 +192,42 @@
           "name": "[09041] Towel 042-02 30*40cm",
           "qty": 10.0,
           "total": 150.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00897",
+      "customer": "V Choice O-8",
+      "amount": 447.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:14",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[02033] Plastic Strainer Green",
+          "qty": 6.0,
+          "total": 150.0
+        },
+        {
+          "name": "[02034] Plastic Strainer red",
+          "qty": 6.0,
+          "total": 114.0
+        },
+        {
+          "name": "[02035] Plastic Strainer Orange",
+          "qty": 6.0,
+          "total": 90.0
+        },
+        {
+          "name": "[02036] PLASTIC STRAINER BLUE",
+          "qty": 4.0,
+          "total": 48.0
+        },
+        {
+          "name": "[02037] Plastic Strainer Yellow",
+          "qty": 5.0,
+          "total": 45.0
         }
       ]
     },
@@ -274,14 +342,14 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 7,
-      "total": 14090.0
+      "count": 9,
+      "total": 17387.0
     },
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 2780.0
+      "count": 6,
+      "total": 4580.0
     },
     {
       "name": "Bank Transfer",
@@ -297,7 +365,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 1839.0,
-    "expectedClosing": 4619.0,
+    "expectedClosing": 6419.0,
     "counted": null,
     "difference": null,
     "closed": false,
