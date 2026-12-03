@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T10:46:44Z",
-  "openCount": 215,
-  "openTotal": 2610899.2,
-  "quotationCount": 136,
-  "quotationTotal": 1597871.75,
+  "generatedAt": "2026-12-03T11:01:28Z",
+  "openCount": 214,
+  "openTotal": 2607459.2,
+  "quotationCount": 135,
+  "quotationTotal": 1594431.75,
   "orderCount": 79,
   "orderTotal": 1013027.45,
   "days": [
@@ -599,41 +599,12 @@
     },
     {
       "date": "2026-12-03",
-      "count": 3,
-      "outstanding": 6737.0,
-      "total": 6737.0
+      "count": 2,
+      "outstanding": 3297.0,
+      "total": 3297.0
     }
   ],
   "quotations": [
-    {
-      "id": 1117,
-      "ref": "S01121",
-      "kind": "quotation",
-      "customer": "Gems View / C-15",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-03",
-      "expires": "2027-01-02",
-      "total": 3440.0,
-      "settled": 0.0,
-      "outstanding": 3440.0,
-      "lines": [
-        {
-          "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
-          "qty": 1.0,
-          "total": 2800.0
-        },
-        {
-          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
-          "qty": 1.0,
-          "total": 460.0
-        },
-        {
-          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
-          "qty": 1.0,
-          "total": 180.0
-        }
-      ]
-    },
     {
       "id": 1120,
       "ref": "S01124",

@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T10:46:30Z",
+  "generatedAt": "2026-12-03T11:01:18Z",
   "cash": {
     "total": 2780.0,
     "count": 5
   },
   "transfer": {
-    "total": 10709.0,
-    "count": 7
+    "total": 14149.0,
+    "count": 8
   },
   "other": {
     "total": 0,
@@ -39,6 +39,32 @@
           "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
           "qty": 1.0,
           "total": 1200.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00894",
+      "customer": "Gems View / C-15",
+      "amount": 3440.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "15:59",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
+          "qty": 1.0,
+          "total": 2800.0
+        },
+        {
+          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
+          "qty": 1.0,
+          "total": 460.0
+        },
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 1.0,
+          "total": 180.0
         }
       ]
     },
@@ -248,8 +274,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 6,
-      "total": 10650.0
+      "count": 7,
+      "total": 14090.0
     },
     {
       "name": "Cash",
