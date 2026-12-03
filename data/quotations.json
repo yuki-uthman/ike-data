@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T04:31:17Z",
-  "openCount": 215,
-  "openTotal": 2612697.2,
+  "generatedAt": "2026-12-03T04:45:58Z",
+  "openCount": 214,
+  "openTotal": 2607447.2,
   "quotationCount": 136,
-  "quotationTotal": 1597266.75,
-  "orderCount": 79,
-  "orderTotal": 1015430.45,
+  "quotationTotal": 1594866.75,
+  "orderCount": 78,
+  "orderTotal": 1012580.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -599,9 +599,9 @@
     },
     {
       "date": "2026-12-03",
-      "count": 3,
-      "outstanding": 8535.0,
-      "total": 8535.0
+      "count": 2,
+      "outstanding": 3285.0,
+      "total": 3285.0
     }
   ],
   "quotations": [
@@ -613,43 +613,19 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-03",
       "expires": "2027-01-02",
-      "total": 4800.0,
+      "total": 2400.0,
       "settled": 0.0,
-      "outstanding": 4800.0,
+      "outstanding": 2400.0,
       "lines": [
         {
           "name": "Paper Straw Wrapped 12mm (Case 2000pcs)",
-          "qty": 2.0,
-          "total": 2400.0
+          "qty": 1.0,
+          "total": 1200.0
         },
         {
           "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
-          "qty": 2.0,
-          "total": 2400.0
-        }
-      ]
-    },
-    {
-      "id": 1108,
-      "ref": "S01112",
-      "kind": "order",
-      "customer": "Ilios B. Fulhadhoo/F14",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-03",
-      "expires": "2027-01-01",
-      "total": 2850.0,
-      "settled": 0.0,
-      "outstanding": 2850.0,
-      "lines": [
-        {
-          "name": "[70186] Trolley Stand 5 Layer Black",
           "qty": 1.0,
-          "total": 1900.0
-        },
-        {
-          "name": "[80302] Tube Stand",
-          "qty": 1.0,
-          "total": 950.0
+          "total": 1200.0
         }
       ]
     },
@@ -657,7 +633,7 @@
       "id": 1112,
       "ref": "S01116",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "Jetty Point C-7",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-03",
       "expires": "2027-01-02",
