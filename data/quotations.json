@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T10:01:23Z",
-  "openCount": 214,
-  "openTotal": 2608049.2,
-  "quotationCount": 135,
-  "quotationTotal": 1595021.75,
+  "generatedAt": "2026-12-03T10:16:05Z",
+  "openCount": 215,
+  "openTotal": 2610899.2,
+  "quotationCount": 136,
+  "quotationTotal": 1597871.75,
   "orderCount": 79,
   "orderTotal": 1013027.45,
   "days": [
@@ -599,9 +599,9 @@
     },
     {
       "date": "2026-12-03",
-      "count": 2,
-      "outstanding": 3887.0,
-      "total": 3887.0
+      "count": 3,
+      "outstanding": 6737.0,
+      "total": 6737.0
     }
   ],
   "quotations": [
@@ -631,6 +631,25 @@
           "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
           "qty": 1.0,
           "total": 180.0
+        }
+      ]
+    },
+    {
+      "id": 1120,
+      "ref": "S01124",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-03",
+      "expires": "2027-01-02",
+      "total": 2850.0,
+      "settled": 0.0,
+      "outstanding": 2850.0,
+      "lines": [
+        {
+          "name": "[70161] Vegetable Rack 4 Square Baskets",
+          "qty": 1.0,
+          "total": 2850.0
         }
       ]
     },
