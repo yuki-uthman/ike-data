@@ -25094,32 +25094,58 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T05:15:41Z",
+      "generatedAt": "2026-12-03T05:31:04Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 5525.0,
-        "count": 3
+        "total": 9695.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 5055.0,
-        "count": 2
+        "total": 885.0,
+        "count": 1
       },
       "cash": {
         "total": 2225.0,
         "count": 1
       },
       "transfer": {
-        "total": 3300.0,
-        "count": 2
+        "total": 7470.0,
+        "count": 3
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00889",
+          "customer": "Home Set B-12",
+          "amount": 4170.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:20",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 2.0,
+              "total": 1770.0
+            },
+            {
+              "name": "Paper Straw Wrapped 12mm (Case 2000pcs)",
+              "qty": 1.0,
+              "total": 1200.0
+            },
+            {
+              "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
+              "qty": 1.0,
+              "total": 1200.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00887",
           "customer": "Ilios B. Fulhadhoo/F14",
