@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:01:17Z",
+  "generatedAt": "2026-12-03T15:15:46Z",
   "cash": {
     "total": 4660.0,
     "count": 7
@@ -401,13 +401,21 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 30.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Tyre air fitting charge--Nagarajan",
+      "amount": 30.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:15"
+    }
+  ],
   "till": {
     "opening": 1839.0,
-    "expectedClosing": 6499.0,
+    "expectedClosing": 6469.0,
     "counted": null,
     "difference": null,
     "closed": false,
