@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T17:45:46Z",
+  "generatedAt": "2026-12-03T18:01:20Z",
   "cash": {
     "total": 4938.0,
     "count": 10
@@ -491,10 +491,17 @@
     }
   ],
   "cashOut": {
-    "total": 855.0,
-    "count": 4
+    "total": 4355.0,
+    "count": 5
   },
   "cashOutTransactions": [
+    {
+      "reason": "Owners drawing--Aaisha mam.",
+      "amount": 3500.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:49"
+    },
     {
       "reason": "1.Lubricant Heavy duty engine oil \u00b7 2.ATF  \u00b7 Zubaid",
       "amount": 745.0,
@@ -526,10 +533,10 @@
   ],
   "till": {
     "opening": 1839.0,
-    "expectedClosing": 5922.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 2422.0,
+    "counted": 2422.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
