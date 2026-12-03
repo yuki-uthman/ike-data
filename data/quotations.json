@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T11:31:19Z",
-  "openCount": 212,
-  "openTotal": 2604162.2,
-  "quotationCount": 134,
-  "quotationTotal": 1591581.75,
+  "generatedAt": "2026-12-03T11:46:05Z",
+  "openCount": 213,
+  "openTotal": 2605112.2,
+  "quotationCount": 135,
+  "quotationTotal": 1592531.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -599,12 +599,36 @@
     },
     {
       "date": "2026-12-03",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 950.0,
+      "total": 950.0
     }
   ],
   "quotations": [
+    {
+      "id": 1122,
+      "ref": "S01126",
+      "kind": "quotation",
+      "customer": "Eevaan Ahmed I-7",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-03",
+      "expires": "2027-01-02",
+      "total": 950.0,
+      "settled": 0.0,
+      "outstanding": 950.0,
+      "lines": [
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 20.0,
+          "total": 200.0
+        },
+        {
+          "name": "[2C-WHT-NET-2000x900] 2C White Net 2000x900mm",
+          "qty": 1.0,
+          "total": 750.0
+        }
+      ]
+    },
     {
       "id": 964,
       "ref": "S00968",
