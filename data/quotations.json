@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-03T09:45:56Z",
+  "generatedAt": "2026-12-03T10:01:23Z",
   "openCount": 214,
-  "openTotal": 2608003.2,
-  "quotationCount": 136,
-  "quotationTotal": 1595422.75,
-  "orderCount": 78,
-  "orderTotal": 1012580.45,
+  "openTotal": 2608049.2,
+  "quotationCount": 135,
+  "quotationTotal": 1595021.75,
+  "orderCount": 79,
+  "orderTotal": 1013027.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -600,8 +600,8 @@
     {
       "date": "2026-12-03",
       "count": 2,
-      "outstanding": 3841.0,
-      "total": 3841.0
+      "outstanding": 3887.0,
+      "total": 3887.0
     }
   ],
   "quotations": [
@@ -637,19 +637,19 @@
     {
       "id": 1118,
       "ref": "S01122",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "V Choice O-8",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-03",
       "expires": "2027-01-02",
-      "total": 401.0,
+      "total": 447.0,
       "settled": 0.0,
-      "outstanding": 401.0,
+      "outstanding": 447.0,
       "lines": [
         {
           "name": "[02033] Plastic Strainer Green",
-          "qty": 5.0,
-          "total": 125.0
+          "qty": 6.0,
+          "total": 150.0
         },
         {
           "name": "[02034] Plastic Strainer red",
@@ -658,8 +658,8 @@
         },
         {
           "name": "[02035] Plastic Strainer Orange",
-          "qty": 4.0,
-          "total": 60.0
+          "qty": 6.0,
+          "total": 90.0
         },
         {
           "name": "[02036] PLASTIC STRAINER BLUE",
@@ -668,8 +668,8 @@
         },
         {
           "name": "[02037] Plastic Strainer Yellow",
-          "qty": 6.0,
-          "total": 54.0
+          "qty": 5.0,
+          "total": 45.0
         }
       ]
     },
