@@ -25094,10 +25094,10 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T16:01:16Z",
+      "generatedAt": "2026-12-03T16:15:47Z",
       "pos": {
-        "total": 369.0,
-        "count": 6
+        "total": 836.0,
+        "count": 8
       },
       "regularSales": {
         "total": 22782.0,
@@ -25112,8 +25112,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 18396.0,
-        "count": 11
+        "total": 18863.0,
+        "count": 13
       },
       "other": {
         "total": 0,
@@ -25296,6 +25296,27 @@
               "name": "[70142] Hook Net 6\"",
               "qty": 20.0,
               "total": 200.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000808",
+          "customer": "Walk-in",
+          "amount": 452.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "21:13",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01670] Kitchen pot 16cm#12",
+              "qty": 1.0,
+              "total": 245.0
+            },
+            {
+              "name": "[70008] Glass Sauce Pan(1.35L)#14",
+              "qty": 1.0,
+              "total": 207.0
             }
           ]
         },
@@ -25501,6 +25522,22 @@
               "name": "[02688] Sponge 4pcs*5pk#22",
               "qty": 1.0,
               "total": 19.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000807",
+          "customer": "Walk-in",
+          "amount": 15.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "21:06",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01912] Spray Bottle A33",
+              "qty": 1.0,
+              "total": 15.0
             }
           ]
         }
