@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T12:01:19Z",
+  "generatedAt": "2026-12-03T12:15:46Z",
   "cash": {
     "total": 4660.0,
     "count": 7
   },
   "transfer": {
-    "total": 17446.0,
-    "count": 10
+    "total": 18396.0,
+    "count": 11
   },
   "other": {
     "total": 0,
@@ -171,6 +171,27 @@
           "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
           "qty": 1.0,
           "total": 1200.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00898",
+      "customer": "Eevaan Ahmed I-7",
+      "amount": 950.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "17:09",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[2C-WHT-NET-2000x900] 2C White Net 2000x900mm",
+          "qty": 1.0,
+          "total": 750.0
+        },
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 20.0,
+          "total": 200.0
         }
       ]
     },
@@ -363,8 +384,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 9,
-      "total": 17387.0
+      "count": 10,
+      "total": 18337.0
     },
     {
       "name": "Cash",
