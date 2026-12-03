@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T10:15:57Z",
+  "generatedAt": "2026-12-03T10:27:47Z",
   "cash": {
     "total": 2780.0,
     "count": 5
   },
   "transfer": {
-    "total": 10650.0,
-    "count": 6
+    "total": 10709.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -196,6 +196,22 @@
       ]
     },
     {
+      "ref": "Ike - 000804",
+      "customer": "Walk-in",
+      "amount": 59.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "15:23",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70044] Slipper#1112",
+          "qty": 1.0,
+          "total": 59.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000801",
       "customer": "Walk-in",
       "amount": 45.0,
@@ -240,6 +256,12 @@
       "method": "cash",
       "count": 5,
       "total": 2780.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 1,
+      "total": 59.0
     }
   ],
   "cashOut": {
