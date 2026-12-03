@@ -25094,7 +25094,7 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T15:15:46Z",
+      "generatedAt": "2026-12-03T15:31:04Z",
       "pos": {
         "total": 274.0,
         "count": 5
@@ -25485,21 +25485,35 @@
         }
       ],
       "cashOut": {
-        "total": 30.0,
-        "count": 1
+        "total": 795.0,
+        "count": 3
       },
       "cashOutTransactions": [
+        {
+          "reason": "1.Lubricant Heavy duty engine oil \u00b7 2.ATF  \u00b7 Zubaid",
+          "amount": 745.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:17"
+        },
         {
           "reason": "Tyre air fitting charge--Nagarajan",
           "amount": 30.0,
           "method": "cash",
           "rawMethod": "Cash",
           "time": "20:15"
+        },
+        {
+          "reason": "Gate pass--Nagrajan and zubaid",
+          "amount": 20.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:16"
         }
       ],
       "till": {
         "opening": 1839.0,
-        "expectedClosing": 6469.0,
+        "expectedClosing": 5704.0,
         "counted": null,
         "difference": null,
         "closed": false,
