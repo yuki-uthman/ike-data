@@ -25094,26 +25094,26 @@
     },
     {
       "date": "2026-12-03",
-      "generatedAt": "2026-12-03T05:01:16Z",
+      "generatedAt": "2026-12-03T05:15:41Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 5075.0,
-        "count": 2
+        "total": 5525.0,
+        "count": 3
       },
       "pendingQuotations": {
-        "total": 3285.0,
-        "count": 3
+        "total": 5055.0,
+        "count": 2
       },
       "cash": {
         "total": 2225.0,
         "count": 1
       },
       "transfer": {
-        "total": 2850.0,
-        "count": 1
+        "total": 3300.0,
+        "count": 2
       },
       "other": {
         "total": 0,
@@ -25159,6 +25159,27 @@
               "name": "[10007] Plastic Container T2 [case]",
               "qty": 1.0,
               "total": 1000.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00888",
+          "customer": "Cafe One Family",
+          "amount": 450.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:07",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[A16] Plastic Container A16",
+              "qty": 100.0,
+              "total": 300.0
+            },
+            {
+              "name": "[09041] Towel 042-02 30*40cm",
+              "qty": 10.0,
+              "total": 150.0
             }
           ]
         }
