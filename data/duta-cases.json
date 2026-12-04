@@ -3,8 +3,8 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-04T15:01:41Z",
-  "totalCases": 601.0,
+  "generatedAt": "2026-12-04T15:16:01Z",
+  "totalCases": 602.0,
   "quoted": {
     "cases": 130.0,
     "orders": 11
@@ -126,7 +126,7 @@
       "size": "1 liter",
       "pack": "6 pcs",
       "active": true,
-      "cases": 11.0,
+      "cases": 12.0,
       "profitBasis": "sold",
       "profitPct": 0.0
     },
@@ -1276,6 +1276,14 @@
       "byProduct": {
         "2062": 1.0,
         "2078": 1.0
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "cases": 1.0,
+      "orders": 1,
+      "byProduct": {
+        "2070": 1.0
       }
     }
   ]

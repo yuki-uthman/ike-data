@@ -2,20 +2,36 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T15:01:22Z",
+  "generatedAt": "2026-12-04T15:15:44Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 135.0,
-    "count": 1
+    "total": 455.0,
+    "count": 2
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "Ike - 000812",
+      "customer": "Walk-in",
+      "amount": 320.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "20:07",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
+          "qty": 1.0,
+          "total": 320.0
+        }
+      ]
+    },
     {
       "ref": "Ike - 000811",
       "customer": "Walk-in",
@@ -37,8 +53,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 1,
-      "total": 135.0
+      "count": 2,
+      "total": 455.0
     }
   ],
   "cashOut": {
