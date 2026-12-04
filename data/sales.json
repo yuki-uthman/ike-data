@@ -25118,10 +25118,10 @@
     },
     {
       "date": "2026-12-04",
-      "generatedAt": "2026-12-04T12:31:08Z",
+      "generatedAt": "2026-12-04T12:45:43Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 135.0,
+        "count": 1
       },
       "regularSales": {
         "total": 0,
@@ -25136,14 +25136,31 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 135.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "Ike - 000811",
+          "customer": "Walk-in",
+          "amount": 135.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:45",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[ZILK-TR-B24] Zilk Toilet Roll (Bundle 24pcs)",
+              "qty": 1.0,
+              "total": 135.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
