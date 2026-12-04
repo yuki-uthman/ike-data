@@ -1,99 +1,26 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T18:45:44Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T19:01:16Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 542.0,
-    "count": 3
+    "total": 0,
+    "count": 0
   },
   "other": {
     "total": 0,
     "count": 0
   },
-  "transactions": [
-    {
-      "ref": "Ike - 000812",
-      "customer": "Walk-in",
-      "amount": 320.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "20:07",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
-          "qty": 1.0,
-          "total": 320.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000811",
-      "customer": "Walk-in",
-      "amount": 135.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "17:45",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[ZILK-TR-B24] Zilk Toilet Roll (Bundle 24pcs)",
-          "qty": 1.0,
-          "total": 135.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000813",
-      "customer": "Walk-in",
-      "amount": 87.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "22:11",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[70132] Hook Adhesive 2 In 1 #2878",
-          "qty": 1.0,
-          "total": 49.0
-        },
-        {
-          "name": "[70071] Sponge 5pcs X 6pkts #23",
-          "qty": 1.0,
-          "total": 19.0
-        },
-        {
-          "name": "[01794] Steel Wool #40 (Bundle 4pcs)",
-          "qty": 1.0,
-          "total": 19.0
-        }
-      ]
-    }
-  ],
-  "methodsSeen": [
-    {
-      "name": "Bank Transfer",
-      "method": "transfer",
-      "count": 3,
-      "total": 542.0
-    }
-  ],
+  "transactions": [],
+  "methodsSeen": [],
   "cashOut": {
     "total": 0,
     "count": 0
   },
   "cashOutTransactions": [],
-  "till": {
-    "opening": 2422.0,
-    "expectedClosing": 2422.0,
-    "counted": 2422.0,
-    "difference": 0.0,
-    "closed": true,
-    "sessionCount": 1
-  }
+  "till": null
 }
