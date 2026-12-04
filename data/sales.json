@@ -25118,7 +25118,7 @@
     },
     {
       "date": "2026-12-04",
-      "generatedAt": "2026-12-04T09:31:02Z",
+      "generatedAt": "2026-12-04T09:45:44Z",
       "pos": {
         "total": 0,
         "count": 0
@@ -25149,7 +25149,14 @@
         "count": 0
       },
       "cashOutTransactions": [],
-      "till": null
+      "till": {
+        "opening": 2422.0,
+        "expectedClosing": 2422.0,
+        "counted": null,
+        "difference": null,
+        "closed": false,
+        "sessionCount": 1
+      }
     }
   ]
 }
