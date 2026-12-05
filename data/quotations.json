@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T05:45:52Z",
-  "openCount": 215,
-  "openTotal": 2610037.2,
+  "generatedAt": "2026-12-05T06:01:19Z",
+  "openCount": 214,
+  "openTotal": 2606437.2,
   "quotationCount": 136,
   "quotationTotal": 1593856.75,
-  "orderCount": 79,
-  "orderTotal": 1016180.45,
+  "orderCount": 78,
+  "orderTotal": 1012580.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -611,31 +611,12 @@
     },
     {
       "date": "2026-12-05",
-      "count": 3,
-      "outstanding": 5875.0,
-      "total": 5875.0
+      "count": 2,
+      "outstanding": 2275.0,
+      "total": 2275.0
     }
   ],
   "quotations": [
-    {
-      "id": 1127,
-      "ref": "S01131",
-      "kind": "order",
-      "customer": "Greenzone District",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-05",
-      "expires": "2027-01-04",
-      "total": 3600.0,
-      "settled": 0.0,
-      "outstanding": 3600.0,
-      "lines": [
-        {
-          "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
-          "qty": 3.0,
-          "total": 3600.0
-        }
-      ]
-    },
     {
       "id": 1124,
       "ref": "S01128",

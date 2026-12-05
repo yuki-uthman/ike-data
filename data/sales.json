@@ -24760,32 +24760,48 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T05:45:43Z",
+      "generatedAt": "2026-12-05T06:01:10Z",
       "pos": {
         "total": 18.0,
         "count": 1
       },
       "regularSales": {
-        "total": 3535.0,
-        "count": 3
+        "total": 7200.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 2275.0,
         "count": 2
       },
       "cash": {
-        "total": 2668.0,
-        "count": 3
+        "total": 2733.0,
+        "count": 4
       },
       "transfer": {
-        "total": 885.0,
-        "count": 1
+        "total": 4485.0,
+        "count": 2
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00903",
+          "customer": "Greenzone District",
+          "amount": 3600.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:47",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
+              "qty": 3.0,
+              "total": 3600.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00900",
           "customer": "United Huvadhoo Holding PVT LTD",
@@ -24850,6 +24866,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00904",
+          "customer": "Bakers Basket Maldives Pvt Ltd",
+          "amount": 65.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "10:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70098] hotpack Cake Cup Paper Tulip",
+              "qty": 1.0,
+              "total": 65.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000814",
           "customer": "Walk-in",
           "amount": 18.0,
@@ -24873,7 +24905,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2422.0,
-        "expectedClosing": 5090.0,
+        "expectedClosing": 5155.0,
         "counted": null,
         "difference": null,
         "closed": false,
