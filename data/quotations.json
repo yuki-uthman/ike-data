@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T08:45:57Z",
-  "openCount": 214,
-  "openTotal": 2612667.2,
-  "quotationCount": 136,
-  "quotationTotal": 1600086.75,
+  "generatedAt": "2026-12-05T09:01:30Z",
+  "openCount": 215,
+  "openTotal": 2638497.2,
+  "quotationCount": 137,
+  "quotationTotal": 1625916.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -611,12 +611,46 @@
     },
     {
       "date": "2026-12-05",
-      "count": 2,
-      "outstanding": 8505.0,
-      "total": 8505.0
+      "count": 3,
+      "outstanding": 34335.0,
+      "total": 34335.0
     }
   ],
   "quotations": [
+    {
+      "id": 1132,
+      "ref": "S01136",
+      "kind": "quotation",
+      "customer": "Jfm Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 25830.0,
+      "settled": 0.0,
+      "outstanding": 25830.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-SS-2000-X07] #2C Black Single Side 2000mm x7",
+          "qty": 1.0,
+          "total": 11050.0
+        },
+        {
+          "name": "[2C-BLK-SS-2000-X03] #2C Black Single Side 2000mm x3",
+          "qty": 1.0,
+          "total": 4850.0
+        },
+        {
+          "name": "[2C-BLK-SS-2000-X01] #2C Black Single Side 2000mm x1",
+          "qty": 3.0,
+          "total": 5250.0
+        },
+        {
+          "name": "2C Black Steel Barrier 900mm",
+          "qty": 78.0,
+          "total": 4680.0
+        }
+      ]
+    },
     {
       "id": 1131,
       "ref": "S01135",
