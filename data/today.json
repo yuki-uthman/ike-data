@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T15:45:42Z",
+  "generatedAt": "2026-12-05T16:01:12Z",
   "cash": {
     "total": 5353.0,
     "count": 6
   },
   "transfer": {
-    "total": 12190.0,
-    "count": 9
+    "total": 13250.0,
+    "count": 11
   },
   "other": {
     "total": 0,
@@ -174,6 +174,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00913",
+      "customer": "Fathis Plaza N-8",
+      "amount": 1015.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:57",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[65356] Tool Box X1",
+          "qty": 35.0,
+          "total": 1015.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00901",
       "customer": "Bless Mart C-14",
       "amount": 885.0,
@@ -286,6 +302,22 @@
       ]
     },
     {
+      "ref": "Ike - 000816",
+      "customer": "Walk-in",
+      "amount": 45.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "20:58",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[42689] Spoon small flatware Ss#3 Red (6pcs)",
+          "qty": 1.0,
+          "total": 45.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000814",
       "customer": "Walk-in",
       "amount": 18.0,
@@ -306,14 +338,20 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 9,
-      "total": 12190.0
+      "count": 10,
+      "total": 13205.0
     },
     {
       "name": "Cash",
       "method": "cash",
       "count": 6,
       "total": 5353.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 1,
+      "total": 45.0
     }
   ],
   "cashOut": {

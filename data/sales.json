@@ -24760,26 +24760,26 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T15:45:42Z",
+      "generatedAt": "2026-12-05T16:01:12Z",
       "pos": {
-        "total": 118.0,
-        "count": 2
+        "total": 163.0,
+        "count": 3
       },
       "regularSales": {
-        "total": 17425.0,
-        "count": 13
+        "total": 18440.0,
+        "count": 14
       },
       "pendingQuotations": {
-        "total": 119200.0,
-        "count": 7
+        "total": 118185.0,
+        "count": 6
       },
       "cash": {
         "total": 5353.0,
         "count": 6
       },
       "transfer": {
-        "total": 12190.0,
-        "count": 9
+        "total": 13250.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24944,6 +24944,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00913",
+          "customer": "Fathis Plaza N-8",
+          "amount": 1015.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:57",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[65356] Tool Box X1",
+              "qty": 35.0,
+              "total": 1015.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00901",
           "customer": "Bless Mart C-14",
           "amount": 885.0,
@@ -25052,6 +25068,22 @@
               "name": "[70098] hotpack Cake Cup Paper Tulip",
               "qty": 1.0,
               "total": 65.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000816",
+          "customer": "Walk-in",
+          "amount": 45.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "20:58",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[42689] Spoon small flatware Ss#3 Red (6pcs)",
+              "qty": 1.0,
+              "total": 45.0
             }
           ]
         },
