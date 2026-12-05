@@ -24760,10 +24760,10 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T06:30:58Z",
+      "generatedAt": "2026-12-05T06:45:41Z",
       "pos": {
-        "total": 18.0,
-        "count": 1
+        "total": 118.0,
+        "count": 2
       },
       "regularSales": {
         "total": 7830.0,
@@ -24774,8 +24774,8 @@
         "count": 2
       },
       "cash": {
-        "total": 2733.0,
-        "count": 4
+        "total": 2833.0,
+        "count": 5
       },
       "transfer": {
         "total": 5115.0,
@@ -24882,6 +24882,22 @@
           ]
         },
         {
+          "ref": "Ike - 000815",
+          "customer": "Walk-in",
+          "amount": 100.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:37",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02424] KRAFT PAPER BAG 16*8*28CM 50PCS",
+              "qty": 2.0,
+              "total": 100.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00904",
           "customer": "Bakers Basket Maldives Pvt Ltd",
           "amount": 65.0,
@@ -24921,7 +24937,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2422.0,
-        "expectedClosing": 5155.0,
+        "expectedClosing": 5255.0,
         "counted": null,
         "difference": null,
         "closed": false,
