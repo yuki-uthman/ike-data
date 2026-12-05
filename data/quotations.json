@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T11:15:56Z",
-  "openCount": 216,
-  "openTotal": 2651497.2,
-  "quotationCount": 137,
-  "quotationTotal": 1638516.75,
+  "generatedAt": "2026-12-05T11:31:13Z",
+  "openCount": 217,
+  "openTotal": 2663497.2,
+  "quotationCount": 138,
+  "quotationTotal": 1650516.75,
   "orderCount": 79,
   "orderTotal": 1012980.45,
   "days": [
@@ -611,9 +611,9 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4,
-      "outstanding": 47335.0,
-      "total": 47335.0
+      "count": 5,
+      "outstanding": 59335.0,
+      "total": 59335.0
     }
   ],
   "quotations": [
@@ -658,6 +658,25 @@
           "name": "[2C-BLK-ER-1800-X01] #2C Black End Rack 1800mm x1",
           "qty": 2.0,
           "total": 2800.0
+        }
+      ]
+    },
+    {
+      "id": 1140,
+      "ref": "S01144",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 12000.0,
+      "settled": 0.0,
+      "outstanding": 12000.0,
+      "lines": [
+        {
+          "name": "[RACK37LED] 37 LED Board",
+          "qty": 8.0,
+          "total": 12000.0
         }
       ]
     },
