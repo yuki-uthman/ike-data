@@ -24760,14 +24760,14 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T06:01:10Z",
+      "generatedAt": "2026-12-05T06:15:47Z",
       "pos": {
         "total": 18.0,
         "count": 1
       },
       "regularSales": {
-        "total": 7200.0,
-        "count": 5
+        "total": 7830.0,
+        "count": 6
       },
       "pendingQuotations": {
         "total": 2275.0,
@@ -24778,8 +24778,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 4485.0,
-        "count": 2
+        "total": 5115.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24846,6 +24846,22 @@
               "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
               "qty": 1.0,
               "total": 885.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00905",
+          "customer": "Blooms Supplies",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:12",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 3.0,
+              "total": 630.0
             }
           ]
         },

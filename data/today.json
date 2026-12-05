@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:01:10Z",
+  "generatedAt": "2026-12-05T06:15:47Z",
   "cash": {
     "total": 2733.0,
     "count": 4
   },
   "transfer": {
-    "total": 4485.0,
-    "count": 2
+    "total": 5115.0,
+    "count": 3
   },
   "other": {
     "total": 0,
@@ -80,6 +80,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00905",
+      "customer": "Blooms Supplies",
+      "amount": 630.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:12",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 3.0,
+          "total": 630.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00902",
       "customer": "Cafe Santorini",
       "amount": 560.0,
@@ -132,8 +148,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 4485.0
+      "count": 3,
+      "total": 5115.0
     },
     {
       "name": "Cash",
