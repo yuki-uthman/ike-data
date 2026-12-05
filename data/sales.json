@@ -24760,22 +24760,22 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T04:45:44Z",
+      "generatedAt": "2026-12-05T05:01:11Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 2090.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 2275.0,
         "count": 2
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 2090.0,
+        "count": 1
       },
       "transfer": {
         "total": 0,
@@ -24785,7 +24785,39 @@
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/00900",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 2090.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "09:48",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 4.0,
+              "total": 840.0
+            },
+            {
+              "name": "[3044] Mix-Lah Cheese Foam Powder 500g",
+              "qty": 3.0,
+              "total": 450.0
+            },
+            {
+              "name": "Paprika Powder",
+              "qty": 3.0,
+              "total": 450.0
+            },
+            {
+              "name": "[70099] Cake Cup Paper 8.5cm 1000pcs",
+              "qty": 5.0,
+              "total": 350.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
@@ -24793,7 +24825,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2422.0,
-        "expectedClosing": 2422.0,
+        "expectedClosing": 4512.0,
         "counted": null,
         "difference": null,
         "closed": false,
