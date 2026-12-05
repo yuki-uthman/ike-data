@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T11:45:55Z",
-  "openCount": 217,
-  "openTotal": 2663497.2,
-  "quotationCount": 138,
-  "quotationTotal": 1650516.75,
+  "generatedAt": "2026-12-05T12:01:24Z",
+  "openCount": 218,
+  "openTotal": 2722747.2,
+  "quotationCount": 139,
+  "quotationTotal": 1709766.75,
   "orderCount": 79,
   "orderTotal": 1012980.45,
   "days": [
@@ -611,12 +611,31 @@
     },
     {
       "date": "2026-12-05",
-      "count": 5,
-      "outstanding": 59335.0,
-      "total": 59335.0
+      "count": 6,
+      "outstanding": 118585.0,
+      "total": 118585.0
     }
   ],
   "quotations": [
+    {
+      "id": 1141,
+      "ref": "S01145",
+      "kind": "quotation",
+      "customer": "Blue Zing Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 59250.0,
+      "settled": 0.0,
+      "outstanding": 59250.0,
+      "lines": [
+        {
+          "name": "[34808] 33 Warehouse RACK Gray 1800X600X2000MM",
+          "qty": 15.0,
+          "total": 59250.0
+        }
+      ]
+    },
     {
       "id": 1132,
       "ref": "S01136",
