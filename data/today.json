@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:45:43Z",
+  "generatedAt": "2026-12-05T10:01:14Z",
   "cash": {
     "total": 5353.0,
     "count": 6
   },
   "transfer": {
-    "total": 7000.0,
-    "count": 5
+    "total": 10670.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -96,6 +96,38 @@
           "name": "[70099] Cake Cup Paper 8.5cm 1000pcs",
           "qty": 5.0,
           "total": 350.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00909",
+      "customer": "Concord Mart A-6",
+      "amount": 1900.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:53",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
+          "qty": 2.0,
+          "total": 1900.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00910",
+      "customer": "Jetty Point C-7",
+      "amount": 1770.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:59",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 2.0,
+          "total": 1770.0
         }
       ]
     },
@@ -242,8 +274,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 5,
-      "total": 7000.0
+      "count": 7,
+      "total": 10670.0
     },
     {
       "name": "Cash",

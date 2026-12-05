@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T09:45:54Z",
-  "openCount": 217,
-  "openTotal": 2654767.2,
-  "quotationCount": 139,
-  "quotationTotal": 1642186.75,
+  "generatedAt": "2026-12-05T10:01:24Z",
+  "openCount": 215,
+  "openTotal": 2651097.2,
+  "quotationCount": 137,
+  "quotationTotal": 1638516.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -611,9 +611,9 @@
     },
     {
       "date": "2026-12-05",
-      "count": 5,
-      "outstanding": 50605.0,
-      "total": 50605.0
+      "count": 3,
+      "outstanding": 46935.0,
+      "total": 46935.0
     }
   ],
   "quotations": [
@@ -687,44 +687,6 @@
           "name": "[2C-WHT-SS-2000-X01] #2C White Single Side 2000mm x1",
           "qty": 2.0,
           "total": 3500.0
-        }
-      ]
-    },
-    {
-      "id": 1138,
-      "ref": "S01142",
-      "kind": "quotation",
-      "customer": "Concord Mart",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-05",
-      "expires": "2027-01-04",
-      "total": 1900.0,
-      "settled": 0.0,
-      "outstanding": 1900.0,
-      "lines": [
-        {
-          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
-          "qty": 2.0,
-          "total": 1900.0
-        }
-      ]
-    },
-    {
-      "id": 1134,
-      "ref": "S01138",
-      "kind": "quotation",
-      "customer": "Jetty Point C-7",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-05",
-      "expires": "2027-01-04",
-      "total": 1770.0,
-      "settled": 0.0,
-      "outstanding": 1770.0,
-      "lines": [
-        {
-          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
-          "qty": 2.0,
-          "total": 1770.0
         }
       ]
     },
