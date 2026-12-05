@@ -24760,14 +24760,14 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T15:01:10Z",
+      "generatedAt": "2026-12-05T15:15:43Z",
       "pos": {
         "total": 118.0,
         "count": 2
       },
       "regularSales": {
-        "total": 17105.0,
-        "count": 12
+        "total": 17425.0,
+        "count": 13
       },
       "pendingQuotations": {
         "total": 118185.0,
@@ -24778,8 +24778,8 @@
         "count": 6
       },
       "transfer": {
-        "total": 11870.0,
-        "count": 8
+        "total": 12190.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -25008,6 +25008,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00912",
+          "customer": "Sales",
+          "amount": 320.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:14",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+              "qty": 1.0,
+              "total": 320.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000815",
           "customer": "Walk-in",
           "amount": 100.0,
@@ -25057,13 +25073,21 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 180.0,
+        "count": 1
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Redfox spray paint white 2NOS \u00b7 Redfox spray paint black 1NOS  \u00b7 Nagarajan",
+          "amount": 180.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:15"
+        }
+      ],
       "till": {
         "opening": 2422.0,
-        "expectedClosing": 7775.0,
+        "expectedClosing": 7595.0,
         "counted": null,
         "difference": null,
         "closed": false,
