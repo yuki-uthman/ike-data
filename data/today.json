@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:15:44Z",
+  "generatedAt": "2026-12-05T09:31:05Z",
   "cash": {
     "total": 2833.0,
     "count": 5
   },
   "transfer": {
-    "total": 5935.0,
-    "count": 4
+    "total": 7000.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -60,6 +60,32 @@
           "name": "[70099] Cake Cup Paper 8.5cm 1000pcs",
           "qty": 5.0,
           "total": 350.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00907",
+      "customer": "Treasure H-1",
+      "amount": 1065.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:29",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
         }
       ]
     },
@@ -180,8 +206,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 5935.0
+      "count": 5,
+      "total": 7000.0
     },
     {
       "name": "Cash",

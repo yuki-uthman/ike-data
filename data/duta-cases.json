@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T09:15:58Z",
-  "totalCases": 602.0,
+  "generatedAt": "2026-12-05T09:31:22Z",
+  "totalCases": 605.0,
   "quoted": {
-    "cases": 134.0,
-    "orders": 13
+    "cases": 131.0,
+    "orders": 12
   },
   "products": [
     {
@@ -236,9 +236,9 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 15.0,
+      "cases": 16.0,
       "profitBasis": "sold",
-      "profitPct": 3.0
+      "profitPct": 3.1
     },
     {
       "id": 2054,
@@ -246,7 +246,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 2.0,
+      "cases": 3.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -266,9 +266,9 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 7.0,
+      "cases": 8.0,
       "profitBasis": "sold",
-      "profitPct": 1.0
+      "profitPct": 1.5
     },
     {
       "id": 2060,
@@ -465,9 +465,9 @@
           "productId": 2052,
           "cases": 30.0,
           "cost": 313.52,
-          "netPrice": 323.08,
-          "profitPerCase": 9.56,
-          "profit": 286.8
+          "netPrice": 323.43,
+          "profitPerCase": 9.91,
+          "profit": 297.3
         },
         {
           "productId": 2054,
@@ -489,9 +489,9 @@
           "productId": 2058,
           "cases": 50.0,
           "cost": 313.52,
-          "netPrice": 316.66,
-          "profitPerCase": 3.14,
-          "profit": 157.0
+          "netPrice": 318.17,
+          "profitPerCase": 4.65,
+          "profit": 232.5
         },
         {
           "productId": 2060,
@@ -1284,6 +1284,16 @@
       "orders": 1,
       "byProduct": {
         "2070": 1.0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "cases": 3.0,
+      "orders": 1,
+      "byProduct": {
+        "2052": 1.0,
+        "2054": 1.0,
+        "2058": 1.0
       }
     }
   ]

@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T09:15:53Z",
+  "generatedAt": "2026-12-05T09:31:14Z",
   "openCount": 216,
-  "openTotal": 2652362.2,
+  "openTotal": 2652867.2,
   "quotationCount": 138,
-  "quotationTotal": 1639781.75,
+  "quotationTotal": 1640286.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -612,8 +612,8 @@
     {
       "date": "2026-12-05",
       "count": 4,
-      "outstanding": 48200.0,
-      "total": 48200.0
+      "outstanding": 48705.0,
+      "total": 48705.0
     }
   ],
   "quotations": [
@@ -625,9 +625,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-05",
       "expires": "2027-01-04",
-      "total": 38630.0,
+      "total": 38430.0,
       "settled": 0.0,
-      "outstanding": 38630.0,
+      "outstanding": 38430.0,
       "lines": [
         {
           "name": "[2C-BLK-SS-2000-X07] #2C Black Single Side 2000mm x7",
@@ -657,7 +657,7 @@
         {
           "name": "[2C-BLK-ER-1800-X01] #2C Black End Rack 1800mm x1",
           "qty": 2.0,
-          "total": 3000.0
+          "total": 2800.0
         }
       ]
     },
@@ -691,6 +691,25 @@
       ]
     },
     {
+      "id": 1134,
+      "ref": "S01138",
+      "kind": "quotation",
+      "customer": "Jetty Point C-7",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 1770.0,
+      "settled": 0.0,
+      "outstanding": 1770.0,
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 2.0,
+          "total": 1770.0
+        }
+      ]
+    },
+    {
       "id": 1124,
       "ref": "S01128",
       "kind": "quotation",
@@ -709,35 +728,6 @@
         },
         {
           "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        }
-      ]
-    },
-    {
-      "id": 1133,
-      "ref": "S01137",
-      "kind": "quotation",
-      "customer": "Treasure H-1",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-05",
-      "expires": "2027-01-04",
-      "total": 1065.0,
-      "settled": 0.0,
-      "outstanding": 1065.0,
-      "lines": [
-        {
-          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
           "qty": 1.0,
           "total": 355.0
         }
