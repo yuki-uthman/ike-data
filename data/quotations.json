@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T04:31:05Z",
-  "openCount": 213,
-  "openTotal": 2604982.2,
-  "quotationCount": 135,
-  "quotationTotal": 1592401.75,
+  "generatedAt": "2026-12-05T04:45:52Z",
+  "openCount": 214,
+  "openTotal": 2606437.2,
+  "quotationCount": 136,
+  "quotationTotal": 1593856.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -611,12 +611,36 @@
     },
     {
       "date": "2026-12-05",
-      "count": 1,
-      "outstanding": 820.0,
-      "total": 820.0
+      "count": 2,
+      "outstanding": 2275.0,
+      "total": 2275.0
     }
   ],
   "quotations": [
+    {
+      "id": 1124,
+      "ref": "S01128",
+      "kind": "quotation",
+      "customer": "Thandiya Fihaara I-7",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 1455.0,
+      "settled": 0.0,
+      "outstanding": 1455.0,
+      "lines": [
+        {
+          "name": "Hanger Plastic A17 (Case 144pcs)",
+          "qty": 2.0,
+          "total": 1100.0
+        },
+        {
+          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        }
+      ]
+    },
     {
       "id": 1123,
       "ref": "S01127",
@@ -1593,7 +1617,7 @@
       "id": 851,
       "ref": "S00855",
       "kind": "quotation",
-      "customer": "Thandiya Fihaara Adh.Dhangethi 791-6047",
+      "customer": "Thandiya Fihaara I-7",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-11",
       "expires": "2026-12-11",
@@ -1699,7 +1723,7 @@
       "id": 813,
       "ref": "S00817",
       "kind": "quotation",
-      "customer": "Thandiya Fihaara Adh.Dhangethi 791-6047",
+      "customer": "Thandiya Fihaara I-7",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-08",
       "expires": "2026-12-08",
