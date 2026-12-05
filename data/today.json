@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T06:45:41Z",
+  "generatedAt": "2026-12-05T07:01:12Z",
   "cash": {
     "total": 2833.0,
     "count": 5
   },
   "transfer": {
-    "total": 5115.0,
-    "count": 3
+    "total": 5935.0,
+    "count": 4
   },
   "other": {
     "total": 0,
@@ -76,6 +76,22 @@
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
           "qty": 1.0,
           "total": 885.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00906",
+      "customer": "Meenash Cafe Dhiggaru K-8",
+      "amount": 820.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:57",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+          "qty": 2.0,
+          "total": 820.0
         }
       ]
     },
@@ -164,8 +180,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 5115.0
+      "count": 4,
+      "total": 5935.0
     },
     {
       "name": "Cash",
