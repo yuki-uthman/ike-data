@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T10:01:14Z",
+  "generatedAt": "2026-12-05T10:15:49Z",
   "cash": {
     "total": 5353.0,
     "count": 6
   },
   "transfer": {
-    "total": 10670.0,
-    "count": 7
+    "total": 11870.0,
+    "count": 8
   },
   "other": {
     "total": 0,
@@ -128,6 +128,22 @@
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
           "qty": 2.0,
           "total": 1770.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00911",
+      "customer": "Concord Mart A-6",
+      "amount": 1200.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "15:15",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
+          "qty": 1.0,
+          "total": 1200.0
         }
       ]
     },
@@ -274,8 +290,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 7,
-      "total": 10670.0
+      "count": 8,
+      "total": 11870.0
     },
     {
       "name": "Cash",
