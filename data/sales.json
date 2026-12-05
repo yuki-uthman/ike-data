@@ -24760,14 +24760,14 @@
     },
     {
       "date": "2026-12-05",
-      "generatedAt": "2026-12-05T05:01:11Z",
+      "generatedAt": "2026-12-05T05:15:40Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 2090.0,
-        "count": 1
+        "total": 2975.0,
+        "count": 2
       },
       "pendingQuotations": {
         "total": 2275.0,
@@ -24778,8 +24778,8 @@
         "count": 1
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 885.0,
+        "count": 1
       },
       "other": {
         "total": 0,
@@ -24814,6 +24814,22 @@
               "name": "[70099] Cake Cup Paper 8.5cm 1000pcs",
               "qty": 5.0,
               "total": 350.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00901",
+          "customer": "Bless Mart C-14",
+          "amount": 885.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:02",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 1.0,
+              "total": 885.0
             }
           ]
         }
