@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-05T09:31:14Z",
-  "openCount": 216,
-  "openTotal": 2652867.2,
-  "quotationCount": 138,
-  "quotationTotal": 1640286.75,
+  "generatedAt": "2026-12-05T09:45:54Z",
+  "openCount": 217,
+  "openTotal": 2654767.2,
+  "quotationCount": 139,
+  "quotationTotal": 1642186.75,
   "orderCount": 78,
   "orderTotal": 1012580.45,
   "days": [
@@ -611,9 +611,9 @@
     },
     {
       "date": "2026-12-05",
-      "count": 4,
-      "outstanding": 48705.0,
-      "total": 48705.0
+      "count": 5,
+      "outstanding": 50605.0,
+      "total": 50605.0
     }
   ],
   "quotations": [
@@ -687,6 +687,25 @@
           "name": "[2C-WHT-SS-2000-X01] #2C White Single Side 2000mm x1",
           "qty": 2.0,
           "total": 3500.0
+        }
+      ]
+    },
+    {
+      "id": 1138,
+      "ref": "S01142",
+      "kind": "quotation",
+      "customer": "Concord Mart",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-05",
+      "expires": "2027-01-04",
+      "total": 1900.0,
+      "settled": 0.0,
+      "outstanding": 1900.0,
+      "lines": [
+        {
+          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
+          "qty": 2.0,
+          "total": 1900.0
         }
       ]
     },
