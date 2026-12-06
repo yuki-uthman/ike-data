@@ -24653,32 +24653,58 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T06:15:42Z",
+      "generatedAt": "2026-12-06T06:30:57Z",
       "pos": {
         "total": 262.0,
         "count": 3
       },
       "regularSales": {
-        "total": 5020.0,
-        "count": 5
+        "total": 8110.0,
+        "count": 6
       },
       "pendingQuotations": {
-        "total": 3090.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 2197.0,
         "count": 4
       },
       "transfer": {
-        "total": 3085.0,
-        "count": 4
+        "total": 6175.0,
+        "count": 5
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00920",
+          "customer": "Scoop N Smiles  Hassan Shathir Q-10",
+          "amount": 3090.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:23",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "PET Cup 90U - 12oz (Case 1000pcs)",
+              "qty": 1.0,
+              "total": 2200.0
+            },
+            {
+              "name": "PET Cup 90U - 12oz",
+              "qty": 1000.0,
+              "total": 500.0
+            },
+            {
+              "name": "Paper straw 12 mm 100 pcs(bundle)",
+              "qty": 6.0,
+              "total": 390.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00877",
           "customer": "Zilaal Mart R-1",
