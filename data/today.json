@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T06:45:42Z",
+  "generatedAt": "2026-12-06T07:01:09Z",
   "cash": {
     "total": 2197.0,
     "count": 4
   },
   "transfer": {
-    "total": 6175.0,
-    "count": 5
+    "total": 8575.0,
+    "count": 6
   },
   "other": {
     "total": 0,
@@ -39,6 +39,22 @@
           "name": "Paper straw 12 mm 100 pcs(bundle)",
           "qty": 6.0,
           "total": 390.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00921",
+      "customer": "Ehkala Packaging",
+      "amount": 2400.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:56",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
+          "qty": 2.0,
+          "total": 2400.0
         }
       ]
     },
@@ -240,8 +256,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 6130.0
+      "count": 5,
+      "total": 8530.0
     },
     {
       "name": "Cash",
