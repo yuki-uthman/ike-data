@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T12:01:14Z",
+  "generatedAt": "2026-12-06T12:15:54Z",
   "cash": {
     "total": 2810.0,
     "count": 6
   },
   "transfer": {
-    "total": 21315.0,
-    "count": 9
+    "total": 21784.0,
+    "count": 11
   },
   "other": {
     "total": 0,
@@ -252,6 +252,22 @@
       ]
     },
     {
+      "ref": "Ike - 000822",
+      "customer": "Walk-in",
+      "amount": 360.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "17:01",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70037] Gas Regulator (High Pressure)",
+          "qty": 1.0,
+          "total": 360.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000819",
       "customer": "Walk-in",
       "amount": 127.0,
@@ -310,6 +326,22 @@
       ]
     },
     {
+      "ref": "Ike - 000823",
+      "customer": "Walk-in",
+      "amount": 109.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "17:15",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[01893] Mosquito Racket 47*19cm JY-777",
+          "qty": 1.0,
+          "total": 109.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00916 (Ike - 000817)",
       "customer": "United Huvadhoo Holding PVT LTD",
       "amount": 90.0,
@@ -358,8 +390,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 2,
-      "total": 155.0
+      "count": 4,
+      "total": 624.0
     }
   ],
   "cashOut": {

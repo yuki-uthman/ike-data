@@ -24653,10 +24653,10 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T12:01:14Z",
+      "generatedAt": "2026-12-06T12:15:54Z",
       "pos": {
-        "total": 485.0,
-        "count": 5
+        "total": 954.0,
+        "count": 7
       },
       "regularSales": {
         "total": 23640.0,
@@ -24671,8 +24671,8 @@
         "count": 6
       },
       "transfer": {
-        "total": 21315.0,
-        "count": 9
+        "total": 21784.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24915,6 +24915,22 @@
           ]
         },
         {
+          "ref": "Ike - 000822",
+          "customer": "Walk-in",
+          "amount": 360.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:01",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70037] Gas Regulator (High Pressure)",
+              "qty": 1.0,
+              "total": 360.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000819",
           "customer": "Walk-in",
           "amount": 127.0,
@@ -24969,6 +24985,22 @@
               "name": "Bagasse Plate 9\" Geo Peck",
               "qty": 1.0,
               "total": 110.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000823",
+          "customer": "Walk-in",
+          "amount": 109.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:15",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01893] Mosquito Racket 47*19cm JY-777",
+              "qty": 1.0,
+              "total": 109.0
             }
           ]
         },
