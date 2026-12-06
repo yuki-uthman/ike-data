@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-06T09:45:56Z",
-  "openCount": 218,
-  "openTotal": 2715147.2,
-  "quotationCount": 140,
-  "quotationTotal": 1704566.75,
+  "generatedAt": "2026-12-06T10:01:25Z",
+  "openCount": 219,
+  "openTotal": 2730897.2,
+  "quotationCount": 141,
+  "quotationTotal": 1720316.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -617,12 +617,41 @@
     },
     {
       "date": "2026-12-06",
-      "count": 1,
-      "outstanding": 6180.0,
-      "total": 6180.0
+      "count": 2,
+      "outstanding": 21930.0,
+      "total": 21930.0
     }
   ],
   "quotations": [
+    {
+      "id": 1152,
+      "ref": "S01156",
+      "kind": "quotation",
+      "customer": "Shott",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-06",
+      "expires": "2027-01-05",
+      "total": 15750.0,
+      "settled": 0.0,
+      "outstanding": 15750.0,
+      "lines": [
+        {
+          "name": "#37 Black Double Side 1500mm",
+          "qty": 2.0,
+          "total": 9000.0
+        },
+        {
+          "name": "#37 Black End Shelf",
+          "qty": 2.0,
+          "total": 3900.0
+        },
+        {
+          "name": "[70161] Vegetable Rack 4 Square Baskets",
+          "qty": 1.0,
+          "total": 2850.0
+        }
+      ]
+    },
     {
       "id": 1150,
       "ref": "S01154",
