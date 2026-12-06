@@ -24653,14 +24653,14 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T16:31:04Z",
+      "generatedAt": "2026-12-06T16:45:46Z",
       "pos": {
         "total": 1036.0,
         "count": 10
       },
       "regularSales": {
-        "total": 23640.0,
-        "count": 10
+        "total": 24890.0,
+        "count": 11
       },
       "pendingQuotations": {
         "total": 24705.0,
@@ -24671,8 +24671,8 @@
         "count": 7
       },
       "transfer": {
-        "total": 21861.0,
-        "count": 13
+        "total": 23111.0,
+        "count": 14
       },
       "other": {
         "total": 0,
@@ -24821,6 +24821,27 @@
               "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
               "qty": 1.0,
               "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00925",
+          "customer": "Sales",
+          "amount": 1250.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:44",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
+              "qty": 3.0,
+              "total": 750.0
+            },
+            {
+              "name": "[3040] Mix-Lah Iced Tea Premix Mixberry Tea",
+              "qty": 2.0,
+              "total": 500.0
             }
           ]
         },
