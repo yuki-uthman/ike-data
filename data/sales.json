@@ -24653,14 +24653,14 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T11:31:00Z",
+      "generatedAt": "2026-12-06T11:45:46Z",
       "pos": {
-        "total": 375.0,
-        "count": 4
+        "total": 485.0,
+        "count": 5
       },
       "regularSales": {
-        "total": 11640.0,
-        "count": 9
+        "total": 23640.0,
+        "count": 10
       },
       "pendingQuotations": {
         "total": 21930.0,
@@ -24671,14 +24671,30 @@
         "count": 6
       },
       "transfer": {
-        "total": 9205.0,
-        "count": 7
+        "total": 21315.0,
+        "count": 9
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00924",
+          "customer": "Coco Mellow G-1",
+          "amount": 12000.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:37",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RACK37LED] 37 LED Board",
+              "qty": 8.0,
+              "total": 12000.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00920",
           "customer": "Scoop N Smiles  Hassan Shathir Q-10",
@@ -24937,6 +24953,22 @@
               "name": "[70016] Storage Fridge Box Plastic White 22x7x13.5cm #313",
               "qty": 1.0,
               "total": 19.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000821",
+          "customer": "Walk-in",
+          "amount": 110.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "16:32",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Geo Peck",
+              "qty": 1.0,
+              "total": 110.0
             }
           ]
         },
