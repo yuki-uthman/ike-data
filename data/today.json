@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T06:01:09Z",
+  "generatedAt": "2026-12-06T06:15:42Z",
   "cash": {
-    "total": 2070.0,
-    "count": 3
+    "total": 2197.0,
+    "count": 4
   },
   "transfer": {
     "total": 3085.0,
@@ -162,6 +162,22 @@
       ]
     },
     {
+      "ref": "Ike - 000819",
+      "customer": "Walk-in",
+      "amount": 127.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:12",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Bagasse Plate 7\"",
+          "qty": 1.0,
+          "total": 127.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00916 (Ike - 000817)",
       "customer": "United Huvadhoo Holding PVT LTD",
       "amount": 90.0,
@@ -204,8 +220,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 3,
-      "total": 2070.0
+      "count": 4,
+      "total": 2197.0
     },
     {
       "name": "Bank Transfer",
@@ -221,7 +237,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 1595.0,
-    "expectedClosing": 3665.0,
+    "expectedClosing": 3792.0,
     "counted": null,
     "difference": null,
     "closed": false,
