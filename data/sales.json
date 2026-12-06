@@ -24653,26 +24653,26 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T05:45:47Z",
+      "generatedAt": "2026-12-06T06:01:09Z",
       "pos": {
         "total": 135.0,
         "count": 2
       },
       "regularSales": {
-        "total": 4390.0,
-        "count": 4
+        "total": 5020.0,
+        "count": 5
       },
       "pendingQuotations": {
-        "total": 0,
-        "count": 0
+        "total": 3090.0,
+        "count": 1
       },
       "cash": {
         "total": 2070.0,
         "count": 3
       },
       "transfer": {
-        "total": 2455.0,
-        "count": 3
+        "total": 3085.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24763,6 +24763,32 @@
               "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
               "qty": 1.0,
               "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00919",
+          "customer": "Bright Moon Plus",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[2C-BLK-SHTOP-900x300] 2C Black Shelf Top 900x300mm",
+              "qty": 2.0,
+              "total": 580.0
+            },
+            {
+              "name": "2C Price Border Strip Black",
+              "qty": 2.0,
+              "total": 50.0
+            },
+            {
+              "name": "[2C-BLK-SHCLIP-285] 2C Black Shelf Clip 285mm",
+              "qty": 4.0,
+              "total": 0.0
             }
           ]
         },
