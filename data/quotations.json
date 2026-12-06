@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-06T04:31:07Z",
+  "generatedAt": "2026-12-06T04:45:56Z",
   "openCount": 217,
-  "openTotal": 2722347.2,
+  "openTotal": 2720347.2,
   "quotationCount": 139,
   "quotationTotal": 1709766.75,
   "orderCount": 78,
-  "orderTotal": 1012580.45,
+  "orderTotal": 1010580.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -594,7 +594,7 @@
     {
       "date": "2026-12-02",
       "count": 1,
-      "outstanding": 19540.0,
+      "outstanding": 17540.0,
       "total": 23040.0
     },
     {
@@ -767,8 +767,8 @@
       "date": "2026-12-02",
       "expires": "2026-12-19",
       "total": 23040.0,
-      "settled": 3500.0,
-      "outstanding": 19540.0,
+      "settled": 5500.0,
+      "outstanding": 17540.0,
       "lines": [
         {
           "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
