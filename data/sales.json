@@ -24653,14 +24653,14 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T08:45:42Z",
+      "generatedAt": "2026-12-06T09:01:20Z",
       "pos": {
         "total": 262.0,
         "count": 3
       },
       "regularSales": {
-        "total": 10510.0,
-        "count": 7
+        "total": 11140.0,
+        "count": 8
       },
       "pendingQuotations": {
         "total": 6180.0,
@@ -24671,8 +24671,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 8575.0,
-        "count": 6
+        "total": 9205.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -24805,6 +24805,22 @@
               "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
               "qty": 1.0,
               "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00922",
+          "customer": "Blooms Supplies",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:59",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90051] Milkshake Powder Hazelnut Chocolate",
+              "qty": 3.0,
+              "total": 630.0
             }
           ]
         },
