@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-06T15:01:31Z",
-  "openCount": 218,
-  "openTotal": 2718897.2,
-  "quotationCount": 140,
-  "quotationTotal": 1708316.75,
+  "generatedAt": "2026-12-06T15:15:56Z",
+  "openCount": 219,
+  "openTotal": 2730467.2,
+  "quotationCount": 141,
+  "quotationTotal": 1719886.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -570,8 +570,8 @@
     {
       "date": "2026-11-28",
       "count": 6,
-      "outstanding": 55950.0,
-      "total": 55950.0
+      "outstanding": 66635.0,
+      "total": 66635.0
     },
     {
       "date": "2026-11-29",
@@ -617,9 +617,9 @@
     },
     {
       "date": "2026-12-06",
-      "count": 2,
-      "outstanding": 21930.0,
-      "total": 21930.0
+      "count": 3,
+      "outstanding": 22815.0,
+      "total": 22815.0
     }
   ],
   "quotations": [
@@ -678,6 +678,25 @@
           "name": "[2C-WHT-SHCLIP-285] 2C White Shelf Clip 285mm",
           "qty": 4.0,
           "total": 0.0
+        }
+      ]
+    },
+    {
+      "id": 1154,
+      "ref": "S01158",
+      "kind": "quotation",
+      "customer": "Koobe E-08",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-06",
+      "expires": "2027-01-05",
+      "total": 885.0,
+      "settled": 0.0,
+      "outstanding": 885.0,
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 1.0,
+          "total": 885.0
         }
       ]
     },
@@ -950,29 +969,49 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-28",
       "expires": "2026-12-28",
-      "total": 26500.0,
+      "total": 37185.0,
       "settled": 0.0,
-      "outstanding": 26500.0,
+      "outstanding": 37185.0,
       "lines": [
         {
           "name": "[2C-BLK-DS-2000-X01] #2C Black Double Side 2000mm x1",
-          "qty": 4.0,
-          "total": 11200.0
+          "qty": 2.0,
+          "total": 5600.0
         },
         {
           "name": "[2C-BLK-SS-2000-X01] #2C Black Single Side 2000mm x1",
-          "qty": 4.0,
-          "total": 7000.0
+          "qty": 2.0,
+          "total": 3500.0
         },
         {
           "name": "[70186] Trolley Stand 5 Layer Black",
-          "qty": 1.0,
-          "total": 1900.0
+          "qty": 2.0,
+          "total": 3800.0
         },
         {
           "name": "[70146] Hook Slat 12\"",
           "qty": 400.0,
           "total": 6400.0
+        },
+        {
+          "name": "[2C-BLK-ER-1800-X01] #2C Black End Rack 1800mm x1",
+          "qty": 2.0,
+          "total": 3000.0
+        },
+        {
+          "name": "[70196] Cash Counter 6ftx2ft",
+          "qty": 1.0,
+          "total": 7035.0
+        },
+        {
+          "name": "[79687] Hook Slat with 7 Pegs",
+          "qty": 50.0,
+          "total": 2250.0
+        },
+        {
+          "name": "[70140] Hook Net 10\"",
+          "qty": 400.0,
+          "total": 5600.0
         }
       ]
     },
