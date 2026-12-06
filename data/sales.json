@@ -24653,7 +24653,7 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T17:31:05Z",
+      "generatedAt": "2026-12-06T17:45:44Z",
       "pos": {
         "total": 1036.0,
         "count": 10
@@ -25112,10 +25112,17 @@
         }
       ],
       "cashOut": {
-        "total": 60.0,
-        "count": 2
+        "total": 2560.0,
+        "count": 3
       },
       "cashOutTransactions": [
+        {
+          "reason": "Owners drawing--Aaisha mam",
+          "amount": 2500.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:43"
+        },
         {
           "reason": "Redfox Spray paint --Nagarajan",
           "amount": 45.0,
@@ -25133,7 +25140,7 @@
       ],
       "till": {
         "opening": 1595.0,
-        "expectedClosing": 4350.0,
+        "expectedClosing": 1850.0,
         "counted": null,
         "difference": null,
         "closed": false,
