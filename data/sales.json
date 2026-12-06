@@ -24653,14 +24653,14 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T05:15:42Z",
+      "generatedAt": "2026-12-06T05:30:56Z",
       "pos": {
         "total": 90.0,
         "count": 1
       },
       "regularSales": {
-        "total": 3980.0,
-        "count": 3
+        "total": 4390.0,
+        "count": 4
       },
       "pendingQuotations": {
         "total": 0,
@@ -24671,8 +24671,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 2000.0,
-        "count": 1
+        "total": 2410.0,
+        "count": 2
       },
       "other": {
         "total": 0,
@@ -24763,6 +24763,22 @@
               "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
               "qty": 1.0,
               "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00918",
+          "customer": "Jizee I.3",
+          "amount": 410.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:28",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+              "qty": 1.0,
+              "total": 410.0
             }
           ]
         },
