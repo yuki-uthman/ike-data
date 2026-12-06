@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:15:46Z",
+  "generatedAt": "2026-12-06T11:31:00Z",
   "cash": {
-    "total": 2310.0,
-    "count": 5
+    "total": 2810.0,
+    "count": 6
   },
   "transfer": {
     "total": 9205.0,
@@ -188,6 +188,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00923",
+      "customer": "H.Miz",
+      "amount": 500.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:30",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 50.0,
+          "total": 500.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00918",
       "customer": "Jizee I.3",
       "amount": 410.0,
@@ -304,8 +320,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 2310.0
+      "count": 6,
+      "total": 2810.0
     },
     {
       "name": "Bank Transfer",
@@ -321,7 +337,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 1595.0,
-    "expectedClosing": 3905.0,
+    "expectedClosing": 4405.0,
     "counted": null,
     "difference": null,
     "closed": false,
