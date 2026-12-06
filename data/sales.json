@@ -24653,10 +24653,10 @@
     },
     {
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T05:30:56Z",
+      "generatedAt": "2026-12-06T05:45:47Z",
       "pos": {
-        "total": 90.0,
-        "count": 1
+        "total": 135.0,
+        "count": 2
       },
       "regularSales": {
         "total": 4390.0,
@@ -24671,8 +24671,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 2410.0,
-        "count": 2
+        "total": 2455.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24811,6 +24811,22 @@
               "name": "[09805] Towel 042-0980 30*30cm",
               "qty": 10.0,
               "total": 90.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000818",
+          "customer": "Walk-in",
+          "amount": 45.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "10:36",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70064] Sponge Nogot 10 pcs#26",
+              "qty": 1.0,
+              "total": 45.0
             }
           ]
         }
