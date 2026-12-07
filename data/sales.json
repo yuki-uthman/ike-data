@@ -24830,22 +24830,22 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T09:01:21Z",
+      "generatedAt": "2026-12-07T09:15:44Z",
       "pos": {
-        "total": 300.0,
-        "count": 1
+        "total": 364.0,
+        "count": 2
       },
       "regularSales": {
         "total": 10745.0,
         "count": 4
       },
       "pendingQuotations": {
-        "total": 4440.0,
+        "total": 2640.0,
         "count": 3
       },
       "cash": {
-        "total": 300.0,
-        "count": 1
+        "total": 364.0,
+        "count": 2
       },
       "transfer": {
         "total": 10745.0,
@@ -24965,6 +24965,22 @@
               "total": 300.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000830",
+          "customer": "Walk-in",
+          "amount": 64.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:15",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[25084] Spoon Small Flatware Ss#7 Green",
+              "qty": 2.0,
+              "total": 64.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24974,7 +24990,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2293.0,
-        "expectedClosing": 2593.0,
+        "expectedClosing": 2657.0,
         "counted": null,
         "difference": null,
         "closed": false,
