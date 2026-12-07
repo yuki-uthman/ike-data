@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T05:31:03Z",
+  "generatedAt": "2026-12-07T05:45:45Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 3590.0,
-    "count": 1
+    "total": 5940.0,
+    "count": 2
   },
   "other": {
     "total": 0,
@@ -36,14 +36,30 @@
           "total": 700.0
         }
       ]
+    },
+    {
+      "ref": "INV/2026/00927",
+      "customer": "I Select E-16",
+      "amount": 2350.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:43",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
+          "qty": 1.0,
+          "total": 2350.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 1,
-      "total": 3590.0
+      "count": 2,
+      "total": 5940.0
     }
   ],
   "cashOut": {
