@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-07T08:45:58Z",
+  "generatedAt": "2026-12-07T09:01:29Z",
   "openCount": 223,
-  "openTotal": 2744597.2,
+  "openTotal": 2744897.2,
   "quotationCount": 145,
-  "quotationTotal": 1734016.75,
+  "quotationTotal": 1734316.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -624,37 +624,32 @@
     {
       "date": "2026-12-07",
       "count": 2,
-      "outstanding": 4140.0,
-      "total": 4140.0
+      "outstanding": 4440.0,
+      "total": 4440.0
     }
   ],
   "quotations": [
     {
-      "id": 1162,
-      "ref": "S01166",
+      "id": 1164,
+      "ref": "S01168",
       "kind": "quotation",
-      "customer": "Miracle E-1",
+      "customer": "Guestbox Maldives Pvt Ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-07",
       "expires": "2027-01-06",
-      "total": 3100.0,
+      "total": 3400.0,
       "settled": 0.0,
-      "outstanding": 3100.0,
+      "outstanding": 3400.0,
       "lines": [
         {
-          "name": "PET Cup 90U - 12oz (Case 1000pcs)",
-          "qty": 1.0,
-          "total": 2200.0
+          "name": "Soklin Floor Cleaner Rose (Pink) - Case (6pcs, 800 ml)",
+          "qty": 10.0,
+          "total": 1600.0
         },
         {
-          "name": "PET Cup 90U - 12oz",
-          "qty": 1000.0,
-          "total": 500.0
-        },
-        {
-          "name": "Paper Straw Wrapped 12mm - bundle (100pcs)",
-          "qty": 5.0,
-          "total": 400.0
+          "name": "[1069257] Soklin Floor Cleaner Rose (Pink / Merah) - Case (12pcs, 400 ml)",
+          "qty": 10.0,
+          "total": 1800.0
         }
       ]
     },
