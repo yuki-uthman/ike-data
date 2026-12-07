@@ -24830,14 +24830,14 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T10:15:43Z",
+      "generatedAt": "2026-12-07T10:30:59Z",
       "pos": {
         "total": 394.0,
         "count": 3
       },
       "regularSales": {
-        "total": 10745.0,
-        "count": 4
+        "total": 18845.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 12140.0,
@@ -24848,14 +24848,35 @@
         "count": 2
       },
       "transfer": {
-        "total": 10775.0,
-        "count": 5
+        "total": 18875.0,
+        "count": 6
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00930",
+          "customer": "Fams Mart Hulhumale",
+          "amount": 8100.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "15:16",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70161] Vegetable Rack 4 Square Baskets",
+              "qty": 2.0,
+              "total": 5700.0
+            },
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 1.0,
+              "total": 2400.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00926",
           "customer": "Paper Plus G-2",
