@@ -24830,10 +24830,10 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T10:01:13Z",
+      "generatedAt": "2026-12-07T10:15:43Z",
       "pos": {
-        "total": 364.0,
-        "count": 2
+        "total": 394.0,
+        "count": 3
       },
       "regularSales": {
         "total": 10745.0,
@@ -24848,8 +24848,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 10745.0,
-        "count": 4
+        "total": 10775.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24979,6 +24979,22 @@
               "name": "[25084] Spoon Small Flatware Ss#7 Green",
               "qty": 2.0,
               "total": 64.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000831",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "15:12",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Softergent Magnolia Berries (Red) (700 gr)",
+              "qty": 1.0,
+              "total": 30.0
             }
           ]
         }
