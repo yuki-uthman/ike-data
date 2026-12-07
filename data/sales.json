@@ -24830,10 +24830,10 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T17:31:04Z",
+      "generatedAt": "2026-12-07T17:45:44Z",
       "pos": {
-        "total": 1510.0,
-        "count": 10
+        "total": 1648.0,
+        "count": 11
       },
       "regularSales": {
         "total": 21195.0,
@@ -24844,8 +24844,8 @@
         "count": 6
       },
       "cash": {
-        "total": 434.0,
-        "count": 4
+        "total": 572.0,
+        "count": 5
       },
       "transfer": {
         "total": 22271.0,
@@ -25057,6 +25057,22 @@
           ]
         },
         {
+          "ref": "Ike - 000839",
+          "customer": "Walk-in",
+          "amount": 138.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:41",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70045] Kids slipper",
+              "qty": 2.0,
+              "total": 138.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000832",
           "customer": "Walk-in",
           "amount": 116.0,
@@ -25178,7 +25194,7 @@
       ],
       "till": {
         "opening": 2293.0,
-        "expectedClosing": 2707.0,
+        "expectedClosing": 2845.0,
         "counted": null,
         "difference": null,
         "closed": false,
