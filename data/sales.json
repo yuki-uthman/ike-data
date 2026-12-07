@@ -24830,14 +24830,14 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T05:15:45Z",
+      "generatedAt": "2026-12-07T05:31:03Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 3590.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 1040.0,
@@ -24848,14 +24848,36 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 3590.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/00926",
+          "customer": "Paper Plus G-2",
+          "amount": 3590.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:16",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
+              "qty": 1.0,
+              "total": 2890.0
+            },
+            {
+              "name": "[70055] Laundry Basket A 1601",
+              "qty": 4.0,
+              "total": 700.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
