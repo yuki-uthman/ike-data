@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-07T09:46:59Z",
-  "openCount": 223,
-  "openTotal": 2743097.2,
-  "quotationCount": 145,
-  "quotationTotal": 1732516.75,
+  "generatedAt": "2026-12-07T10:01:24Z",
+  "openCount": 224,
+  "openTotal": 2752597.2,
+  "quotationCount": 146,
+  "quotationTotal": 1742016.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -623,12 +623,31 @@
     },
     {
       "date": "2026-12-07",
-      "count": 2,
-      "outstanding": 2640.0,
-      "total": 2640.0
+      "count": 3,
+      "outstanding": 12140.0,
+      "total": 12140.0
     }
   ],
   "quotations": [
+    {
+      "id": 1165,
+      "ref": "S01169",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-07",
+      "expires": "2027-01-06",
+      "total": 9500.0,
+      "settled": 0.0,
+      "outstanding": 9500.0,
+      "lines": [
+        {
+          "name": "[8342-C1000] Aluminium Foil Box 8342 (Case 1000pcs)",
+          "qty": 5.0,
+          "total": 9500.0
+        }
+      ]
+    },
     {
       "id": 1164,
       "ref": "S01168",
