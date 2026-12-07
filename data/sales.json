@@ -24830,14 +24830,14 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T12:31:07Z",
+      "generatedAt": "2026-12-07T12:45:50Z",
       "pos": {
-        "total": 1495.0,
-        "count": 9
+        "total": 1510.0,
+        "count": 10
       },
       "regularSales": {
-        "total": 18845.0,
-        "count": 5
+        "total": 21195.0,
+        "count": 6
       },
       "pendingQuotations": {
         "total": 72690.0,
@@ -24848,8 +24848,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 19906.0,
-        "count": 10
+        "total": 22271.0,
+        "count": 12
       },
       "other": {
         "total": 0,
@@ -24921,6 +24921,22 @@
               "name": "Paper Straw Wrapped 12mm - bundle (100pcs)",
               "qty": 5.0,
               "total": 400.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00931",
+          "customer": "Tharafana Pvt Ltd",
+          "amount": 2350.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:44",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
+              "qty": 1.0,
+              "total": 2350.0
             }
           ]
         },
@@ -25111,6 +25127,22 @@
               "name": "Soklin Softergent Magnolia Berries (Red) (700 gr)",
               "qty": 1.0,
               "total": 30.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000838",
+          "customer": "Walk-in",
+          "amount": 15.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:44",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[731015129508] Sponge 5pcs WJ631",
+              "qty": 1.0,
+              "total": 15.0
             }
           ]
         },
