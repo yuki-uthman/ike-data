@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-07T05:01:24Z",
+  "generatedAt": "2026-12-07T05:15:52Z",
   "openCount": 223,
   "openTotal": 2745087.2,
-  "quotationCount": 145,
-  "quotationTotal": 1734506.75,
-  "orderCount": 78,
-  "orderTotal": 1010580.45,
+  "quotationCount": 144,
+  "quotationTotal": 1730916.75,
+  "orderCount": 79,
+  "orderTotal": 1014170.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -632,7 +632,7 @@
     {
       "id": 1159,
       "ref": "S01163",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Paper Plus G-2",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-07",
