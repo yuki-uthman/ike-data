@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T11:01:17Z",
+  "generatedAt": "2026-12-07T11:15:45Z",
   "cash": {
     "total": 364.0,
     "count": 2
   },
   "transfer": {
-    "total": 18875.0,
-    "count": 6
+    "total": 18991.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -148,6 +148,32 @@
       ]
     },
     {
+      "ref": "Ike - 000832",
+      "customer": "Walk-in",
+      "amount": 116.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "16:08",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02137] Plastic container round big 02061",
+          "qty": 1.0,
+          "total": 59.0
+        },
+        {
+          "name": "[02138] Plastic container round medium 02061",
+          "qty": 1.0,
+          "total": 45.0
+        },
+        {
+          "name": "[02067] Flower Pot 18x14cm E230x180",
+          "qty": 2.0,
+          "total": 12.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000830",
       "customer": "Walk-in",
       "amount": 64.0,
@@ -196,8 +222,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 1,
-      "total": 30.0
+      "count": 2,
+      "total": 146.0
     }
   ],
   "cashOut": {
