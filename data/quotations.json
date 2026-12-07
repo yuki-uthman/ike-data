@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-07T18:45:58Z",
+  "generatedAt": "2026-12-07T19:01:25Z",
   "openCount": 225,
   "openTotal": 2815077.2,
   "quotationCount": 147,
@@ -626,6 +626,12 @@
       "count": 5,
       "outstanding": 82720.0,
       "total": 82720.0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
