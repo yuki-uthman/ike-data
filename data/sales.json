@@ -24830,10 +24830,10 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T12:15:45Z",
+      "generatedAt": "2026-12-07T12:31:07Z",
       "pos": {
-        "total": 775.0,
-        "count": 7
+        "total": 1495.0,
+        "count": 9
       },
       "regularSales": {
         "total": 18845.0,
@@ -24848,8 +24848,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 19186.0,
-        "count": 8
+        "total": 19906.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24972,6 +24972,27 @@
           ]
         },
         {
+          "ref": "Ike - 000836",
+          "customer": "Walk-in",
+          "amount": 450.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:24",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "PET Lid 90 Dome Lid",
+              "qty": 150.0,
+              "total": 225.0
+            },
+            {
+              "name": "PET Cup 90U - 12oz",
+              "qty": 150.0,
+              "total": 225.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000829",
           "customer": "Walk-in",
           "amount": 300.0,
@@ -24984,6 +25005,22 @@
               "name": "[0100T] Paper salad bowl 1000 ML",
               "qty": 2.0,
               "total": 300.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000837",
+          "customer": "Walk-in",
+          "amount": 270.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:27",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01608] Glass Jug 800ml#11",
+              "qty": 1.0,
+              "total": 270.0
             }
           ]
         },
