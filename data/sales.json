@@ -24830,10 +24830,10 @@
     },
     {
       "date": "2026-12-07",
-      "generatedAt": "2026-12-07T11:15:45Z",
+      "generatedAt": "2026-12-07T11:31:03Z",
       "pos": {
-        "total": 510.0,
-        "count": 4
+        "total": 705.0,
+        "count": 5
       },
       "regularSales": {
         "total": 18845.0,
@@ -24848,8 +24848,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 18991.0,
-        "count": 7
+        "total": 19186.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24984,6 +24984,22 @@
               "name": "[0100T] Paper salad bowl 1000 ML",
               "qty": 2.0,
               "total": 300.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000833",
+          "customer": "Walk-in",
+          "amount": 195.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "16:18",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid White (1 liter)",
+              "qty": 3.0,
+              "total": 195.0
             }
           ]
         },
