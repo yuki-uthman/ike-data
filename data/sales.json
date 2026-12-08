@@ -24844,26 +24844,26 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-08T12:45:44Z",
+      "generatedAt": "2026-12-08T13:01:19Z",
       "pos": {
         "total": 82.0,
         "count": 3
       },
       "regularSales": {
-        "total": 20578.0,
-        "count": 7
+        "total": 26978.0,
+        "count": 9
       },
       "pendingQuotations": {
-        "total": 6400.0,
-        "count": 2
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 55.0,
         "count": 2
       },
       "transfer": {
-        "total": 20605.0,
-        "count": 8
+        "total": 27005.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24909,6 +24909,38 @@
               "name": "PET Lid 90 Dome Lid (Case 1000pcs)",
               "qty": 1.0,
               "total": 500.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00940",
+          "customer": "Guestbox Maldives Pvt Ltd",
+          "amount": 3200.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:53",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+              "qty": 10.0,
+              "total": 3200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00939",
+          "customer": "Guestbox Maldives Pvt Ltd",
+          "amount": 3200.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+              "qty": 10.0,
+              "total": 3200.0
             }
           ]
         },
