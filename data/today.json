@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T17:31:05Z",
+  "generatedAt": "2026-12-08T17:45:45Z",
   "cash": {
     "total": 194.0,
     "count": 3
   },
   "transfer": {
-    "total": 32705.0,
-    "count": 11
+    "total": 33025.0,
+    "count": 12
   },
   "other": {
     "total": 0,
@@ -217,6 +217,22 @@
       ]
     },
     {
+      "ref": "Ike - 000844",
+      "customer": "Walk-in",
+      "amount": 320.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "22:35",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 1.0,
+          "total": 320.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000843",
       "customer": "Walk-in",
       "amount": 139.0,
@@ -289,16 +305,16 @@
       "total": 32678.0
     },
     {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 2,
+      "total": 347.0
+    },
+    {
       "name": "Cash",
       "method": "cash",
       "count": 3,
       "total": 194.0
-    },
-    {
-      "name": "Bank Transfer",
-      "method": "transfer",
-      "count": 1,
-      "total": 27.0
     }
   ],
   "cashOut": {
