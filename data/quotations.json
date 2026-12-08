@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-08T12:16:01Z",
-  "openCount": 225,
-  "openTotal": 2819552.2,
-  "quotationCount": 147,
-  "quotationTotal": 1808971.75,
+  "generatedAt": "2026-12-08T12:31:17Z",
+  "openCount": 226,
+  "openTotal": 2821755.2,
+  "quotationCount": 148,
+  "quotationTotal": 1811174.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -629,9 +629,9 @@
     },
     {
       "date": "2026-12-08",
-      "count": 2,
-      "outstanding": 6400.0,
-      "total": 6400.0
+      "count": 3,
+      "outstanding": 8603.0,
+      "total": 8603.0
     }
   ],
   "quotations": [
@@ -670,6 +670,40 @@
           "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
           "qty": 10.0,
           "total": 3200.0
+        }
+      ]
+    },
+    {
+      "id": 1175,
+      "ref": "S01179",
+      "kind": "quotation",
+      "customer": "Four Sons Mart",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-08",
+      "expires": "2027-01-07",
+      "total": 2203.0,
+      "settled": 0.0,
+      "outstanding": 2203.0,
+      "lines": [
+        {
+          "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
+          "qty": 2.0,
+          "total": 678.0
+        },
+        {
+          "name": "Chuba Cassava Chips Cheese - Case (16pcs, 125 gr)",
+          "qty": 1.0,
+          "total": 300.0
+        },
+        {
+          "name": "[70182] Gas Burner ( High Pressure )",
+          "qty": 1.0,
+          "total": 800.0
+        },
+        {
+          "name": "Gas Burner Table",
+          "qty": 1.0,
+          "total": 425.0
         }
       ]
     },

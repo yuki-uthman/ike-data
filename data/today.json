@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T12:15:46Z",
+  "generatedAt": "2026-12-08T12:31:03Z",
   "cash": {
     "total": 55.0,
     "count": 2
   },
   "transfer": {
-    "total": 18375.0,
-    "count": 6
+    "total": 18402.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -149,6 +149,22 @@
       ]
     },
     {
+      "ref": "Ike - 000842",
+      "customer": "Walk-in",
+      "amount": 27.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "17:22",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[6933890366755] Glass deli 328 ml",
+          "qty": 1.0,
+          "total": 27.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000841",
       "customer": "Walk-in",
       "amount": 20.0,
@@ -177,6 +193,12 @@
       "method": "cash",
       "count": 2,
       "total": 55.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 1,
+      "total": 27.0
     }
   ],
   "cashOut": {

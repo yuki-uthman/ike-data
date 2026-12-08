@@ -24844,26 +24844,26 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-08T12:15:46Z",
+      "generatedAt": "2026-12-08T12:31:03Z",
       "pos": {
-        "total": 55.0,
-        "count": 2
+        "total": 82.0,
+        "count": 3
       },
       "regularSales": {
         "total": 18375.0,
         "count": 6
       },
       "pendingQuotations": {
-        "total": 6400.0,
-        "count": 2
+        "total": 8603.0,
+        "count": 3
       },
       "cash": {
         "total": 55.0,
         "count": 2
       },
       "transfer": {
-        "total": 18375.0,
-        "count": 6
+        "total": 18402.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -24999,6 +24999,22 @@
               "name": "[01777] Plastic Container 250ml#2083",
               "qty": 1.0,
               "total": 35.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000842",
+          "customer": "Walk-in",
+          "amount": 27.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:22",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[6933890366755] Glass deli 328 ml",
+              "qty": 1.0,
+              "total": 27.0
             }
           ]
         },
