@@ -2,20 +2,36 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T11:45:45Z",
+  "generatedAt": "2026-12-08T12:01:16Z",
   "cash": {
-    "total": 35.0,
-    "count": 1
+    "total": 55.0,
+    "count": 2
   },
   "transfer": {
-    "total": 6755.0,
-    "count": 4
+    "total": 18375.0,
+    "count": 6
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00936",
+      "customer": "Inmaa Trade F-13",
+      "amount": 11200.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:49",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
+          "qty": 4.0,
+          "total": 11200.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/00935",
       "customer": "Havaa Trade I-2",
@@ -80,6 +96,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00937",
+      "customer": "Blooms Supplies",
+      "amount": 420.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:54",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90035] Milkshake Powder Strawberry",
+          "qty": 2.0,
+          "total": 420.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00933",
       "customer": "Sunset Treat",
       "amount": 330.0,
@@ -115,20 +147,36 @@
           "total": 35.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000841",
+      "customer": "Walk-in",
+      "amount": 20.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:53",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[01791] Brush Sponge 4 inch #35",
+          "qty": 1.0,
+          "total": 20.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 6755.0
+      "count": 6,
+      "total": 18375.0
     },
     {
       "name": "Cash",
       "method": "cash",
-      "count": 1,
-      "total": 35.0
+      "count": 2,
+      "total": 55.0
     }
   ],
   "cashOut": {
@@ -138,7 +186,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2845.0,
-    "expectedClosing": 2880.0,
+    "expectedClosing": 2900.0,
     "counted": null,
     "difference": null,
     "closed": false,
