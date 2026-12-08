@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T15:01:16Z",
+  "generatedAt": "2026-12-08T15:15:46Z",
   "cash": {
     "total": 55.0,
     "count": 2
@@ -265,13 +265,35 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 150.0,
+    "count": 3
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Self-adhesive Tape--Naahid",
+      "amount": 130.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:14"
+    },
+    {
+      "reason": "Super Glue--Nagarajan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:13"
+    },
+    {
+      "reason": "Gate pass--Nagarajan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:12"
+    }
+  ],
   "till": {
     "opening": 2845.0,
-    "expectedClosing": 2900.0,
+    "expectedClosing": 2750.0,
     "counted": null,
     "difference": null,
     "closed": false,
