@@ -24844,26 +24844,26 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-08T12:31:03Z",
+      "generatedAt": "2026-12-08T12:45:44Z",
       "pos": {
         "total": 82.0,
         "count": 3
       },
       "regularSales": {
-        "total": 18375.0,
-        "count": 6
+        "total": 20578.0,
+        "count": 7
       },
       "pendingQuotations": {
-        "total": 8603.0,
-        "count": 3
+        "total": 6400.0,
+        "count": 2
       },
       "cash": {
         "total": 55.0,
         "count": 2
       },
       "transfer": {
-        "total": 18402.0,
-        "count": 7
+        "total": 20605.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24909,6 +24909,37 @@
               "name": "PET Lid 90 Dome Lid (Case 1000pcs)",
               "qty": 1.0,
               "total": 500.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00938",
+          "customer": "Four Sons Mart E-10",
+          "amount": 2203.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:41",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70182] Gas Burner ( High Pressure )",
+              "qty": 1.0,
+              "total": 800.0
+            },
+            {
+              "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
+              "qty": 2.0,
+              "total": 678.0
+            },
+            {
+              "name": "Gas Burner Table",
+              "qty": 1.0,
+              "total": 425.0
+            },
+            {
+              "name": "Chuba Cassava Chips Cheese - Case (16pcs, 125 gr)",
+              "qty": 1.0,
+              "total": 300.0
             }
           ]
         },
