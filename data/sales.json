@@ -24844,14 +24844,14 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-08T16:45:45Z",
+      "generatedAt": "2026-12-08T17:01:15Z",
       "pos": {
         "total": 221.0,
         "count": 4
       },
       "regularSales": {
-        "total": 26978.0,
-        "count": 9
+        "total": 32678.0,
+        "count": 10
       },
       "pendingQuotations": {
         "total": 0,
@@ -24862,8 +24862,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 27005.0,
-        "count": 10
+        "total": 32705.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24883,6 +24883,27 @@
               "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
               "qty": 4.0,
               "total": 11200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00941",
+          "customer": "naushad",
+          "amount": 5700.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70182] Gas Burner ( High Pressure )",
+              "qty": 5.0,
+              "total": 4000.0
+            },
+            {
+              "name": "Gas Burner Table",
+              "qty": 4.0,
+              "total": 1700.0
             }
           ]
         },
