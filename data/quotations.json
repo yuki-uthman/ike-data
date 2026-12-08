@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-08T11:15:57Z",
-  "openCount": 225,
-  "openTotal": 2827552.2,
-  "quotationCount": 147,
-  "quotationTotal": 1816971.75,
+  "generatedAt": "2026-12-08T11:31:11Z",
+  "openCount": 226,
+  "openTotal": 2830752.2,
+  "quotationCount": 148,
+  "quotationTotal": 1820171.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -629,9 +629,9 @@
     },
     {
       "date": "2026-12-08",
-      "count": 2,
-      "outstanding": 14400.0,
-      "total": 14400.0
+      "count": 3,
+      "outstanding": 17600.0,
+      "total": 17600.0
     }
   ],
   "quotations": [
@@ -651,6 +651,25 @@
           "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
           "qty": 4.0,
           "total": 11200.0
+        }
+      ]
+    },
+    {
+      "id": 1173,
+      "ref": "S01177",
+      "kind": "quotation",
+      "customer": "Guestbox Maldives Pvt Ltd",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-08",
+      "expires": "2027-01-07",
+      "total": 3200.0,
+      "settled": 0.0,
+      "outstanding": 3200.0,
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 10.0,
+          "total": 3200.0
         }
       ]
     },
