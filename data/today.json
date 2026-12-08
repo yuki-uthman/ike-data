@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T05:30:58Z",
+  "generatedAt": "2026-12-08T05:45:43Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 885.0,
-    "count": 1
+    "total": 1215.0,
+    "count": 2
   },
   "other": {
     "total": 0,
@@ -31,14 +31,35 @@
           "total": 885.0
         }
       ]
+    },
+    {
+      "ref": "INV/2026/00933",
+      "customer": "Sunset Treat",
+      "amount": 330.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:35",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[02440] Milkshake Powder Pistachio",
+          "qty": 1.0,
+          "total": 220.0
+        },
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Bundle (50pcs)",
+          "qty": 1.0,
+          "total": 110.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 1,
-      "total": 885.0
+      "count": 2,
+      "total": 1215.0
     }
   ],
   "cashOut": {
