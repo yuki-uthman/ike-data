@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T17:15:45Z",
+  "generatedAt": "2026-12-08T17:31:05Z",
   "cash": {
     "total": 194.0,
     "count": 3
@@ -302,8 +302,8 @@
     }
   ],
   "cashOut": {
-    "total": 150.0,
-    "count": 3
+    "total": 250.0,
+    "count": 4
   },
   "cashOutTransactions": [
     {
@@ -312,6 +312,13 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "20:14"
+    },
+    {
+      "reason": "Tea laari 5 days-- Jafar",
+      "amount": 100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:25"
     },
     {
       "reason": "Super Glue--Nagarajan",
@@ -330,7 +337,7 @@
   ],
   "till": {
     "opening": 2845.0,
-    "expectedClosing": 2889.0,
+    "expectedClosing": 2789.0,
     "counted": null,
     "difference": null,
     "closed": false,
