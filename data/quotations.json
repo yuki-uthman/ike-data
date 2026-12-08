@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-08T10:01:29Z",
-  "openCount": 224,
-  "openTotal": 2816352.2,
-  "quotationCount": 146,
-  "quotationTotal": 1805771.75,
+  "generatedAt": "2026-12-08T10:15:53Z",
+  "openCount": 225,
+  "openTotal": 2827552.2,
+  "quotationCount": 147,
+  "quotationTotal": 1816971.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -629,12 +629,31 @@
     },
     {
       "date": "2026-12-08",
-      "count": 1,
-      "outstanding": 3200.0,
-      "total": 3200.0
+      "count": 2,
+      "outstanding": 14400.0,
+      "total": 14400.0
     }
   ],
   "quotations": [
+    {
+      "id": 1172,
+      "ref": "S01176",
+      "kind": "quotation",
+      "customer": "Inmaa Trade F-13",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-08",
+      "expires": "2027-01-07",
+      "total": 11200.0,
+      "settled": 0.0,
+      "outstanding": 11200.0,
+      "lines": [
+        {
+          "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
+          "qty": 4.0,
+          "total": 11200.0
+        }
+      ]
+    },
     {
       "id": 1171,
       "ref": "S01175",
