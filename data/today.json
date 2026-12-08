@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T17:45:45Z",
+  "generatedAt": "2026-12-08T18:01:13Z",
   "cash": {
-    "total": 194.0,
-    "count": 3
+    "total": 256.0,
+    "count": 4
   },
   "transfer": {
     "total": 33025.0,
@@ -249,6 +249,32 @@
       ]
     },
     {
+      "ref": "Ike - 000845",
+      "customer": "Walk-in",
+      "amount": 62.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:59",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[01799] Hair Comb Plastic",
+          "qty": 1.0,
+          "total": 25.0
+        },
+        {
+          "name": "[02688] Sponge 4pcs*5pk#22",
+          "qty": 1.0,
+          "total": 19.0
+        },
+        {
+          "name": "[70065] Sponges 5pcs YQE07",
+          "qty": 1.0,
+          "total": 18.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000840",
       "customer": "Walk-in",
       "amount": 35.0,
@@ -313,8 +339,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 3,
-      "total": 194.0
+      "count": 4,
+      "total": 256.0
     }
   ],
   "cashOut": {
@@ -353,10 +379,10 @@
   ],
   "till": {
     "opening": 2845.0,
-    "expectedClosing": 2789.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 2851.0,
+    "counted": 2851.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
