@@ -24677,22 +24677,22 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T06:01:13Z",
+      "generatedAt": "2026-12-09T06:15:46Z",
       "pos": {
         "total": 110.0,
         "count": 1
       },
       "regularSales": {
-        "total": 7950.0,
-        "count": 2
+        "total": 8850.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 20970.0,
-        "count": 2
+        "count": 4
       },
       "cash": {
-        "total": 900.0,
-        "count": 1
+        "total": 1800.0,
+        "count": 2
       },
       "transfer": {
         "total": 7160.0,
@@ -24726,6 +24726,22 @@
               "name": "Hanger Plastic C1-10 (Case 120pcs)",
               "qty": 2.0,
               "total": 700.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00944",
+          "customer": "Meyla",
+          "amount": 900.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:04",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+              "qty": 5.0,
+              "total": 900.0
             }
           ]
         },
@@ -24769,7 +24785,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2851.0,
-        "expectedClosing": 3751.0,
+        "expectedClosing": 4651.0,
         "counted": null,
         "difference": null,
         "closed": false,
