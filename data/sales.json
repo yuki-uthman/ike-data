@@ -24677,26 +24677,26 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T10:15:43Z",
+      "generatedAt": "2026-12-09T10:31:04Z",
       "pos": {
         "total": 386.0,
         "count": 2
       },
       "regularSales": {
-        "total": 8850.0,
-        "count": 3
+        "total": 11060.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 20970.0,
-        "count": 4
+        "total": 18760.0,
+        "count": 3
       },
       "cash": {
         "total": 2076.0,
         "count": 3
       },
       "transfer": {
-        "total": 7160.0,
-        "count": 2
+        "total": 9370.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24726,6 +24726,32 @@
               "name": "Hanger Plastic C1-10 (Case 120pcs)",
               "qty": 2.0,
               "total": 700.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00945",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 2210.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "15:17",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[10007] Plastic Container T2 [case]",
+              "qty": 1.0,
+              "total": 1000.0
+            },
+            {
+              "name": "[ZILK-TR-C144] Zilk Toilet Roll (Case 144pcs)",
+              "qty": 1.0,
+              "total": 790.0
+            },
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 2.0,
+              "total": 420.0
             }
           ]
         },
