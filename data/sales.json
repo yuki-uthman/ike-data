@@ -24677,21 +24677,21 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T11:01:17Z",
+      "generatedAt": "2026-12-09T11:15:44Z",
       "pos": {
-        "total": 386.0,
-        "count": 2
+        "total": 416.0,
+        "count": 3
       },
       "regularSales": {
-        "total": 11060.0,
-        "count": 4
+        "total": 10160.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 18760.0,
         "count": 3
       },
       "cash": {
-        "total": 2076.0,
+        "total": 1206.0,
         "count": 3
       },
       "transfer": {
@@ -24756,22 +24756,6 @@
           ]
         },
         {
-          "ref": "INV/2026/00943",
-          "customer": "Meyla",
-          "amount": 900.0,
-          "method": "cash",
-          "rawMethod": "Cash",
-          "time": "10:58",
-          "source": "payment",
-          "lines": [
-            {
-              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
-              "qty": 5.0,
-              "total": 900.0
-            }
-          ]
-        },
-        {
           "ref": "INV/2026/00944",
           "customer": "Meyla",
           "amount": 900.0,
@@ -24818,6 +24802,22 @@
               "total": 110.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000848",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "16:07",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70060] Brush Toilet with Handle Plastic#38",
+              "qty": 2.0,
+              "total": 30.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24827,7 +24827,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2851.0,
-        "expectedClosing": 6727.0,
+        "expectedClosing": 6757.0,
         "counted": null,
         "difference": null,
         "closed": false,
