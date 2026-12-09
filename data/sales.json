@@ -24677,10 +24677,10 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T04:45:44Z",
+      "generatedAt": "2026-12-09T05:01:12Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 110.0,
+        "count": 1
       },
       "regularSales": {
         "total": 7050.0,
@@ -24695,8 +24695,8 @@
         "count": 0
       },
       "transfer": {
-        "total": 7050.0,
-        "count": 1
+        "total": 7160.0,
+        "count": 2
       },
       "other": {
         "total": 0,
@@ -24726,6 +24726,22 @@
               "name": "Hanger Plastic C1-10 (Case 120pcs)",
               "qty": 2.0,
               "total": 700.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000846",
+          "customer": "Walk-in",
+          "amount": 110.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "09:52",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Geo Peck",
+              "qty": 1.0,
+              "total": 110.0
             }
           ]
         }
