@@ -3,8 +3,8 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-09T17:01:46Z",
-  "totalCases": 646.0,
+  "generatedAt": "2026-12-09T17:16:04Z",
+  "totalCases": 648.0,
   "quoted": {
     "cases": 141.0,
     "orders": 13
@@ -156,9 +156,9 @@
       "size": "800 ml",
       "pack": "6 pcs",
       "active": true,
-      "cases": 26.0,
+      "cases": 27.0,
       "profitBasis": "sold",
-      "profitPct": 10.8
+      "profitPct": 10.9
     },
     {
       "id": 2038,
@@ -186,7 +186,7 @@
       "size": "800 ml",
       "pack": "6 pcs",
       "active": true,
-      "cases": 42.0,
+      "cases": 43.0,
       "profitBasis": "sold",
       "profitPct": 11.1
     },
@@ -393,9 +393,9 @@
           "productId": 2034,
           "cases": 50.0,
           "cost": 131.74,
-          "netPrice": 147.76,
-          "profitPerCase": 16.02,
-          "profit": 801.0
+          "netPrice": 147.91,
+          "profitPerCase": 16.17,
+          "profit": 808.5
         },
         {
           "productId": 2036,
@@ -417,9 +417,9 @@
           "productId": 2040,
           "cases": 50.0,
           "cost": 131.74,
-          "netPrice": 148.15,
-          "profitPerCase": 16.41,
-          "profit": 820.5
+          "netPrice": 148.24,
+          "profitPerCase": 16.5,
+          "profit": 825.0
         },
         {
           "productId": 2042,
@@ -584,9 +584,9 @@
           "productId": 2034,
           "cases": 140,
           "cost": 131.74,
-          "netPrice": 147.76,
-          "profitPerCase": 16.02,
-          "profit": 2242.8
+          "netPrice": 147.91,
+          "profitPerCase": 16.17,
+          "profit": 2263.8
         },
         {
           "productId": 2038,
@@ -600,9 +600,9 @@
           "productId": 2040,
           "cases": 140,
           "cost": 131.74,
-          "netPrice": 148.15,
-          "profitPerCase": 16.41,
-          "profit": 2297.4
+          "netPrice": 148.24,
+          "profitPerCase": 16.5,
+          "profit": 2310.0
         },
         {
           "productId": 2044,
@@ -1322,9 +1322,11 @@
     },
     {
       "date": "2026-12-09",
-      "cases": 5.0,
-      "orders": 1,
+      "cases": 7.0,
+      "orders": 2,
       "byProduct": {
+        "2034": 1.0,
+        "2040": 1.0,
         "2062": 5.0
       }
     }

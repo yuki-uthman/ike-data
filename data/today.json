@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T17:01:25Z",
+  "generatedAt": "2026-12-09T17:15:46Z",
   "cash": {
-    "total": 1957.0,
-    "count": 6
+    "total": 2285.0,
+    "count": 7
   },
   "transfer": {
     "total": 20377.0,
@@ -178,6 +178,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00949",
+      "customer": "Hassan Aziz",
+      "amount": 328.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:06",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Soklin Floor Cleaner Apple (Green) - Case (6pcs, 800 ml)",
+          "qty": 1.0,
+          "total": 164.0
+        },
+        {
+          "name": "Soklin Floor Cleaner Rose (Pink) - Case (6pcs, 800 ml)",
+          "qty": 1.0,
+          "total": 164.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000847",
       "customer": "Walk-in",
       "amount": 276.0,
@@ -305,8 +326,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 6,
-      "total": 1957.0
+      "count": 7,
+      "total": 2285.0
     },
     {
       "name": "Bank Transfer",
@@ -330,7 +351,7 @@
   ],
   "till": {
     "opening": 2851.0,
-    "expectedClosing": 7378.0,
+    "expectedClosing": 7706.0,
     "counted": null,
     "difference": null,
     "closed": false,
