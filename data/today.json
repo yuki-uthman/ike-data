@@ -2,20 +2,71 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T16:01:19Z",
+  "generatedAt": "2026-12-09T16:15:47Z",
   "cash": {
-    "total": 1357.0,
-    "count": 5
+    "total": 1957.0,
+    "count": 6
   },
   "transfer": {
-    "total": 10797.0,
-    "count": 6
+    "total": 20377.0,
+    "count": 7
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00947",
+      "customer": "Arolhi E/P E-9",
+      "amount": 9580.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:06",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 2890.0
+        },
+        {
+          "name": "PET Cup 90U - 12oz (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 2200.0
+        },
+        {
+          "name": "Bagasse Clamshell 6x6\" (Case 500pcs)",
+          "qty": 1.0,
+          "total": 2150.0
+        },
+        {
+          "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 1050.0
+        },
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 590.0
+        },
+        {
+          "name": "PET Cup 90U - 12oz",
+          "qty": 1000.0,
+          "total": 500.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 1.0,
+          "total": 200.0
+        },
+        {
+          "name": "[SBR172L-C300] Salad Bowl Rectangular Lid 172mm (Case 300pcs)",
+          "qty": 1.0,
+          "total": 0.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/00942",
       "customer": "Fairchoice A12",
@@ -107,6 +158,22 @@
           "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
           "qty": 5.0,
           "total": 900.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00948",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 600.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:14",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[10001] Wrapping Paper 12\" (Thoum) 1000pcs",
+          "qty": 1.0,
+          "total": 600.0
         }
       ]
     },
@@ -232,14 +299,14 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 10498.0
+      "count": 4,
+      "total": 20078.0
     },
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 1357.0
+      "count": 6,
+      "total": 1957.0
     },
     {
       "name": "Bank Transfer",
@@ -263,7 +330,7 @@
   ],
   "till": {
     "opening": 2851.0,
-    "expectedClosing": 6778.0,
+    "expectedClosing": 7378.0,
     "counted": null,
     "difference": null,
     "closed": false,
