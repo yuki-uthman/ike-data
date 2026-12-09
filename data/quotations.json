@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-09T05:31:12Z",
-  "openCount": 223,
-  "openTotal": 2807862.2,
-  "quotationCount": 145,
-  "quotationTotal": 1797281.75,
+  "generatedAt": "2026-12-09T05:45:52Z",
+  "openCount": 224,
+  "openTotal": 2826622.2,
+  "quotationCount": 146,
+  "quotationTotal": 1816041.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -635,12 +635,46 @@
     },
     {
       "date": "2026-12-09",
-      "count": 1,
-      "outstanding": 2210.0,
-      "total": 2210.0
+      "count": 2,
+      "outstanding": 20970.0,
+      "total": 20970.0
     }
   ],
   "quotations": [
+    {
+      "id": 1178,
+      "ref": "S01182",
+      "kind": "quotation",
+      "customer": "Namoona Hardware F-13",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-09",
+      "expires": "2027-01-08",
+      "total": 18760.0,
+      "settled": 0.0,
+      "outstanding": 18760.0,
+      "lines": [
+        {
+          "name": "[RD8-WHT-SSP-1950-X01] #RD8 White Single Perforated 1950mm x1",
+          "qty": 3.0,
+          "total": 7500.0
+        },
+        {
+          "name": "[RD8-WHT-SHTOP-900] RD8 White Shelf Top 900x300mm",
+          "qty": 14.0,
+          "total": 4060.0
+        },
+        {
+          "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
+          "qty": 28.0,
+          "total": 0.0
+        },
+        {
+          "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
+          "qty": 2.0,
+          "total": 7200.0
+        }
+      ]
+    },
     {
       "id": 1177,
       "ref": "S01181",
