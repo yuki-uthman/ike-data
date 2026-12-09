@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-09T15:46:00Z",
+  "generatedAt": "2026-12-09T16:01:30Z",
   "openCount": 223,
   "openTotal": 2824412.2,
-  "quotationCount": 145,
-  "quotationTotal": 1813831.75,
-  "orderCount": 78,
-  "orderTotal": 1010580.45,
+  "quotationCount": 144,
+  "quotationTotal": 1804251.75,
+  "orderCount": 79,
+  "orderTotal": 1020160.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -623,9 +623,9 @@
     },
     {
       "date": "2026-12-07",
-      "count": 4,
-      "outstanding": 81230.0,
-      "total": 81230.0
+      "count": 3,
+      "outstanding": 71650.0,
+      "total": 71650.0
     },
     {
       "date": "2026-12-08",
@@ -635,9 +635,9 @@
     },
     {
       "date": "2026-12-09",
-      "count": 1,
-      "outstanding": 18760.0,
-      "total": 18760.0
+      "count": 2,
+      "outstanding": 28340.0,
+      "total": 28340.0
     }
   ],
   "quotations": [
@@ -676,46 +676,12 @@
       ]
     },
     {
-      "id": 1166,
-      "ref": "S01170",
-      "kind": "quotation",
-      "customer": "Neenoo",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-07",
-      "expires": "2027-01-06",
-      "total": 60550.0,
-      "settled": 0.0,
-      "outstanding": 60550.0,
-      "lines": [
-        {
-          "name": "[RD8-WHT-SSF-1950-X03] #RD8 White Single Flat 1950mm x3",
-          "qty": 4.0,
-          "total": 37800.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X02] #RD8 White Single Perforated 1950mm x2",
-          "qty": 1.0,
-          "total": 4400.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X05] #RD8 White Single Perforated 1950mm x5",
-          "qty": 1.0,
-          "total": 10550.0
-        },
-        {
-          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
-          "qty": 4.0,
-          "total": 7800.0
-        }
-      ]
-    },
-    {
       "id": 1168,
       "ref": "S01172",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Arolhi E/P E-9",
       "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "expires": "2027-01-06",
       "total": 9580.0,
       "settled": 0.0,
@@ -760,6 +726,40 @@
           "name": "PET Cup 90U - 12oz",
           "qty": 1000.0,
           "total": 500.0
+        }
+      ]
+    },
+    {
+      "id": 1166,
+      "ref": "S01170",
+      "kind": "quotation",
+      "customer": "Neenoo",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-07",
+      "expires": "2027-01-06",
+      "total": 60550.0,
+      "settled": 0.0,
+      "outstanding": 60550.0,
+      "lines": [
+        {
+          "name": "[RD8-WHT-SSF-1950-X03] #RD8 White Single Flat 1950mm x3",
+          "qty": 4.0,
+          "total": 37800.0
+        },
+        {
+          "name": "[RD8-WHT-SSP-1950-X02] #RD8 White Single Perforated 1950mm x2",
+          "qty": 1.0,
+          "total": 4400.0
+        },
+        {
+          "name": "[RD8-WHT-SSP-1950-X05] #RD8 White Single Perforated 1950mm x5",
+          "qty": 1.0,
+          "total": 10550.0
+        },
+        {
+          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+          "qty": 4.0,
+          "total": 7800.0
         }
       ]
     },
