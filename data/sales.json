@@ -24677,22 +24677,22 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T05:45:41Z",
+      "generatedAt": "2026-12-09T06:01:13Z",
       "pos": {
         "total": 110.0,
         "count": 1
       },
       "regularSales": {
-        "total": 7050.0,
-        "count": 1
+        "total": 7950.0,
+        "count": 2
       },
       "pendingQuotations": {
         "total": 20970.0,
         "count": 2
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 900.0,
+        "count": 1
       },
       "transfer": {
         "total": 7160.0,
@@ -24730,6 +24730,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00943",
+          "customer": "Meyla",
+          "amount": 900.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "10:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+              "qty": 5.0,
+              "total": 900.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000846",
           "customer": "Walk-in",
           "amount": 110.0,
@@ -24753,7 +24769,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2851.0,
-        "expectedClosing": 2851.0,
+        "expectedClosing": 3751.0,
         "counted": null,
         "difference": null,
         "closed": false,
