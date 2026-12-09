@@ -24677,10 +24677,10 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T15:15:55Z",
+      "generatedAt": "2026-12-09T15:31:08Z",
       "pos": {
-        "total": 697.0,
-        "count": 6
+        "total": 756.0,
+        "count": 7
       },
       "regularSales": {
         "total": 11398.0,
@@ -24691,8 +24691,8 @@
         "count": 3
       },
       "cash": {
-        "total": 1298.0,
-        "count": 4
+        "total": 1357.0,
+        "count": 5
       },
       "transfer": {
         "total": 10797.0,
@@ -24867,6 +24867,22 @@
           ]
         },
         {
+          "ref": "Ike - 000852",
+          "customer": "Walk-in",
+          "amount": 59.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:18",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[6956779400357] PLASTIC BUCKET WITH LID A808 Big",
+              "qty": 1.0,
+              "total": 59.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000850",
           "customer": "Walk-in",
           "amount": 50.0,
@@ -24900,13 +24916,21 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 130.0,
+        "count": 1
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Redfox spray paint--Nagarajan",
+          "amount": 130.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:20"
+        }
+      ],
       "till": {
         "opening": 2851.0,
-        "expectedClosing": 6849.0,
+        "expectedClosing": 6778.0,
         "counted": null,
         "difference": null,
         "closed": false,
