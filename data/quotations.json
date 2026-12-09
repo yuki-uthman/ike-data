@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-09T16:31:20Z",
-  "openCount": 222,
-  "openTotal": 2814832.2,
-  "quotationCount": 144,
-  "quotationTotal": 1804251.75,
+  "generatedAt": "2026-12-09T16:45:58Z",
+  "openCount": 224,
+  "openTotal": 2819082.2,
+  "quotationCount": 146,
+  "quotationTotal": 1808501.75,
   "orderCount": 78,
   "orderTotal": 1010580.45,
   "days": [
@@ -635,9 +635,9 @@
     },
     {
       "date": "2026-12-09",
-      "count": 1,
-      "outstanding": 18760.0,
-      "total": 18760.0
+      "count": 3,
+      "outstanding": 23010.0,
+      "total": 23010.0
     }
   ],
   "quotations": [
@@ -672,6 +672,44 @@
           "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
           "qty": 2.0,
           "total": 7200.0
+        }
+      ]
+    },
+    {
+      "id": 1186,
+      "ref": "S01190",
+      "kind": "quotation",
+      "customer": "Ccs Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-09",
+      "expires": "2027-01-08",
+      "total": 2500.0,
+      "settled": 0.0,
+      "outstanding": 2500.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-SSP-1950-X01] #RD8 Gray Single Perforated 1950mm x1",
+          "qty": 1.0,
+          "total": 2500.0
+        }
+      ]
+    },
+    {
+      "id": 1185,
+      "ref": "S01189",
+      "kind": "quotation",
+      "customer": "Ccs Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-09",
+      "expires": "2027-01-08",
+      "total": 1750.0,
+      "settled": 0.0,
+      "outstanding": 1750.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-SS-2000-X01] #2C Black Single Side 2000mm x1",
+          "qty": 1.0,
+          "total": 1750.0
         }
       ]
     },
