@@ -24677,10 +24677,10 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T17:31:03Z",
+      "generatedAt": "2026-12-09T17:45:44Z",
       "pos": {
-        "total": 756.0,
-        "count": 7
+        "total": 1034.0,
+        "count": 10
       },
       "regularSales": {
         "total": 21906.0,
@@ -24691,12 +24691,12 @@
         "count": 5
       },
       "cash": {
-        "total": 2285.0,
-        "count": 7
+        "total": 2318.0,
+        "count": 9
       },
       "transfer": {
-        "total": 20377.0,
-        "count": 7
+        "total": 20622.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24902,6 +24902,22 @@
           ]
         },
         {
+          "ref": "Ike - 000855",
+          "customer": "Walk-in",
+          "amount": 245.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:45",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01645] Electric Kettle 1.8L Hoffmas#HM-2512",
+              "qty": 1.0,
+              "total": 245.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000851",
           "customer": "Walk-in",
           "amount": 139.0,
@@ -24987,6 +25003,22 @@
           ]
         },
         {
+          "ref": "Ike - 000854",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:39",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) (700 gr)",
+              "qty": 1.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000848",
           "customer": "Walk-in",
           "amount": 30.0,
@@ -25001,13 +25033,36 @@
               "total": 30.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000853",
+          "customer": "Walk-in",
+          "amount": 3.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:37",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[0012] Sponge WJ631 Loose PC",
+              "qty": 1.0,
+              "total": 3.0
+            }
+          ]
         }
       ],
       "cashOut": {
-        "total": 130.0,
-        "count": 1
+        "total": 1630.0,
+        "count": 2
       },
       "cashOutTransactions": [
+        {
+          "reason": "Owner's drawing--Aaisha mam",
+          "amount": 1500.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:44"
+        },
         {
           "reason": "Redfox spray paint--Nagarajan",
           "amount": 130.0,
@@ -25018,7 +25073,7 @@
       ],
       "till": {
         "opening": 2851.0,
-        "expectedClosing": 7706.0,
+        "expectedClosing": 6239.0,
         "counted": null,
         "difference": null,
         "closed": false,
