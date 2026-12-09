@@ -24677,26 +24677,26 @@
     },
     {
       "date": "2026-12-09",
-      "generatedAt": "2026-12-09T12:01:16Z",
+      "generatedAt": "2026-12-09T12:15:45Z",
       "pos": {
-        "total": 558.0,
-        "count": 5
+        "total": 697.0,
+        "count": 6
       },
       "regularSales": {
-        "total": 10160.0,
-        "count": 3
+        "total": 11398.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 19560.0,
-        "count": 4
+        "total": 18760.0,
+        "count": 3
       },
       "cash": {
         "total": 1298.0,
         "count": 4
       },
       "transfer": {
-        "total": 9420.0,
-        "count": 4
+        "total": 10797.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -24756,6 +24756,32 @@
           ]
         },
         {
+          "ref": "INV/2026/00946",
+          "customer": "Sales",
+          "amount": 1238.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:13",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70182] Gas Burner ( High Pressure )",
+              "qty": 1.0,
+              "total": 800.0
+            },
+            {
+              "name": "[70037] Gas Regulator (High Pressure)",
+              "qty": 1.0,
+              "total": 360.0
+            },
+            {
+              "name": "[70214] Gas Pipe ( Black )",
+              "qty": 6.0,
+              "total": 78.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00944",
           "customer": "Meyla",
           "amount": 900.0,
@@ -24784,6 +24810,22 @@
               "name": "[09888] Led Candle",
               "qty": 6.0,
               "total": 276.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000851",
+          "customer": "Walk-in",
+          "amount": 139.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:04",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01896] Led Flashlight 5V 16.5*4.1*2.8cm#716",
+              "qty": 1.0,
+              "total": 139.0
             }
           ]
         },
