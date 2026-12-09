@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-09T08:31:27Z",
+  "generatedAt": "2026-12-09T08:45:56Z",
   "openCount": 224,
   "openTotal": 2826622.2,
   "quotationCount": 146,
@@ -815,7 +815,7 @@
       "id": 1164,
       "ref": "S01168",
       "kind": "quotation",
-      "customer": "Guestbox Maldives Pvt Ltd",
+      "customer": "Guestbox Generals",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-07",
       "expires": "2027-01-06",
