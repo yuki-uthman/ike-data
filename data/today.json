@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T15:15:49Z",
+  "generatedAt": "2026-12-10T15:31:12Z",
   "cash": {
     "total": 239.0,
     "count": 3
@@ -191,8 +191,8 @@
     }
   ],
   "cashOut": {
-    "total": 50.0,
-    "count": 4
+    "total": 62.0,
+    "count": 5
   },
   "cashOutTransactions": [
     {
@@ -208,6 +208,13 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "20:12"
+    },
+    {
+      "reason": "Patta gypsum fine grey screw 20NOS--Nagarajan",
+      "amount": 12.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:17"
     },
     {
       "reason": "Super glue--Zubaid",
@@ -226,7 +233,7 @@
   ],
   "till": {
     "opening": 3539.0,
-    "expectedClosing": 3728.0,
+    "expectedClosing": 3716.0,
     "counted": null,
     "difference": null,
     "closed": false,
