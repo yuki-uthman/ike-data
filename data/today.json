@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T17:45:47Z",
+  "generatedAt": "2026-12-10T18:01:16Z",
   "cash": {
     "total": 239.0,
     "count": 3
@@ -191,10 +191,17 @@
     }
   ],
   "cashOut": {
-    "total": 62.0,
-    "count": 5
+    "total": 2562.0,
+    "count": 6
   },
   "cashOutTransactions": [
+    {
+      "reason": "Owner's drawing--Aaisha mam",
+      "amount": 2500.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:53"
+    },
     {
       "reason": "Battery Alkaline AAA--Zubaid",
       "amount": 20.0,
@@ -233,10 +240,10 @@
   ],
   "till": {
     "opening": 3539.0,
-    "expectedClosing": 3716.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 1216.0,
+    "counted": 1216.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
