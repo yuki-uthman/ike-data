@@ -24566,10 +24566,10 @@
     },
     {
       "date": "2026-12-10",
-      "generatedAt": "2026-12-10T12:01:17Z",
+      "generatedAt": "2026-12-10T12:15:47Z",
       "pos": {
-        "total": 462.0,
-        "count": 4
+        "total": 492.0,
+        "count": 5
       },
       "regularSales": {
         "total": 18585.0,
@@ -24584,8 +24584,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 18853.0,
-        "count": 4
+        "total": 18883.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24710,6 +24710,22 @@
               "name": "[02393] Dustbin Bag",
               "qty": 1.0,
               "total": 40.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000861",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:13",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[8582] Aluminium Foil Box 2 compartments 8582",
+              "qty": 10.0,
+              "total": 30.0
             }
           ]
         }
