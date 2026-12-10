@@ -1,249 +1,26 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T18:45:45Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T19:01:21Z",
   "cash": {
-    "total": 239.0,
-    "count": 3
+    "total": 0,
+    "count": 0
   },
   "transfer": {
-    "total": 18883.0,
-    "count": 5
+    "total": 0,
+    "count": 0
   },
   "other": {
     "total": 0,
     "count": 0
   },
-  "transactions": [
-    {
-      "ref": "INV/2026/00950",
-      "customer": "Kuramathi",
-      "amount": 17700.0,
-      "method": "transfer",
-      "rawMethod": "Bank",
-      "time": "09:35",
-      "source": "payment",
-      "lines": [
-        {
-          "name": "[2C-WHT-SS-2000-X03] #2C White Single Side 2000mm x3",
-          "qty": 2.0,
-          "total": 9700.0
-        },
-        {
-          "name": "[2C-WHT-DS-2000-X03] #2C White Double Side 2000mm x3",
-          "qty": 1.0,
-          "total": 8000.0
-        }
-      ]
-    },
-    {
-      "ref": "INV/2026/00951",
-      "customer": "Fairchoice A12",
-      "amount": 885.0,
-      "method": "transfer",
-      "rawMethod": "Bank",
-      "time": "10:11",
-      "source": "payment",
-      "lines": [
-        {
-          "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
-          "qty": 1.0,
-          "total": 885.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000858",
-      "customer": "Walk-in",
-      "amount": 184.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "13:54",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[09888] Led Candle",
-          "qty": 4.0,
-          "total": 184.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000857",
-      "customer": "Walk-in",
-      "amount": 114.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "09:40",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
-          "qty": 1.0,
-          "total": 60.0
-        },
-        {
-          "name": "[09805] Towel 042-0980 30*30cm",
-          "qty": 6.0,
-          "total": 54.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000859",
-      "customer": "Walk-in",
-      "amount": 84.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "13:55",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[09888] Led Candle",
-          "qty": 1.0,
-          "total": 46.0
-        },
-        {
-          "name": "[02688] Sponge 4pcs*5pk#22",
-          "qty": 1.0,
-          "total": 19.0
-        },
-        {
-          "name": "[70071] Sponge 5pcs X 6pkts #23",
-          "qty": 1.0,
-          "total": 19.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000860",
-      "customer": "Walk-in",
-      "amount": 80.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "14:17",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[02070] Flower Pot 33x31cm E360x320",
-          "qty": 2.0,
-          "total": 40.0
-        },
-        {
-          "name": "[02393] Dustbin Bag",
-          "qty": 1.0,
-          "total": 40.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000862",
-      "customer": "Walk-in",
-      "amount": 45.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:05",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[70053] Bamboo Skewer 8\"/20cm MTL",
-          "qty": 1.0,
-          "total": 45.0
-        }
-      ]
-    },
-    {
-      "ref": "Ike - 000861",
-      "customer": "Walk-in",
-      "amount": 30.0,
-      "method": "transfer",
-      "rawMethod": "Bank Transfer",
-      "time": "17:13",
-      "source": "pos",
-      "lines": [
-        {
-          "name": "[8582] Aluminium Foil Box 2 compartments 8582",
-          "qty": 10.0,
-          "total": 30.0
-        }
-      ]
-    }
-  ],
-  "methodsSeen": [
-    {
-      "name": "Bank",
-      "method": "transfer",
-      "count": 2,
-      "total": 18585.0
-    },
-    {
-      "name": "Bank Transfer",
-      "method": "transfer",
-      "count": 3,
-      "total": 298.0
-    },
-    {
-      "name": "Cash",
-      "method": "cash",
-      "count": 3,
-      "total": 239.0
-    }
-  ],
+  "transactions": [],
+  "methodsSeen": [],
   "cashOut": {
-    "total": 2562.0,
-    "count": 6
+    "total": 0,
+    "count": 0
   },
-  "cashOutTransactions": [
-    {
-      "reason": "Owner's drawing--Aaisha mam",
-      "amount": 2500.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "22:53"
-    },
-    {
-      "reason": "Battery Alkaline AAA--Zubaid",
-      "amount": 20.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:14"
-    },
-    {
-      "reason": "Gatepass --Zubaid and nagarajn",
-      "amount": 15.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:12"
-    },
-    {
-      "reason": "Patta gypsum fine grey screw 20NOS--Nagarajan",
-      "amount": 12.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:17"
-    },
-    {
-      "reason": "Super glue--Zubaid",
-      "amount": 12.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:13"
-    },
-    {
-      "reason": "Patta gypsum fine greay screw -- Zubaid",
-      "amount": 3.0,
-      "method": "cash",
-      "rawMethod": "Cash",
-      "time": "20:15"
-    }
-  ],
-  "till": {
-    "opening": 3539.0,
-    "expectedClosing": 1216.0,
-    "counted": 1216.0,
-    "difference": 0.0,
-    "closed": true,
-    "sessionCount": 1
-  }
+  "cashOutTransactions": [],
+  "till": null
 }
