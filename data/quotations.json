@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-10T05:31:12Z",
-  "openCount": 224,
-  "openTotal": 2804957.2,
-  "quotationCount": 147,
-  "quotationTotal": 1812076.75,
+  "generatedAt": "2026-12-10T05:45:58Z",
+  "openCount": 225,
+  "openTotal": 2808657.2,
+  "quotationCount": 148,
+  "quotationTotal": 1815776.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -641,12 +641,41 @@
     },
     {
       "date": "2026-12-10",
-      "count": 1,
-      "outstanding": 3575.0,
-      "total": 3575.0
+      "count": 2,
+      "outstanding": 7275.0,
+      "total": 7275.0
     }
   ],
   "quotations": [
+    {
+      "id": 1190,
+      "ref": "S01194",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-10",
+      "expires": "2027-01-09",
+      "total": 3700.0,
+      "settled": 0.0,
+      "outstanding": 3700.0,
+      "lines": [
+        {
+          "name": "[65356] Tool Box X1",
+          "qty": 20.0,
+          "total": 1100.0
+        },
+        {
+          "name": "[69059] Tool Box X2",
+          "qty": 20.0,
+          "total": 1600.0
+        },
+        {
+          "name": "[88734] Tool Box X3",
+          "qty": 10.0,
+          "total": 1000.0
+        }
+      ]
+    },
     {
       "id": 1188,
       "ref": "S01192",
