@@ -24566,10 +24566,10 @@
     },
     {
       "date": "2026-12-10",
-      "generatedAt": "2026-12-10T09:15:46Z",
+      "generatedAt": "2026-12-10T09:31:06Z",
       "pos": {
-        "total": 382.0,
-        "count": 3
+        "total": 462.0,
+        "count": 4
       },
       "regularSales": {
         "total": 18585.0,
@@ -24580,8 +24580,8 @@
         "count": 2
       },
       "cash": {
-        "total": 114.0,
-        "count": 1
+        "total": 194.0,
+        "count": 2
       },
       "transfer": {
         "total": 18853.0,
@@ -24691,6 +24691,27 @@
               "total": 19.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000860",
+          "customer": "Walk-in",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:17",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02070] Flower Pot 33x31cm E360x320",
+              "qty": 2.0,
+              "total": 40.0
+            },
+            {
+              "name": "[02393] Dustbin Bag",
+              "qty": 1.0,
+              "total": 40.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24700,7 +24721,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3539.0,
-        "expectedClosing": 3653.0,
+        "expectedClosing": 3733.0,
         "counted": null,
         "difference": null,
         "closed": false,
