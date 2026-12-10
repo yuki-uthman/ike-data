@@ -24566,10 +24566,10 @@
     },
     {
       "date": "2026-12-10",
-      "generatedAt": "2026-12-10T08:45:45Z",
+      "generatedAt": "2026-12-10T09:01:18Z",
       "pos": {
-        "total": 114.0,
-        "count": 1
+        "total": 382.0,
+        "count": 3
       },
       "regularSales": {
         "total": 18585.0,
@@ -24584,8 +24584,8 @@
         "count": 1
       },
       "transfer": {
-        "total": 18585.0,
-        "count": 2
+        "total": 18853.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24630,6 +24630,22 @@
           ]
         },
         {
+          "ref": "Ike - 000858",
+          "customer": "Walk-in",
+          "amount": 184.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "13:54",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[09888] Led Candle",
+              "qty": 4.0,
+              "total": 184.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000857",
           "customer": "Walk-in",
           "amount": 114.0,
@@ -24647,6 +24663,32 @@
               "name": "[09805] Towel 042-0980 30*30cm",
               "qty": 6.0,
               "total": 54.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000859",
+          "customer": "Walk-in",
+          "amount": 84.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "13:55",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[09888] Led Candle",
+              "qty": 1.0,
+              "total": 46.0
+            },
+            {
+              "name": "[02688] Sponge 4pcs*5pk#22",
+              "qty": 1.0,
+              "total": 19.0
+            },
+            {
+              "name": "[70071] Sponge 5pcs X 6pkts #23",
+              "qty": 1.0,
+              "total": 19.0
             }
           ]
         }
