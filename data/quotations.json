@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-11T16:31:17Z",
+  "generatedAt": "2026-12-11T16:45:42Z",
   "openCount": 225,
-  "openTotal": 2748897.2,
+  "openTotal": 2767737.2,
   "quotationCount": 148,
-  "quotationTotal": 1756016.75,
+  "quotationTotal": 1774856.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -636,8 +636,8 @@
     {
       "date": "2026-12-09",
       "count": 3,
-      "outstanding": 23010.0,
-      "total": 23010.0
+      "outstanding": 41850.0,
+      "total": 41850.0
     },
     {
       "date": "2026-12-10",
@@ -731,6 +731,35 @@
       ]
     },
     {
+      "id": 1186,
+      "ref": "S01190",
+      "kind": "quotation",
+      "customer": "Ccs Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-09",
+      "expires": "2027-01-08",
+      "total": 21340.0,
+      "settled": 0.0,
+      "outstanding": 21340.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-SSP-1950-X01] #RD8 Gray Single Perforated 1950mm x1",
+          "qty": 8.0,
+          "total": 20000.0
+        },
+        {
+          "name": "[70217] RD8 Price Border Strip Red 900mm (875)",
+          "qty": 48.0,
+          "total": 1200.0
+        },
+        {
+          "name": "[70147] Hook Mesh 10\"",
+          "qty": 10.0,
+          "total": 140.0
+        }
+      ]
+    },
+    {
       "id": 1178,
       "ref": "S01182",
       "kind": "quotation",
@@ -761,25 +790,6 @@
           "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
           "qty": 2.0,
           "total": 7200.0
-        }
-      ]
-    },
-    {
-      "id": 1186,
-      "ref": "S01190",
-      "kind": "quotation",
-      "customer": "Ccs Pvt Ltd",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-09",
-      "expires": "2027-01-08",
-      "total": 2500.0,
-      "settled": 0.0,
-      "outstanding": 2500.0,
-      "lines": [
-        {
-          "name": "[RD8-GRY-SSP-1950-X01] #RD8 Gray Single Perforated 1950mm x1",
-          "qty": 1.0,
-          "total": 2500.0
         }
       ]
     },
