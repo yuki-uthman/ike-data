@@ -24367,14 +24367,14 @@
     },
     {
       "date": "2026-12-11",
-      "generatedAt": "2026-12-11T16:46:03Z",
+      "generatedAt": "2026-12-11T17:01:18Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 71847.0,
-        "count": 4
+        "total": 72687.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 790.0,
@@ -24385,8 +24385,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 71510.0,
-        "count": 2
+        "total": 72350.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24452,6 +24452,27 @@
               "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
               "qty": 1.0,
               "total": 355.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00956",
+          "customer": "Blooms Supplies",
+          "amount": 840.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:54",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 3.0,
+              "total": 630.0
+            },
+            {
+              "name": "[90041] Milkshake Powder Red Velvet",
+              "qty": 1.0,
+              "total": 210.0
             }
           ]
         },
