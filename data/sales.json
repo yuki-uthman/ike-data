@@ -24367,22 +24367,22 @@
     },
     {
       "date": "2026-12-11",
-      "generatedAt": "2026-12-11T11:45:50Z",
+      "generatedAt": "2026-12-11T12:01:17Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 112.0,
-        "count": 1
+        "total": 337.0,
+        "count": 2
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 112.0,
-        "count": 1
+        "total": 337.0,
+        "count": 2
       },
       "transfer": {
         "total": 0,
@@ -24393,6 +24393,32 @@
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00953",
+          "customer": "Sales",
+          "amount": 225.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "16:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[01694] Multi-Purpose Grater Ss#11g",
+              "qty": 1.0,
+              "total": 113.0
+            },
+            {
+              "name": "[01700] Strainer Steel 7cm YM-055#18",
+              "qty": 3.0,
+              "total": 57.0
+            },
+            {
+              "name": "[01785] Plastic Jug with lid 500ml#906",
+              "qty": 1.0,
+              "total": 55.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00952",
           "customer": "Sales",
@@ -24422,7 +24448,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1216.0,
-        "expectedClosing": 1328.0,
+        "expectedClosing": 1553.0,
         "counted": null,
         "difference": null,
         "closed": false,
