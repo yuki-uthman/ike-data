@@ -24367,22 +24367,22 @@
     },
     {
       "date": "2026-12-11",
-      "generatedAt": "2026-12-11T11:01:18Z",
+      "generatedAt": "2026-12-11T11:15:46Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 112.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 112.0,
+        "count": 1
       },
       "transfer": {
         "total": 0,
@@ -24392,7 +24392,29 @@
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/00952",
+          "customer": "Sales",
+          "amount": 112.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "16:04",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[80203] Towel 042-0983 35*75cm",
+              "qty": 4.0,
+              "total": 76.0
+            },
+            {
+              "name": "[09805] Towel 042-0980 30*30cm",
+              "qty": 4.0,
+              "total": 36.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
@@ -24400,7 +24422,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1216.0,
-        "expectedClosing": 1216.0,
+        "expectedClosing": 1328.0,
         "counted": null,
         "difference": null,
         "closed": false,
