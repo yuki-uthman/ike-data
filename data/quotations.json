@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-11T15:45:55Z",
-  "openCount": 226,
-  "openTotal": 2809447.2,
-  "quotationCount": 149,
-  "quotationTotal": 1816566.75,
+  "generatedAt": "2026-12-11T16:01:28Z",
+  "openCount": 225,
+  "openTotal": 2748897.2,
+  "quotationCount": 148,
+  "quotationTotal": 1756016.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -623,9 +623,9 @@
     },
     {
       "date": "2026-12-07",
-      "count": 3,
-      "outstanding": 71650.0,
-      "total": 71650.0
+      "count": 2,
+      "outstanding": 11100.0,
+      "total": 11100.0
     },
     {
       "date": "2026-12-08",
@@ -799,40 +799,6 @@
           "name": "[2C-BLK-SS-2000-X01] #2C Black Single Side 2000mm x1",
           "qty": 1.0,
           "total": 1750.0
-        }
-      ]
-    },
-    {
-      "id": 1166,
-      "ref": "S01170",
-      "kind": "quotation",
-      "customer": "Neenoo",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-07",
-      "expires": "2027-01-06",
-      "total": 60550.0,
-      "settled": 0.0,
-      "outstanding": 60550.0,
-      "lines": [
-        {
-          "name": "[RD8-WHT-SSF-1950-X03] #RD8 White Single Flat 1950mm x3",
-          "qty": 4.0,
-          "total": 37800.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X02] #RD8 White Single Perforated 1950mm x2",
-          "qty": 1.0,
-          "total": 4400.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X05] #RD8 White Single Perforated 1950mm x5",
-          "qty": 1.0,
-          "total": 10550.0
-        },
-        {
-          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
-          "qty": 4.0,
-          "total": 7800.0
         }
       ]
     },
