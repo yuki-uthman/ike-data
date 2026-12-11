@@ -3,19 +3,6 @@
   "currency": "MVR",
   "days": [
     {
-      "date": "2026-10-13",
-      "generatedAt": "2026-10-13T18:45:52Z",
-      "confirmed": {
-        "total": 0,
-        "count": 0
-      },
-      "pending": {
-        "total": 1800.0,
-        "count": 1
-      },
-      "categories": []
-    },
-    {
       "date": "2026-10-14",
       "generatedAt": "2026-10-14T18:45:55Z",
       "confirmed": {
@@ -772,6 +759,19 @@
     {
       "date": "2026-12-11",
       "generatedAt": "2026-12-11T18:45:53Z",
+      "confirmed": {
+        "total": 0,
+        "count": 0
+      },
+      "pending": {
+        "total": 0,
+        "count": 0
+      },
+      "categories": []
+    },
+    {
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-11T19:01:22Z",
       "confirmed": {
         "total": 0,
         "count": 0
