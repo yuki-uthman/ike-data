@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-11T12:16:01Z",
-  "openCount": 225,
-  "openTotal": 2808657.2,
-  "quotationCount": 148,
-  "quotationTotal": 1815776.75,
+  "generatedAt": "2026-12-11T12:31:14Z",
+  "openCount": 226,
+  "openTotal": 2809447.2,
+  "quotationCount": 149,
+  "quotationTotal": 1816566.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -647,12 +647,36 @@
     },
     {
       "date": "2026-12-11",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 790.0,
+      "total": 790.0
     }
   ],
   "quotations": [
+    {
+      "id": 1193,
+      "ref": "S01197",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-11",
+      "expires": "2027-01-10",
+      "total": 790.0,
+      "settled": 0.0,
+      "outstanding": 790.0,
+      "lines": [
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 590.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 1.0,
+          "total": 200.0
+        }
+      ]
+    },
     {
       "id": 1190,
       "ref": "S01194",
