@@ -24010,32 +24010,84 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T11:15:43Z",
+      "generatedAt": "2026-12-12T11:31:01Z",
       "pos": {
         "total": 545.0,
         "count": 4
       },
       "regularSales": {
-        "total": 7355.0,
-        "count": 6
+        "total": 35760.0,
+        "count": 9
       },
       "pendingQuotations": {
-        "total": 33332.0,
-        "count": 4
+        "total": 36307.0,
+        "count": 5
       },
       "cash": {
         "total": 3525.0,
         "count": 4
       },
       "transfer": {
-        "total": 4375.0,
-        "count": 6
+        "total": 32780.0,
+        "count": 9
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00964",
+          "customer": "Ccs Pvt Ltd",
+          "amount": 21340.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:26",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-GRY-SSP-1950-X01] #RD8 Gray Single Perforated 1950mm x1",
+              "qty": 8.0,
+              "total": 20000.0
+            },
+            {
+              "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
+              "qty": 48.0,
+              "total": 1200.0
+            },
+            {
+              "name": "[70147] Hook Mesh 10\"",
+              "qty": 10.0,
+              "total": 140.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00963",
+          "customer": "Hassan Haleem Ali / Hdh Nolhivaran B-9",
+          "amount": 6180.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:26",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[2C-WHT-DS-2000-X01] #2C White Double Side 2000mm x1",
+              "qty": 2.0,
+              "total": 5600.0
+            },
+            {
+              "name": "[2C-WHT-SHTOP-900x300] 2C White Shelf Top 900x300mm",
+              "qty": 2.0,
+              "total": 580.0
+            },
+            {
+              "name": "[2C-WHT-SHCLIP-285] 2C White Shelf Clip 285mm",
+              "qty": 4.0,
+              "total": 0.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00962",
           "customer": "United Huvadhoo Holding PVT LTD",
@@ -24121,6 +24173,22 @@
               "name": "[01010] Paper Straw 8mm",
               "qty": 40.0,
               "total": 960.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00965",
+          "customer": "MHD B-13",
+          "amount": 885.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:27",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 1.0,
+              "total": 885.0
             }
           ]
         },
