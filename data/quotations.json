@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T09:31:09Z",
+  "generatedAt": "2026-12-12T09:45:58Z",
   "openCount": 230,
-  "openTotal": 2802037.2,
+  "openTotal": 2801954.2,
   "quotationCount": 153,
-  "quotationTotal": 1809156.75,
+  "quotationTotal": 1809073.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -654,8 +654,8 @@
     {
       "date": "2026-12-12",
       "count": 5,
-      "outstanding": 34300.0,
-      "total": 34300.0
+      "outstanding": 34217.0,
+      "total": 34217.0
     }
   ],
   "quotations": [
@@ -748,14 +748,19 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-12",
       "expires": "2027-01-11",
-      "total": 420.0,
+      "total": 337.0,
       "settled": 0.0,
-      "outstanding": 420.0,
+      "outstanding": 337.0,
       "lines": [
         {
           "name": "Sponge Green D6 4pcs",
-          "qty": 20.0,
-          "total": 420.0
+          "qty": 7.0,
+          "total": 147.0
+        },
+        {
+          "name": "[6972518000053] Sponge D5 5pcs",
+          "qty": 10.0,
+          "total": 190.0
         }
       ]
     },

@@ -24010,22 +24010,22 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T09:30:59Z",
+      "generatedAt": "2026-12-12T09:45:50Z",
       "pos": {
         "total": 545.0,
         "count": 4
       },
       "regularSales": {
-        "total": 4890.0,
-        "count": 5
+        "total": 7355.0,
+        "count": 6
       },
       "pendingQuotations": {
-        "total": 34300.0,
+        "total": 34217.0,
         "count": 5
       },
       "cash": {
-        "total": 1060.0,
-        "count": 3
+        "total": 3525.0,
+        "count": 4
       },
       "transfer": {
         "total": 4375.0,
@@ -24036,6 +24036,42 @@
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00962",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 2465.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:45",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
+              "qty": 1.0,
+              "total": 1225.0
+            },
+            {
+              "name": "Mojito Syrup - Yuzu 1kg",
+              "qty": 2.0,
+              "total": 420.0
+            },
+            {
+              "name": "Mojito Syrup Nutifres - Strawberry 1kg",
+              "qty": 2.0,
+              "total": 310.0
+            },
+            {
+              "name": "[ZILK-TR-B24] Zilk Toilet Roll (Bundle 24pcs)",
+              "qty": 2.0,
+              "total": 270.0
+            },
+            {
+              "name": "Maggi Seasoning",
+              "qty": 1.0,
+              "total": 240.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00960",
           "customer": "Naeem E-10",
@@ -24228,7 +24264,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1553.0,
-        "expectedClosing": 2613.0,
+        "expectedClosing": 5078.0,
         "counted": null,
         "difference": null,
         "closed": false,
