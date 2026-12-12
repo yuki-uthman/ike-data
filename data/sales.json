@@ -24010,7 +24010,7 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T17:01:16Z",
+      "generatedAt": "2026-12-12T17:15:44Z",
       "pos": {
         "total": 579.0,
         "count": 6
@@ -24384,13 +24384,21 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 80.0,
+        "count": 1
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Tea money 2 days --Jafar",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:15"
+        }
+      ],
       "till": {
         "opening": 1553.0,
-        "expectedClosing": 5112.0,
+        "expectedClosing": 5032.0,
         "counted": null,
         "difference": null,
         "closed": false,
