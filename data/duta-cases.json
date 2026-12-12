@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T05:45:58Z",
-  "totalCases": 680.0,
+  "generatedAt": "2026-12-12T06:01:24Z",
+  "totalCases": 685.0,
   "quoted": {
-    "cases": 146.0,
-    "orders": 14
+    "cases": 141.0,
+    "orders": 13
   },
   "products": [
     {
@@ -226,7 +226,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 9.0,
+      "cases": 10.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -236,7 +236,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 17.0,
+      "cases": 18.0,
       "profitBasis": "sold",
       "profitPct": 3.2
     },
@@ -246,7 +246,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 3.0,
+      "cases": 4.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -266,9 +266,9 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 10.0,
+      "cases": 11.0,
       "profitBasis": "sold",
-      "profitPct": 2.1
+      "profitPct": 2.3
     },
     {
       "id": 2060,
@@ -276,7 +276,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 3.0,
+      "cases": 4.0,
       "profitBasis": "sold",
       "profitPct": 0.0
     },
@@ -465,9 +465,9 @@
           "productId": 2052,
           "cases": 30.0,
           "cost": 313.52,
-          "netPrice": 323.74,
-          "profitPerCase": 10.22,
-          "profit": 306.6
+          "netPrice": 324.02,
+          "profitPerCase": 10.5,
+          "profit": 315.0
         },
         {
           "productId": 2054,
@@ -489,15 +489,15 @@
           "productId": 2058,
           "cases": 50.0,
           "cost": 313.52,
-          "netPrice": 320.28,
-          "profitPerCase": 6.76,
-          "profit": 338.0
+          "netPrice": 321.04,
+          "profitPerCase": 7.52,
+          "profit": 376.0
         },
         {
           "productId": 2060,
           "cases": 40.0,
           "cost": 313.52,
-          "netPrice": 300.61,
+          "netPrice": 307.63,
           "profitPerCase": 0.0,
           "profit": 0.0
         },
@@ -1339,6 +1339,18 @@
         "2060": 1.0,
         "2070": 15.0,
         "2072": 15.0
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "cases": 5.0,
+      "orders": 1,
+      "byProduct": {
+        "2050": 1.0,
+        "2052": 1.0,
+        "2054": 1.0,
+        "2058": 1.0,
+        "2060": 1.0
       }
     }
   ]

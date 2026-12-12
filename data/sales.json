@@ -24010,32 +24010,68 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T05:45:43Z",
+      "generatedAt": "2026-12-12T06:01:12Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 1845.0,
-        "count": 2
+        "total": 4250.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 1775.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 960.0,
         "count": 1
       },
       "transfer": {
-        "total": 885.0,
-        "count": 1
+        "total": 3290.0,
+        "count": 3
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00960",
+          "customer": "Naeem E-10",
+          "amount": 1775.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:59",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            },
+            {
+              "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            },
+            {
+              "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            },
+            {
+              "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            },
+            {
+              "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00958",
           "customer": "Nams Pvt Ltd",
@@ -24065,6 +24101,32 @@
               "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
               "qty": 1.0,
               "total": 885.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00959",
+          "customer": "Blooms Supplies",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[90041] Milkshake Powder Red Velvet",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[90043] Milkshake Powder Butterscotch",
+              "qty": 1.0,
+              "total": 210.0
             }
           ]
         }
