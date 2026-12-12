@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T04:31:17Z",
-  "openCount": 225,
-  "openTotal": 2767737.2,
-  "quotationCount": 148,
-  "quotationTotal": 1774856.75,
+  "generatedAt": "2026-12-12T04:45:51Z",
+  "openCount": 227,
+  "openTotal": 2769822.2,
+  "quotationCount": 150,
+  "quotationTotal": 1776941.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -653,12 +653,50 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 2,
+      "outstanding": 2085.0,
+      "total": 2085.0
     }
   ],
   "quotations": [
+    {
+      "id": 1197,
+      "ref": "S01201",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-12",
+      "expires": "2027-01-11",
+      "total": 1200.0,
+      "settled": 0.0,
+      "outstanding": 1200.0,
+      "lines": [
+        {
+          "name": "Paper Straw 8mm (Case 5000pcs)",
+          "qty": 1.0,
+          "total": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 1196,
+      "ref": "S01200",
+      "kind": "quotation",
+      "customer": "Aguma Trade A-6",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-12",
+      "expires": "2027-01-11",
+      "total": 885.0,
+      "settled": 0.0,
+      "outstanding": 885.0,
+      "lines": [
+        {
+          "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
+          "qty": 1.0,
+          "total": 885.0
+        }
+      ]
+    },
     {
       "id": 1193,
       "ref": "S01197",
