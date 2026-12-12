@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T06:31:00Z",
+  "generatedAt": "2026-12-12T06:45:44Z",
   "cash": {
     "total": 960.0,
     "count": 1
   },
   "transfer": {
-    "total": 3290.0,
-    "count": 3
+    "total": 3930.0,
+    "count": 4
   },
   "other": {
     "total": 0,
@@ -85,6 +85,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00961",
+      "customer": "My View E-13",
+      "amount": 640.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:36",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 1.0,
+          "total": 320.0
+        },
+        {
+          "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
+          "qty": 1.0,
+          "total": 320.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00959",
       "customer": "Blooms Supplies",
       "amount": 630.0,
@@ -115,8 +136,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 3290.0
+      "count": 4,
+      "total": 3930.0
     },
     {
       "name": "Cash",
