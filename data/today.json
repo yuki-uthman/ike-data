@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T12:31:01Z",
+  "generatedAt": "2026-12-12T12:45:50Z",
   "cash": {
-    "total": 3525.0,
-    "count": 4
+    "total": 3530.0,
+    "count": 5
   },
   "transfer": {
     "total": 35755.0,
@@ -324,6 +324,27 @@
           "total": 30.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000867",
+      "customer": "Walk-in",
+      "amount": 5.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:40",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[BC96B] Bagasse Clamshell 9\"X6\" Loose",
+          "qty": 1.0,
+          "total": 3.0
+        },
+        {
+          "name": "[5069] Aluminium Foil Container Round 5069 Loose",
+          "qty": 1.0,
+          "total": 2.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -336,8 +357,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 4,
-      "total": 3525.0
+      "count": 5,
+      "total": 3530.0
     },
     {
       "name": "Bank Transfer",
@@ -353,7 +374,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 1553.0,
-    "expectedClosing": 5078.0,
+    "expectedClosing": 5083.0,
     "counted": null,
     "difference": null,
     "closed": false,
