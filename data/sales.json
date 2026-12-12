@@ -24010,32 +24010,49 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T04:45:44Z",
+      "generatedAt": "2026-12-12T05:01:13Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 885.0,
+        "count": 1
       },
       "pendingQuotations": {
-        "total": 2085.0,
-        "count": 2
+        "total": 960.0,
+        "count": 1
       },
       "cash": {
         "total": 0,
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 885.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/00957",
+          "customer": "Aguma Trade A-6",
+          "amount": 885.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:59",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
+              "qty": 1.0,
+              "total": 885.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
