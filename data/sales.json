@@ -24010,22 +24010,22 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T05:15:44Z",
+      "generatedAt": "2026-12-12T05:31:02Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 885.0,
-        "count": 1
+        "total": 1845.0,
+        "count": 2
       },
       "pendingQuotations": {
-        "total": 960.0,
-        "count": 1
-      },
-      "cash": {
         "total": 0,
         "count": 0
+      },
+      "cash": {
+        "total": 960.0,
+        "count": 1
       },
       "transfer": {
         "total": 885.0,
@@ -24036,6 +24036,22 @@
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/00958",
+          "customer": "Nams Pvt Ltd",
+          "amount": 960.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "10:22",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[01010] Paper Straw 8mm",
+              "qty": 40.0,
+              "total": 960.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00957",
           "customer": "Aguma Trade A-6",
@@ -24060,7 +24076,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 1553.0,
-        "expectedClosing": 1553.0,
+        "expectedClosing": 2513.0,
         "counted": null,
         "difference": null,
         "closed": false,

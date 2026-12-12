@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T05:15:55Z",
-  "openCount": 226,
-  "openTotal": 2768697.2,
-  "quotationCount": 149,
-  "quotationTotal": 1775816.75,
+  "generatedAt": "2026-12-12T05:31:10Z",
+  "openCount": 225,
+  "openTotal": 2767737.2,
+  "quotationCount": 148,
+  "quotationTotal": 1774856.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -653,31 +653,12 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1,
-      "outstanding": 960.0,
-      "total": 960.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1197,
-      "ref": "S01201",
-      "kind": "quotation",
-      "customer": "Nams Pvt Ltd",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-12",
-      "expires": "2027-01-11",
-      "total": 960.0,
-      "settled": 0.0,
-      "outstanding": 960.0,
-      "lines": [
-        {
-          "name": "[01010] Paper Straw 8mm",
-          "qty": 40.0,
-          "total": 960.0
-        }
-      ]
-    },
     {
       "id": 1193,
       "ref": "S01197",
