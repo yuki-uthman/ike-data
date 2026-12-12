@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T12:01:26Z",
+  "generatedAt": "2026-12-12T12:16:00Z",
   "openCount": 228,
-  "openTotal": 2776524.2,
+  "openTotal": 2774079.2,
   "quotationCount": 151,
-  "quotationTotal": 1783643.75,
+  "quotationTotal": 1781198.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -654,8 +654,8 @@
     {
       "date": "2026-12-12",
       "count": 5,
-      "outstanding": 36307.0,
-      "total": 36307.0
+      "outstanding": 33862.0,
+      "total": 33862.0
     }
   ],
   "quotations": [
@@ -698,30 +698,6 @@
       ]
     },
     {
-      "id": 1207,
-      "ref": "S01211",
-      "kind": "quotation",
-      "customer": "Guestbox Generals",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-12",
-      "expires": "2027-01-11",
-      "total": 2975.0,
-      "settled": 0.0,
-      "outstanding": 2975.0,
-      "lines": [
-        {
-          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
-          "qty": 5.0,
-          "total": 900.0
-        },
-        {
-          "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
-          "qty": 5.0,
-          "total": 2075.0
-        }
-      ]
-    },
-    {
       "id": 1201,
       "ref": "S01205",
       "kind": "quotation",
@@ -742,6 +718,25 @@
           "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
           "qty": 1.0,
           "total": 415.0
+        }
+      ]
+    },
+    {
+      "id": 1208,
+      "ref": "S01212",
+      "kind": "quotation",
+      "customer": "Epazote Restaurant / Adh.Maamigili I-10",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-12",
+      "expires": "2027-01-11",
+      "total": 530.0,
+      "settled": 0.0,
+      "outstanding": 530.0,
+      "lines": [
+        {
+          "name": "[PSC16] Paper Soup cup 16oz",
+          "qty": 200.0,
+          "total": 530.0
         }
       ]
     },

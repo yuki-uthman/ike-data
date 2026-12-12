@@ -24010,17 +24010,17 @@
     },
     {
       "date": "2026-12-12",
-      "generatedAt": "2026-12-12T12:01:12Z",
+      "generatedAt": "2026-12-12T12:15:50Z",
       "pos": {
         "total": 545.0,
         "count": 4
       },
       "regularSales": {
-        "total": 35760.0,
-        "count": 9
+        "total": 38735.0,
+        "count": 10
       },
       "pendingQuotations": {
-        "total": 36307.0,
+        "total": 33862.0,
         "count": 5
       },
       "cash": {
@@ -24028,8 +24028,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 32780.0,
-        "count": 9
+        "total": 35755.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24085,6 +24085,27 @@
               "name": "[2C-WHT-SHCLIP-285] 2C White Shelf Clip 285mm",
               "qty": 4.0,
               "total": 0.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00966",
+          "customer": "Guestbox Generals",
+          "amount": 2975.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:09",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
+              "qty": 5.0,
+              "total": 2075.0
+            },
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+              "qty": 5.0,
+              "total": 900.0
             }
           ]
         },
