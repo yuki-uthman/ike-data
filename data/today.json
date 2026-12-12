@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T17:15:44Z",
+  "generatedAt": "2026-12-12T17:31:00Z",
   "cash": {
-    "total": 3559.0,
-    "count": 6
+    "total": 3764.0,
+    "count": 8
   },
   "transfer": {
     "total": 35755.0,
@@ -278,6 +278,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00967",
+      "customer": "3A Beauty Store",
+      "amount": 160.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:18",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70143] Hook Slat 6\"",
+          "qty": 16.0,
+          "total": 160.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000864",
       "customer": "Walk-in",
       "amount": 145.0,
@@ -306,6 +322,22 @@
           "name": "Wings Porcelain Cleaner Blue (750 ml)",
           "qty": 2.0,
           "total": 70.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00968",
+      "customer": "3A Beauty Store",
+      "amount": 45.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:20",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[09805] Towel 042-0980 30*30cm",
+          "qty": 5.0,
+          "total": 45.0
         }
       ]
     },
@@ -373,8 +405,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 6,
-      "total": 3559.0
+      "count": 8,
+      "total": 3764.0
     },
     {
       "name": "Bank Transfer",
@@ -398,7 +430,7 @@
   ],
   "till": {
     "opening": 1553.0,
-    "expectedClosing": 5032.0,
+    "expectedClosing": 5237.0,
     "counted": null,
     "difference": null,
     "closed": false,
