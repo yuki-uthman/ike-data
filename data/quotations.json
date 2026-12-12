@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-12T08:31:52Z",
-  "openCount": 225,
-  "openTotal": 2767737.2,
-  "quotationCount": 148,
-  "quotationTotal": 1774856.75,
+  "generatedAt": "2026-12-12T08:46:00Z",
+  "openCount": 226,
+  "openTotal": 2768332.2,
+  "quotationCount": 149,
+  "quotationTotal": 1775451.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -653,12 +653,36 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 595.0,
+      "total": 595.0
     }
   ],
   "quotations": [
+    {
+      "id": 1201,
+      "ref": "S01205",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-12",
+      "expires": "2027-01-11",
+      "total": 595.0,
+      "settled": 0.0,
+      "outstanding": 595.0,
+      "lines": [
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 1.0,
+          "total": 180.0
+        },
+        {
+          "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
+          "qty": 1.0,
+          "total": 415.0
+        }
+      ]
+    },
     {
       "id": 1193,
       "ref": "S01197",
