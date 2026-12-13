@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T06:15:50Z",
+  "generatedAt": "2026-12-13T06:30:57Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 5479.0,
-    "count": 2
+    "total": 6299.0,
+    "count": 3
   },
   "other": {
     "total": 0,
@@ -73,6 +73,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00971",
+      "customer": "Ethukuri Bakery Q-4",
+      "amount": 820.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:21",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+          "qty": 2.0,
+          "total": 820.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00969",
       "customer": "Epazote Restaurant / Adh.Maamigili I-10",
       "amount": 530.0,
@@ -93,8 +109,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 5479.0
+      "count": 3,
+      "total": 6299.0
     }
   ],
   "cashOut": {

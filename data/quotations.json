@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-13T06:16:03Z",
-  "openCount": 228,
-  "openTotal": 2775233.2,
-  "quotationCount": 151,
-  "quotationTotal": 1782352.75,
+  "generatedAt": "2026-12-13T06:31:09Z",
+  "openCount": 227,
+  "openTotal": 2774413.2,
+  "quotationCount": 150,
+  "quotationTotal": 1781532.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -659,31 +659,12 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1,
-      "outstanding": 820.0,
-      "total": 820.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1212,
-      "ref": "S01216",
-      "kind": "quotation",
-      "customer": "Ethukuri Bakery Q-4",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-13",
-      "expires": "2027-01-12",
-      "total": 820.0,
-      "settled": 0.0,
-      "outstanding": 820.0,
-      "lines": [
-        {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 2.0,
-          "total": 820.0
-        }
-      ]
-    },
     {
       "id": 1203,
       "ref": "S01207",
