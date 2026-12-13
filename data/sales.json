@@ -23934,10 +23934,10 @@
     },
     {
       "date": "2026-12-13",
-      "generatedAt": "2026-12-13T15:31:01Z",
+      "generatedAt": "2026-12-13T15:45:44Z",
       "pos": {
-        "total": 175.0,
-        "count": 2
+        "total": 975.0,
+        "count": 3
       },
       "regularSales": {
         "total": 38654.0,
@@ -23952,8 +23952,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 36849.0,
-        "count": 7
+        "total": 37649.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24098,6 +24098,22 @@
               "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
               "qty": 2.0,
               "total": 820.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000871",
+          "customer": "Walk-in",
+          "amount": 800.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "20:36",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01818] Rain Coat Polyester#5",
+              "qty": 1.0,
+              "total": 800.0
             }
           ]
         },
