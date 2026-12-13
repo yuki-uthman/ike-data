@@ -2,20 +2,76 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T05:45:45Z",
+  "generatedAt": "2026-12-13T06:01:10Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 530.0,
-    "count": 1
+    "total": 5479.0,
+    "count": 2
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/00970",
+      "customer": "Lagoon Mart U-1",
+      "amount": 4949.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:00",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[POCKY-C120] Pocky Chocolate (Case 120pcs)",
+          "qty": 1.0,
+          "total": 2500.0
+        },
+        {
+          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Floor Cleaner Lavender (Purple) - Case (6pcs, 800 ml)",
+          "qty": 1.0,
+          "total": 160.0
+        },
+        {
+          "name": "Soklin Floor Cleaner Apple (Green) - Case (6pcs, 800 ml)",
+          "qty": 1.0,
+          "total": 159.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/00969",
       "customer": "Epazote Restaurant / Adh.Maamigili I-10",
@@ -37,8 +93,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 1,
-      "total": 530.0
+      "count": 2,
+      "total": 5479.0
     }
   ],
   "cashOut": {
