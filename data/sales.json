@@ -23934,22 +23934,22 @@
     },
     {
       "date": "2026-12-13",
-      "generatedAt": "2026-12-13T09:01:16Z",
+      "generatedAt": "2026-12-13T09:15:44Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 6299.0,
-        "count": 3
+        "total": 7019.0,
+        "count": 4
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 720.0,
+        "count": 1
       },
       "transfer": {
         "total": 6299.0,
@@ -24033,6 +24033,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00972",
+          "customer": "Nar Cafe",
+          "amount": 720.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:11",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70037] Gas Regulator (High Pressure)",
+              "qty": 2.0,
+              "total": 720.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00969",
           "customer": "Epazote Restaurant / Adh.Maamigili I-10",
           "amount": 530.0,
@@ -24056,7 +24072,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 737.0,
-        "expectedClosing": 737.0,
+        "expectedClosing": 1457.0,
         "counted": null,
         "difference": null,
         "closed": false,
