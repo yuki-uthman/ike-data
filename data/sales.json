@@ -23934,14 +23934,14 @@
     },
     {
       "date": "2026-12-13",
-      "generatedAt": "2026-12-13T09:15:44Z",
+      "generatedAt": "2026-12-13T09:31:00Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 7019.0,
-        "count": 4
+        "total": 8279.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 0,
@@ -23952,8 +23952,8 @@
         "count": 1
       },
       "transfer": {
-        "total": 6299.0,
-        "count": 3
+        "total": 7559.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24013,6 +24013,22 @@
               "name": "Soklin Floor Cleaner Apple (Green) - Case (6pcs, 800 ml)",
               "qty": 1.0,
               "total": 159.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00973",
+          "customer": "Blooms Supplies",
+          "amount": 1260.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:26",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 6.0,
+              "total": 1260.0
             }
           ]
         },
