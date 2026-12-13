@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-13T09:45:54Z",
-  "openCount": 227,
-  "openTotal": 2774413.2,
-  "quotationCount": 150,
-  "quotationTotal": 1781532.75,
+  "generatedAt": "2026-12-13T10:01:26Z",
+  "openCount": 226,
+  "openTotal": 2770838.2,
+  "quotationCount": 149,
+  "quotationTotal": 1777957.75,
   "orderCount": 77,
   "orderTotal": 992880.45,
   "days": [
@@ -641,9 +641,9 @@
     },
     {
       "date": "2026-12-10",
-      "count": 2,
-      "outstanding": 7275.0,
-      "total": 7275.0
+      "count": 1,
+      "outstanding": 3700.0,
+      "total": 3700.0
     },
     {
       "date": "2026-12-11",
@@ -801,30 +801,6 @@
           "name": "[88734] Tool Box X3",
           "qty": 10.0,
           "total": 1000.0
-        }
-      ]
-    },
-    {
-      "id": 1188,
-      "ref": "S01192",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-10",
-      "expires": "2027-01-09",
-      "total": 3575.0,
-      "settled": 0.0,
-      "outstanding": 3575.0,
-      "lines": [
-        {
-          "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
-          "qty": 1.0,
-          "total": 2350.0
-        },
-        {
-          "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
-          "qty": 1.0,
-          "total": 1225.0
         }
       ]
     },

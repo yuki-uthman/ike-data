@@ -23934,14 +23934,14 @@
     },
     {
       "date": "2026-12-13",
-      "generatedAt": "2026-12-13T09:45:47Z",
+      "generatedAt": "2026-12-13T10:01:09Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 9504.0,
-        "count": 6
+        "total": 11854.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 0,
@@ -23952,8 +23952,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 7559.0,
-        "count": 4
+        "total": 9909.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24013,6 +24013,22 @@
               "name": "Soklin Floor Cleaner Apple (Green) - Case (6pcs, 800 ml)",
               "qty": 1.0,
               "total": 159.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00975",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 2350.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:48",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
+              "qty": 1.0,
+              "total": 2350.0
             }
           ]
         },
