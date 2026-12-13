@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T16:01:15Z",
+  "generatedAt": "2026-12-13T16:15:46Z",
   "cash": {
-    "total": 2133.0,
-    "count": 5
+    "total": 2163.0,
+    "count": 6
   },
   "transfer": {
     "total": 37649.0,
@@ -264,6 +264,22 @@
       ]
     },
     {
+      "ref": "Ike - 000873",
+      "customer": "Walk-in",
+      "amount": 30.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:04",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[01755] Door Mat Pvc Code: 07 #43X67",
+          "qty": 1.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000872",
       "customer": "Walk-in",
       "amount": 29.0,
@@ -290,8 +306,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 2133.0
+      "count": 6,
+      "total": 2163.0
     },
     {
       "name": "Bank Transfer",
@@ -307,7 +323,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 737.0,
-    "expectedClosing": 2870.0,
+    "expectedClosing": 2900.0,
     "counted": null,
     "difference": null,
     "closed": false,
