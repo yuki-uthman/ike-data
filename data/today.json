@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T11:15:43Z",
+  "generatedAt": "2026-12-13T11:31:00Z",
   "cash": {
     "total": 1945.0,
     "count": 2
   },
   "transfer": {
-    "total": 9909.0,
-    "count": 5
+    "total": 10049.0,
+    "count": 6
   },
   "other": {
     "total": 0,
@@ -172,6 +172,22 @@
           "total": 530.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000869",
+      "customer": "Walk-in",
+      "amount": 140.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "16:24",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[A12B] Plastic Container A12 (Bundle)",
+          "qty": 1.0,
+          "total": 140.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -186,6 +202,12 @@
       "method": "cash",
       "count": 2,
       "total": 1945.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 1,
+      "total": 140.0
     }
   ],
   "cashOut": {
