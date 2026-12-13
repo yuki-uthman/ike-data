@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T15:45:44Z",
+  "generatedAt": "2026-12-13T16:01:15Z",
   "cash": {
-    "total": 1980.0,
-    "count": 3
+    "total": 2133.0,
+    "count": 5
   },
   "transfer": {
     "total": 37649.0,
@@ -222,6 +222,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00977",
+      "customer": "Sales",
+      "amount": 124.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:53",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70139] Hook Net 12\"",
+          "qty": 4.0,
+          "total": 64.0
+        },
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 6.0,
+          "total": 60.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000870",
       "customer": "Walk-in",
       "amount": 35.0,
@@ -241,6 +262,22 @@
           "total": 15.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000872",
+      "customer": "Walk-in",
+      "amount": 29.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:52",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[01698] Strainer Steel 12cm Ym-055#16",
+          "qty": 1.0,
+          "total": 29.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -253,8 +290,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 3,
-      "total": 1980.0
+      "count": 5,
+      "total": 2133.0
     },
     {
       "name": "Bank Transfer",
@@ -270,7 +307,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 737.0,
-    "expectedClosing": 2717.0,
+    "expectedClosing": 2870.0,
     "counted": null,
     "difference": null,
     "closed": false,
