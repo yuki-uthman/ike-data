@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:31:00Z",
+  "generatedAt": "2026-12-13T09:45:47Z",
   "cash": {
-    "total": 720.0,
-    "count": 1
+    "total": 1945.0,
+    "count": 2
   },
   "transfer": {
     "total": 7559.0,
@@ -89,6 +89,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00974",
+      "customer": "Nar Cafe",
+      "amount": 1225.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "14:38",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70182] Gas Burner ( High Pressure )",
+          "qty": 1.0,
+          "total": 800.0
+        },
+        {
+          "name": "Gas Burner Table",
+          "qty": 1.0,
+          "total": 425.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00971",
       "customer": "Ethukuri Bakery Q-4",
       "amount": 820.0,
@@ -147,8 +168,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 1,
-      "total": 720.0
+      "count": 2,
+      "total": 1945.0
     }
   ],
   "cashOut": {
@@ -158,7 +179,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 737.0,
-    "expectedClosing": 1457.0,
+    "expectedClosing": 2682.0,
     "counted": null,
     "difference": null,
     "closed": false,
