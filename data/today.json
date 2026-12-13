@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T16:45:44Z",
+  "generatedAt": "2026-12-13T17:01:13Z",
   "cash": {
-    "total": 2163.0,
-    "count": 6
+    "total": 2193.0,
+    "count": 7
   },
   "transfer": {
     "total": 37649.0,
@@ -264,6 +264,22 @@
       ]
     },
     {
+      "ref": "Ike - 000874",
+      "customer": "Walk-in",
+      "amount": 30.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:48",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Softergent Lavender Lily (Purple) (700 gr)",
+          "qty": 1.0,
+          "total": 30.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000873",
       "customer": "Walk-in",
       "amount": 30.0,
@@ -306,8 +322,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 6,
-      "total": 2163.0
+      "count": 7,
+      "total": 2193.0
     },
     {
       "name": "Bank Transfer",
@@ -317,13 +333,28 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 310.0,
+    "count": 2
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "NP501-Back 3mm \u00b7 NP501-Back 6mm----Hassan",
+      "amount": 300.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:53"
+    },
+    {
+      "reason": "Gate   pass--Nagarjan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:52"
+    }
+  ],
   "till": {
     "opening": 737.0,
-    "expectedClosing": 2900.0,
+    "expectedClosing": 2620.0,
     "counted": null,
     "difference": null,
     "closed": false,
