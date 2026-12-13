@@ -23934,10 +23934,10 @@
     },
     {
       "date": "2026-12-13",
-      "generatedAt": "2026-12-13T12:01:13Z",
+      "generatedAt": "2026-12-13T12:15:44Z",
       "pos": {
-        "total": 140.0,
-        "count": 1
+        "total": 175.0,
+        "count": 2
       },
       "regularSales": {
         "total": 11854.0,
@@ -23948,8 +23948,8 @@
         "count": 0
       },
       "cash": {
-        "total": 1945.0,
-        "count": 2
+        "total": 1980.0,
+        "count": 3
       },
       "transfer": {
         "total": 10049.0,
@@ -24132,6 +24132,27 @@
               "total": 140.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000870",
+          "customer": "Walk-in",
+          "amount": 35.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:11",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Hanger Plastic C1-10 - Bundle (6pcs)",
+              "qty": 1.0,
+              "total": 20.0
+            },
+            {
+              "name": "[01787] Strainer Flour Plastic 20cm#236-8815M",
+              "qty": 1.0,
+              "total": 15.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24141,7 +24162,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 737.0,
-        "expectedClosing": 2682.0,
+        "expectedClosing": 2717.0,
         "counted": null,
         "difference": null,
         "closed": false,
