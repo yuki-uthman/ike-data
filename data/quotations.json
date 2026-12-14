@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T12:46:00Z",
-  "openCount": 227,
-  "openTotal": 2749278.2,
-  "quotationCount": 150,
-  "quotationTotal": 1758397.75,
+  "generatedAt": "2026-12-14T13:01:37Z",
+  "openCount": 228,
+  "openTotal": 2785438.2,
+  "quotationCount": 151,
+  "quotationTotal": 1794557.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -665,12 +665,51 @@
     },
     {
       "date": "2026-12-14",
-      "count": 2,
-      "outstanding": 16690.0,
-      "total": 16690.0
+      "count": 3,
+      "outstanding": 52850.0,
+      "total": 52850.0
     }
   ],
   "quotations": [
+    {
+      "id": 1230,
+      "ref": "S01234",
+      "kind": "quotation",
+      "customer": "Yamin Rasheed",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-14",
+      "expires": "2027-01-13",
+      "total": 36160.0,
+      "settled": 0.0,
+      "outstanding": 36160.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-SSP-1950-X06] #RD8 Gray Single Perforated 1950mm x6",
+          "qty": 1.0,
+          "total": 12600.0
+        },
+        {
+          "name": "[RD8-GRY-DSP-1950-X03] #RD8 Gray Double Side Perforated 1950mm x3",
+          "qty": 2.0,
+          "total": 20200.0
+        },
+        {
+          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
+          "qty": 6.0,
+          "total": 0.0
+        },
+        {
+          "name": "[70148] Hook Mesh 6\"",
+          "qty": 30.0,
+          "total": 360.0
+        },
+        {
+          "name": "[70202] Miniso Counter - Type B",
+          "qty": 1.0,
+          "total": 3000.0
+        }
+      ]
+    },
     {
       "id": 1226,
       "ref": "S01230",
