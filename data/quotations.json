@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T05:01:38Z",
-  "openCount": 228,
-  "openTotal": 2748458.2,
-  "quotationCount": 150,
-  "quotationTotal": 1755687.75,
-  "orderCount": 78,
-  "orderTotal": 992770.45,
+  "generatedAt": "2026-12-14T05:15:55Z",
+  "openCount": 226,
+  "openTotal": 2744438.2,
+  "quotationCount": 149,
+  "quotationTotal": 1753557.75,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -665,95 +665,12 @@
     },
     {
       "date": "2026-12-14",
-      "count": 2,
-      "outstanding": 4020.0,
-      "total": 4020.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1219,
-      "ref": "S01223",
-      "kind": "quotation",
-      "customer": "Menaa Mart O-11",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-14",
-      "expires": "2027-01-13",
-      "total": 2130.0,
-      "settled": 0.0,
-      "outstanding": 2130.0,
-      "lines": [
-        {
-          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        }
-      ]
-    },
-    {
-      "id": 1220,
-      "ref": "S01224",
-      "kind": "order",
-      "customer": "Blooms Supplies",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-14",
-      "expires": "2027-01-13",
-      "total": 1890.0,
-      "settled": 0.0,
-      "outstanding": 1890.0,
-      "lines": [
-        {
-          "name": "[90051] Milkshake Powder Hazelnut Chocolate",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[90043] Milkshake Powder Butterscotch",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[90047] Milkshake Powder Tiramisu",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[90049] Milkshake Powder Caramel Coffee",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[90041] Milkshake Powder Red Velvet",
-          "qty": 1.0,
-          "total": 210.0
-        }
-      ]
-    },
     {
       "id": 1217,
       "ref": "S01221",
