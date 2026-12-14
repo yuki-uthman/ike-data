@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T09:01:35Z",
+  "generatedAt": "2026-12-14T09:16:04Z",
   "openCount": 226,
-  "openTotal": 2744438.2,
+  "openTotal": 2739338.2,
   "quotationCount": 149,
-  "quotationTotal": 1753557.75,
+  "quotationTotal": 1748457.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -540,8 +540,8 @@
     {
       "date": "2026-11-23",
       "count": 1,
-      "outstanding": 11850.0,
-      "total": 11850.0
+      "outstanding": 6750.0,
+      "total": 6750.0
     },
     {
       "date": "2026-11-24",
@@ -1440,14 +1440,14 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-11-23",
       "expires": "2026-12-23",
-      "total": 11850.0,
+      "total": 6750.0,
       "settled": 0.0,
-      "outstanding": 11850.0,
+      "outstanding": 6750.0,
       "lines": [
         {
-          "name": "[34808] 33 Warehouse RACK Gray 1800X600X2000MM",
+          "name": "[RACK52] 52 Warehouse Rack Blue 2000x600x2000mm",
           "qty": 3.0,
-          "total": 11850.0
+          "total": 6750.0
         }
       ]
     },
