@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T06:01:35Z",
+  "generatedAt": "2026-12-14T06:15:52Z",
   "openCount": 228,
   "openTotal": 2810718.2,
-  "quotationCount": 151,
-  "quotationTotal": 1819837.75,
-  "orderCount": 77,
-  "orderTotal": 990880.45,
+  "quotationCount": 150,
+  "quotationTotal": 1818257.75,
+  "orderCount": 78,
+  "orderTotal": 992460.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -713,7 +713,7 @@
     {
       "id": 1222,
       "ref": "S01226",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Sp Trade",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-14",
