@@ -23872,26 +23872,26 @@
     },
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T06:15:43Z",
+      "generatedAt": "2026-12-14T06:31:04Z",
       "pos": {
         "total": 200.0,
         "count": 3
       },
       "regularSales": {
-        "total": 7920.0,
-        "count": 5
+        "total": 9500.0,
+        "count": 6
       },
       "pendingQuotations": {
-        "total": 64700.0,
-        "count": 1
+        "total": 39680.0,
+        "count": 2
       },
       "cash": {
         "total": 1460.0,
         "count": 2
       },
       "transfer": {
-        "total": 6660.0,
-        "count": 6
+        "total": 8240.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -24038,6 +24038,27 @@
               "name": "[90041] Milkshake Powder Red Velvet",
               "qty": 1.0,
               "total": 210.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00981",
+          "customer": "Sp Trade",
+          "amount": 1580.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:24",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Salad Bowl 500ml (Case 300pcs)",
+              "qty": 2.0,
+              "total": 1180.0
+            },
+            {
+              "name": "Salad Bowl Lid (Case 300pcs)",
+              "qty": 2.0,
+              "total": 400.0
             }
           ]
         },

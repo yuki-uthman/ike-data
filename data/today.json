@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T06:15:43Z",
+  "generatedAt": "2026-12-14T06:31:04Z",
   "cash": {
     "total": 1460.0,
     "count": 2
   },
   "transfer": {
-    "total": 6660.0,
-    "count": 6
+    "total": 8240.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -160,6 +160,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00981",
+      "customer": "Sp Trade",
+      "amount": 1580.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:24",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 2.0,
+          "total": 1180.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 2.0,
+          "total": 400.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00980",
       "customer": "Sales",
       "amount": 1400.0,
@@ -249,8 +270,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 6520.0
+      "count": 5,
+      "total": 8100.0
     },
     {
       "name": "Cash",

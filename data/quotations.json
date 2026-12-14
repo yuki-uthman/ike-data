@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T06:15:52Z",
+  "generatedAt": "2026-12-14T06:31:14Z",
   "openCount": 228,
-  "openTotal": 2810718.2,
-  "quotationCount": 150,
-  "quotationTotal": 1818257.75,
-  "orderCount": 78,
-  "orderTotal": 992460.45,
+  "openTotal": 2784118.2,
+  "quotationCount": 151,
+  "quotationTotal": 1793237.75,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -666,11 +666,30 @@
     {
       "date": "2026-12-14",
       "count": 2,
-      "outstanding": 66280.0,
-      "total": 66280.0
+      "outstanding": 39680.0,
+      "total": 39680.0
     }
   ],
   "quotations": [
+    {
+      "id": 1224,
+      "ref": "S01228",
+      "kind": "quotation",
+      "customer": "Arafa Traders 0-8",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-14",
+      "expires": "2027-01-13",
+      "total": 23000.0,
+      "settled": 0.0,
+      "outstanding": 23000.0,
+      "lines": [
+        {
+          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
+          "qty": 50.0,
+          "total": 23000.0
+        }
+      ]
+    },
     {
       "id": 1223,
       "ref": "S01227",
@@ -679,58 +698,29 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-14",
       "expires": "2027-01-13",
-      "total": 64700.0,
+      "total": 16680.0,
       "settled": 0.0,
-      "outstanding": 64700.0,
+      "outstanding": 16680.0,
       "lines": [
         {
-          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
-          "qty": 50.0,
-          "total": 23000.0
-        },
-        {
           "name": "[8342-C1000] Aluminium Foil Box 8342 (Case 1000pcs)",
-          "qty": 5.0,
-          "total": 9500.0
+          "qty": 2.0,
+          "total": 3800.0
         },
         {
           "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
-          "qty": 5.0,
-          "total": 14450.0
+          "qty": 2.0,
+          "total": 5780.0
         },
         {
           "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
-          "qty": 5.0,
-          "total": 11750.0
+          "qty": 2.0,
+          "total": 4700.0
         },
         {
           "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
-          "qty": 5.0,
-          "total": 6000.0
-        }
-      ]
-    },
-    {
-      "id": 1222,
-      "ref": "S01226",
-      "kind": "order",
-      "customer": "Sp Trade",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-14",
-      "expires": "2027-01-13",
-      "total": 1580.0,
-      "settled": 0.0,
-      "outstanding": 1580.0,
-      "lines": [
-        {
-          "name": "Salad Bowl 500ml (Case 300pcs)",
           "qty": 2.0,
-          "total": 1180.0
-        },
-        {
-          "name": "Salad Bowl Lid (Case 300pcs)",
-          "qty": 2.0,
-          "total": 400.0
+          "total": 2400.0
         }
       ]
     },
@@ -1612,7 +1602,7 @@
       "customer": "United Huvadhoo Holding PVT LTD",
       "salesperson": "Ike.Retail.Sales@Gmail.Com",
       "date": "2026-11-21",
-      "expires": "2026-12-21",
+      "expires": "2026-11-21",
       "total": 1152.0,
       "settled": 0.0,
       "outstanding": 1152.0,
