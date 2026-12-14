@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T16:45:51Z",
+  "generatedAt": "2026-12-14T17:01:21Z",
   "cash": {
     "total": 2513.0,
     "count": 6
@@ -542,13 +542,28 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 510.0,
+    "count": 2
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Diesel--Nagarajan",
+      "amount": 500.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:51"
+    },
+    {
+      "reason": "Gate Pass--Nagarajan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:52"
+    }
+  ],
   "till": {
     "opening": 2620.0,
-    "expectedClosing": 5133.0,
+    "expectedClosing": 4623.0,
     "counted": null,
     "difference": null,
     "closed": false,
