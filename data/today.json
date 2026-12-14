@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T16:15:49Z",
+  "generatedAt": "2026-12-14T16:31:12Z",
   "cash": {
     "total": 2513.0,
     "count": 6
   },
   "transfer": {
-    "total": 61920.0,
-    "count": 11
+    "total": 64320.0,
+    "count": 12
   },
   "other": {
     "total": 0,
@@ -116,6 +116,22 @@
           "name": "[RACK52] 52 Warehouse Rack Blue 2000x600x2000mm",
           "qty": 3.0,
           "total": 6750.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00988",
+      "customer": "Honey Bunny / F-8",
+      "amount": 2400.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:27",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 1.0,
+          "total": 2400.0
         }
       ]
     },
@@ -488,8 +504,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 9,
-      "total": 61780.0
+      "count": 10,
+      "total": 64180.0
     },
     {
       "name": "Cash",
