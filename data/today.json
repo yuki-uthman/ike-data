@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T05:31:01Z",
+  "generatedAt": "2026-12-14T05:45:44Z",
   "cash": {
     "total": 1400.0,
     "count": 1
   },
   "transfer": {
-    "total": 6520.0,
-    "count": 4
+    "total": 6550.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -190,6 +190,22 @@
           "total": 1900.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000876",
+      "customer": "Walk-in",
+      "amount": 30.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "10:42",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[BC96B] Bagasse Clamshell 9\"X6\" Loose",
+          "qty": 10.0,
+          "total": 30.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -204,6 +220,12 @@
       "method": "cash",
       "count": 1,
       "total": 1400.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
+      "count": 1,
+      "total": 30.0
     }
   ],
   "cashOut": {
