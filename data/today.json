@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:45:47Z",
+  "generatedAt": "2026-12-14T09:01:24Z",
   "cash": {
-    "total": 1460.0,
-    "count": 2
+    "total": 1670.0,
+    "count": 3
   },
   "transfer": {
     "total": 54960.0,
@@ -300,6 +300,22 @@
       ]
     },
     {
+      "ref": "INV/2026/00984",
+      "customer": "Blooms Supplies",
+      "amount": 210.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "13:57",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90035] Milkshake Powder Strawberry",
+          "qty": 1.0,
+          "total": 210.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000877",
       "customer": "Walk-in",
       "amount": 110.0,
@@ -363,8 +379,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 2,
-      "total": 1460.0
+      "count": 3,
+      "total": 1670.0
     },
     {
       "name": "Bank Transfer",
@@ -380,7 +396,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2620.0,
-    "expectedClosing": 4080.0,
+    "expectedClosing": 4290.0,
     "counted": null,
     "difference": null,
     "closed": false,
