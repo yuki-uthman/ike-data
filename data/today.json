@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T12:31:08Z",
+  "generatedAt": "2026-12-14T12:45:52Z",
   "cash": {
-    "total": 1670.0,
-    "count": 3
+    "total": 2265.0,
+    "count": 5
   },
   "transfer": {
     "total": 61920.0,
@@ -300,6 +300,42 @@
       ]
     },
     {
+      "ref": "INV/2026/00987",
+      "customer": "Triple Y Attire Pvt Ltd",
+      "amount": 535.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:44",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70143] Hook Slat 6\"",
+          "qty": 30.0,
+          "total": 300.0
+        },
+        {
+          "name": "[70128] Mop Bucket Plastic 505 #1",
+          "qty": 1.0,
+          "total": 109.0
+        },
+        {
+          "name": "[70024] Mop Wooden#19",
+          "qty": 1.0,
+          "total": 79.0
+        },
+        {
+          "name": "[01871] Duster#43",
+          "qty": 1.0,
+          "total": 29.0
+        },
+        {
+          "name": "[70070] Glass Wiper A63",
+          "qty": 1.0,
+          "total": 18.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00980",
       "customer": "Sales",
       "amount": 500.0,
@@ -364,6 +400,22 @@
       ]
     },
     {
+      "ref": "Ike - 000879",
+      "customer": "Walk-in",
+      "amount": 60.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:42",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Hotpack Toothpick",
+          "qty": 6.0,
+          "total": 60.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000878",
       "customer": "Walk-in",
       "amount": 60.0,
@@ -411,8 +463,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 3,
-      "total": 1670.0
+      "count": 5,
+      "total": 2265.0
     },
     {
       "name": "Bank Transfer",
@@ -428,7 +480,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2620.0,
-    "expectedClosing": 4290.0,
+    "expectedClosing": 4885.0,
     "counted": null,
     "difference": null,
     "closed": false,
