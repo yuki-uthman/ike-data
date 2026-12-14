@@ -23872,14 +23872,14 @@
     },
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T09:31:07Z",
+      "generatedAt": "2026-12-14T09:45:49Z",
       "pos": {
         "total": 200.0,
         "count": 3
       },
       "regularSales": {
-        "total": 56430.0,
-        "count": 9
+        "total": 63180.0,
+        "count": 10
       },
       "pendingQuotations": {
         "total": 9615.0,
@@ -23890,8 +23890,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 54960.0,
-        "count": 9
+        "total": 61710.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -23982,6 +23982,22 @@
               "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
               "qty": 50.0,
               "total": 23000.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00985",
+          "customer": "Mummy R-1",
+          "amount": 6750.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:34",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RACK52] 52 Warehouse Rack Blue 2000x600x2000mm",
+              "qty": 3.0,
+              "total": 6750.0
             }
           ]
         },

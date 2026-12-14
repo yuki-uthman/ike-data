@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T09:31:19Z",
-  "openCount": 227,
-  "openTotal": 2748953.2,
-  "quotationCount": 150,
-  "quotationTotal": 1758072.75,
+  "generatedAt": "2026-12-14T09:46:01Z",
+  "openCount": 226,
+  "openTotal": 2742203.2,
+  "quotationCount": 149,
+  "quotationTotal": 1751322.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -539,9 +539,9 @@
     },
     {
       "date": "2026-11-23",
-      "count": 1,
-      "outstanding": 6750.0,
-      "total": 6750.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     },
     {
       "date": "2026-11-24",
@@ -1458,25 +1458,6 @@
           "name": "[8389C] Aluminium Foil Box 8389 [case]",
           "qty": 1.0,
           "total": 2890.0
-        }
-      ]
-    },
-    {
-      "id": 1000,
-      "ref": "S01004",
-      "kind": "quotation",
-      "customer": "Mummy R-1",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-11-23",
-      "expires": "2026-12-23",
-      "total": 6750.0,
-      "settled": 0.0,
-      "outstanding": 6750.0,
-      "lines": [
-        {
-          "name": "[RACK52] 52 Warehouse Rack Blue 2000x600x2000mm",
-          "qty": 3.0,
-          "total": 6750.0
         }
       ]
     },
