@@ -23872,26 +23872,26 @@
     },
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T05:15:47Z",
+      "generatedAt": "2026-12-14T05:31:01Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 6020.0,
-        "count": 3
+        "total": 7920.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 1400.0,
+        "count": 1
       },
       "transfer": {
-        "total": 6020.0,
-        "count": 3
+        "total": 6520.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24040,6 +24040,38 @@
               "total": 210.0
             }
           ]
+        },
+        {
+          "ref": "INV/2026/00980",
+          "customer": "Sales",
+          "amount": 1400.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "10:17",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70186] Trolley Stand 5 Layer Black",
+              "qty": 1.0,
+              "total": 1900.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00980",
+          "customer": "Sales",
+          "amount": 500.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:18",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70186] Trolley Stand 5 Layer Black",
+              "qty": 1.0,
+              "total": 1900.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24049,7 +24081,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2620.0,
-        "expectedClosing": 2620.0,
+        "expectedClosing": 4020.0,
         "counted": null,
         "difference": null,
         "closed": false,
