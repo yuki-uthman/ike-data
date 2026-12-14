@@ -23872,22 +23872,22 @@
     },
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T17:01:21Z",
+      "generatedAt": "2026-12-14T17:15:48Z",
       "pos": {
         "total": 508.0,
         "count": 5
       },
       "regularSales": {
-        "total": 67115.0,
-        "count": 14
+        "total": 67325.0,
+        "count": 15
       },
       "pendingQuotations": {
-        "total": 62250.0,
+        "total": 67650.0,
         "count": 4
       },
       "cash": {
-        "total": 2513.0,
-        "count": 6
+        "total": 2723.0,
+        "count": 7
       },
       "transfer": {
         "total": 65110.0,
@@ -24318,6 +24318,22 @@
           ]
         },
         {
+          "ref": "INV/2026/00990",
+          "customer": "Shawarma",
+          "amount": 210.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:15",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 1.0,
+              "total": 210.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00984",
           "customer": "Blooms Supplies",
           "amount": 210.0,
@@ -24425,7 +24441,7 @@
       ],
       "till": {
         "opening": 2620.0,
-        "expectedClosing": 4623.0,
+        "expectedClosing": 4833.0,
         "counted": null,
         "difference": null,
         "closed": false,

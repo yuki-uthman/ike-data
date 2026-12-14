@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T17:01:36Z",
+  "generatedAt": "2026-12-14T17:15:58Z",
   "openCount": 228,
-  "openTotal": 2792438.2,
+  "openTotal": 2797838.2,
   "quotationCount": 151,
-  "quotationTotal": 1801557.75,
+  "quotationTotal": 1806957.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -666,8 +666,8 @@
     {
       "date": "2026-12-14",
       "count": 4,
-      "outstanding": 62250.0,
-      "total": 62250.0
+      "outstanding": 67650.0,
+      "total": 67650.0
     }
   ],
   "quotations": [
@@ -718,24 +718,19 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-14",
       "expires": "2027-01-13",
-      "total": 9665.0,
+      "total": 15065.0,
       "settled": 0.0,
-      "outstanding": 9665.0,
+      "outstanding": 15065.0,
       "lines": [
-        {
-          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
-          "qty": 1.0,
-          "total": 5400.0
-        },
         {
           "name": "[RACKLKHM] Lui Kaana Haru Medium 5 Layers",
           "qty": 1.0,
           "total": 1465.0
         },
         {
-          "name": "[2C-BLK-DS-2000-X01] #2C Black Double Side 2000mm x1",
-          "qty": 1.0,
-          "total": 2800.0
+          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
+          "qty": 2.0,
+          "total": 13600.0
         }
       ]
     },
