@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T06:31:14Z",
+  "generatedAt": "2026-12-14T06:45:56Z",
   "openCount": 228,
-  "openTotal": 2784118.2,
+  "openTotal": 2791158.2,
   "quotationCount": 151,
-  "quotationTotal": 1793237.75,
+  "quotationTotal": 1800277.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -666,30 +666,11 @@
     {
       "date": "2026-12-14",
       "count": 2,
-      "outstanding": 39680.0,
-      "total": 39680.0
+      "outstanding": 46720.0,
+      "total": 46720.0
     }
   ],
   "quotations": [
-    {
-      "id": 1224,
-      "ref": "S01228",
-      "kind": "quotation",
-      "customer": "Arafa Traders 0-8",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-14",
-      "expires": "2027-01-13",
-      "total": 23000.0,
-      "settled": 0.0,
-      "outstanding": 23000.0,
-      "lines": [
-        {
-          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
-          "qty": 50.0,
-          "total": 23000.0
-        }
-      ]
-    },
     {
       "id": 1223,
       "ref": "S01227",
@@ -698,9 +679,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-14",
       "expires": "2027-01-13",
-      "total": 16680.0,
+      "total": 23720.0,
       "settled": 0.0,
-      "outstanding": 16680.0,
+      "outstanding": 23720.0,
       "lines": [
         {
           "name": "[8342-C1000] Aluminium Foil Box 8342 (Case 1000pcs)",
@@ -721,6 +702,65 @@
           "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
           "qty": 2.0,
           "total": 2400.0
+        },
+        {
+          "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 1050.0
+        },
+        {
+          "name": "[SBR172L-C300] Salad Bowl Rectangular Lid 172mm (Case 300pcs)",
+          "qty": 1.0,
+          "total": 0.0
+        },
+        {
+          "name": "Bagasse Clamshell 6x6\" (Case 500pcs)",
+          "qty": 1.0,
+          "total": 2150.0
+        },
+        {
+          "name": "Hanger Plastic C1-10 (Case 120pcs)",
+          "qty": 1.0,
+          "total": 350.0
+        },
+        {
+          "name": "PET Cup 90U - 12oz (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 2200.0
+        },
+        {
+          "name": "PET Lid 90 Dome Lid (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 500.0
+        },
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 590.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 1.0,
+          "total": 200.0
+        }
+      ]
+    },
+    {
+      "id": 1224,
+      "ref": "S01228",
+      "kind": "quotation",
+      "customer": "Arafa Traders 0-8",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-14",
+      "expires": "2027-01-13",
+      "total": 23000.0,
+      "settled": 0.0,
+      "outstanding": 23000.0,
+      "lines": [
+        {
+          "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
+          "qty": 50.0,
+          "total": 23000.0
         }
       ]
     },
