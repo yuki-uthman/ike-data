@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T06:46:02Z",
-  "totalCases": 711.0,
+  "generatedAt": "2026-12-14T07:01:34Z",
+  "totalCases": 761.0,
   "quoted": {
-    "cases": 193.0,
-    "orders": 15
+    "cases": 143.0,
+    "orders": 14
   },
   "products": [
     {
@@ -116,7 +116,7 @@
       "size": "17 gr",
       "pack": "20 bundles",
       "active": true,
-      "cases": 12.0,
+      "cases": 62.0,
       "profitBasis": "sold",
       "profitPct": 0.0
     },
@@ -1374,15 +1374,16 @@
     },
     {
       "date": "2026-12-14",
-      "cases": 6.0,
-      "orders": 1,
+      "cases": 56.0,
+      "orders": 2,
       "byProduct": {
         "2050": 1.0,
         "2052": 1.0,
         "2054": 1.0,
         "2056": 1.0,
         "2058": 1.0,
-        "2060": 1.0
+        "2060": 1.0,
+        "2078": 50.0
       }
     }
   ]
