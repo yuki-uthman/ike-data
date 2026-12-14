@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-14T09:16:04Z",
-  "openCount": 226,
-  "openTotal": 2739338.2,
-  "quotationCount": 149,
-  "quotationTotal": 1748457.75,
+  "generatedAt": "2026-12-14T09:31:19Z",
+  "openCount": 227,
+  "openTotal": 2748953.2,
+  "quotationCount": 150,
+  "quotationTotal": 1758072.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -665,12 +665,41 @@
     },
     {
       "date": "2026-12-14",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 9615.0,
+      "total": 9615.0
     }
   ],
   "quotations": [
+    {
+      "id": 1226,
+      "ref": "S01230",
+      "kind": "quotation",
+      "customer": "Husnuheenaage G-2",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-14",
+      "expires": "2027-01-13",
+      "total": 9615.0,
+      "settled": 0.0,
+      "outstanding": 9615.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
+          "qty": 1.0,
+          "total": 5300.0
+        },
+        {
+          "name": "[70161] Vegetable Rack 4 Square Baskets",
+          "qty": 1.0,
+          "total": 2850.0
+        },
+        {
+          "name": "[RACKLKHM] Lui Kaana Haru Medium 5 Layers",
+          "qty": 1.0,
+          "total": 1465.0
+        }
+      ]
+    },
     {
       "id": 1217,
       "ref": "S01221",
