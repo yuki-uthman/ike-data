@@ -23872,14 +23872,14 @@
     },
     {
       "date": "2026-12-14",
-      "generatedAt": "2026-12-14T16:31:12Z",
+      "generatedAt": "2026-12-14T16:45:51Z",
       "pos": {
         "total": 508.0,
         "count": 5
       },
       "regularSales": {
-        "total": 66325.0,
-        "count": 13
+        "total": 67115.0,
+        "count": 14
       },
       "pendingQuotations": {
         "total": 62250.0,
@@ -23890,8 +23890,8 @@
         "count": 6
       },
       "transfer": {
-        "total": 64320.0,
-        "count": 12
+        "total": 65110.0,
+        "count": 13
       },
       "other": {
         "total": 0,
@@ -24194,6 +24194,27 @@
               "name": "[70186] Trolley Stand 5 Layer Black",
               "qty": 1.0,
               "total": 1900.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00989",
+          "customer": "Honey Bunny / F-8",
+          "amount": 790.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:36",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Salad Bowl 500ml (Case 300pcs)",
+              "qty": 1.0,
+              "total": 590.0
+            },
+            {
+              "name": "Salad Bowl Lid (Case 300pcs)",
+              "qty": 1.0,
+              "total": 200.0
             }
           ]
         },

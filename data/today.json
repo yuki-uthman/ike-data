@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T16:31:12Z",
+  "generatedAt": "2026-12-14T16:45:51Z",
   "cash": {
     "total": 2513.0,
     "count": 6
   },
   "transfer": {
-    "total": 64320.0,
-    "count": 12
+    "total": 65110.0,
+    "count": 13
   },
   "other": {
     "total": 0,
@@ -316,6 +316,27 @@
       ]
     },
     {
+      "ref": "INV/2026/00989",
+      "customer": "Honey Bunny / F-8",
+      "amount": 790.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:36",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 590.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 1.0,
+          "total": 200.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/00987",
       "customer": "Triple Y Attire Pvt Ltd",
       "amount": 535.0,
@@ -504,8 +525,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 10,
-      "total": 64180.0
+      "count": 11,
+      "total": 64970.0
     },
     {
       "name": "Cash",
