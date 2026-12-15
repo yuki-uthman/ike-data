@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T04:45:53Z",
-  "openCount": 228,
-  "openTotal": 2791773.2,
+  "generatedAt": "2026-12-15T05:01:40Z",
+  "openCount": 227,
+  "openTotal": 2784748.2,
   "quotationCount": 150,
   "quotationTotal": 1793867.75,
-  "orderCount": 78,
-  "orderTotal": 997905.45,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -671,51 +671,12 @@
     },
     {
       "date": "2026-12-15",
-      "count": 1,
-      "outstanding": 7025.0,
-      "total": 7025.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1228,
-      "ref": "S01232",
-      "kind": "order",
-      "customer": "Retro Mart D-12",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-15",
-      "expires": "2027-01-13",
-      "total": 7025.0,
-      "settled": 0.0,
-      "outstanding": 7025.0,
-      "lines": [
-        {
-          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
-          "qty": 10.0,
-          "total": 3200.0
-        },
-        {
-          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
-          "qty": 1.0,
-          "total": 885.0
-        },
-        {
-          "name": "Salad Bowl 500ml (Case 300pcs)",
-          "qty": 1.0,
-          "total": 590.0
-        },
-        {
-          "name": "Salad Bowl Lid (Case 300pcs)",
-          "qty": 1.0,
-          "total": 200.0
-        },
-        {
-          "name": "Bagasse Clamshell 6x6\" (Case 500pcs)",
-          "qty": 1.0,
-          "total": 2150.0
-        }
-      ]
-    },
     {
       "id": 1230,
       "ref": "S01234",

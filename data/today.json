@@ -2,21 +2,65 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T04:45:45Z",
+  "generatedAt": "2026-12-15T05:01:29Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 0,
-    "count": 0
+    "total": 7025.0,
+    "count": 1
   },
   "other": {
     "total": 0,
     "count": 0
   },
-  "transactions": [],
-  "methodsSeen": [],
+  "transactions": [
+    {
+      "ref": "INV/2026/00991",
+      "customer": "Retro Mart D-12",
+      "amount": 7025.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "09:49",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 10.0,
+          "total": 3200.0
+        },
+        {
+          "name": "Bagasse Clamshell 6x6\" (Case 500pcs)",
+          "qty": 1.0,
+          "total": 2150.0
+        },
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 1.0,
+          "total": 885.0
+        },
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 1.0,
+          "total": 590.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 1.0,
+          "total": 200.0
+        }
+      ]
+    }
+  ],
+  "methodsSeen": [
+    {
+      "name": "Bank",
+      "method": "transfer",
+      "count": 1,
+      "total": 7025.0
+    }
+  ],
   "cashOut": {
     "total": 0,
     "count": 0
