@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T12:46:13Z",
-  "openCount": 225,
-  "openTotal": 2765083.2,
-  "quotationCount": 148,
-  "quotationTotal": 1774202.75,
+  "generatedAt": "2026-12-15T13:01:31Z",
+  "openCount": 227,
+  "openTotal": 2794203.2,
+  "quotationCount": 150,
+  "quotationTotal": 1803322.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -671,12 +671,60 @@
     },
     {
       "date": "2026-12-15",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 2,
+      "outstanding": 29120.0,
+      "total": 29120.0
     }
   ],
   "quotations": [
+    {
+      "id": 1239,
+      "ref": "S01243",
+      "kind": "quotation",
+      "customer": "Ocean View  M. Kolhufushi",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-15",
+      "expires": "2027-01-14",
+      "total": 27350.0,
+      "settled": 0.0,
+      "outstanding": 27350.0,
+      "lines": [
+        {
+          "name": "[RD8-WHT-DSP-1950-X03] #RD8 White Double Side Perforated 1950mm x3",
+          "qty": 2.0,
+          "total": 20400.0
+        },
+        {
+          "name": "[RD8-WHT-SSP-1950-X01] #RD8 White Single Perforated 1950mm x1",
+          "qty": 2.0,
+          "total": 5000.0
+        },
+        {
+          "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
+          "qty": 78.0,
+          "total": 1950.0
+        }
+      ]
+    },
+    {
+      "id": 1238,
+      "ref": "S01242",
+      "kind": "quotation",
+      "customer": "Menaa Mart O-11",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-15",
+      "expires": "2027-01-14",
+      "total": 1770.0,
+      "settled": 0.0,
+      "outstanding": 1770.0,
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 2.0,
+          "total": 1770.0
+        }
+      ]
+    },
     {
       "id": 1230,
       "ref": "S01234",
