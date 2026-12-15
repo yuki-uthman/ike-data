@@ -24251,22 +24251,22 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T15:45:53Z",
+      "generatedAt": "2026-12-15T16:01:19Z",
       "pos": {
         "total": 906.0,
         "count": 5
       },
       "regularSales": {
-        "total": 22925.0,
-        "count": 6
+        "total": 23087.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 29120.0,
         "count": 3
       },
       "cash": {
-        "total": 7191.0,
-        "count": 5
+        "total": 7353.0,
+        "count": 6
       },
       "transfer": {
         "total": 16640.0,
@@ -24441,6 +24441,27 @@
           ]
         },
         {
+          "ref": "INV/2026/00998",
+          "customer": "Sales",
+          "amount": 162.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70142] Hook Net 6\"",
+              "qty": 12.0,
+              "total": 120.0
+            },
+            {
+              "name": "[70140] Hook Net 10\"",
+              "qty": 3.0,
+              "total": 42.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000885",
           "customer": "Walk-in",
           "amount": 120.0,
@@ -24496,7 +24517,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2333.0,
-        "expectedClosing": 9524.0,
+        "expectedClosing": 9686.0,
         "counted": null,
         "difference": null,
         "closed": false,
