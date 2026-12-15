@@ -24251,14 +24251,14 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T16:15:51Z",
+      "generatedAt": "2026-12-15T16:31:06Z",
       "pos": {
         "total": 956.0,
         "count": 6
       },
       "regularSales": {
-        "total": 23087.0,
-        "count": 7
+        "total": 24416.0,
+        "count": 9
       },
       "pendingQuotations": {
         "total": 29120.0,
@@ -24269,8 +24269,8 @@
         "count": 7
       },
       "transfer": {
-        "total": 16640.0,
-        "count": 6
+        "total": 17969.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24384,6 +24384,63 @@
               "name": "[70142] Hook Net 6\"",
               "qty": 40.0,
               "total": 400.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01000",
+          "customer": "Breeze View C-8",
+          "amount": 729.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:29",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[90042] Milkshake Powder Avocado",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[90037] Milkshake Powder Blueberry",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[01873] Duster cloth Microfiber",
+              "qty": 1.0,
+              "total": 39.0
+            },
+            {
+              "name": "[09041] Towel 042-02 30*40cm",
+              "qty": 2.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00999",
+          "customer": "Breeze View C-8",
+          "amount": 600.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:21",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "PET Cup 90U - 12oz",
+              "qty": 200.0,
+              "total": 300.0
+            },
+            {
+              "name": "PET Lid 90 Dome Lid",
+              "qty": 200.0,
+              "total": 300.0
             }
           ]
         },
