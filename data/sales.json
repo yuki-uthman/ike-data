@@ -24251,26 +24251,26 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T16:31:06Z",
+      "generatedAt": "2026-12-15T16:45:48Z",
       "pos": {
-        "total": 956.0,
-        "count": 6
+        "total": 992.0,
+        "count": 7
       },
       "regularSales": {
-        "total": 24416.0,
-        "count": 9
+        "total": 24936.0,
+        "count": 10
       },
       "pendingQuotations": {
         "total": 29120.0,
         "count": 3
       },
       "cash": {
-        "total": 7403.0,
-        "count": 7
+        "total": 7439.0,
+        "count": 8
       },
       "transfer": {
-        "total": 17969.0,
-        "count": 8
+        "total": 18489.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24466,6 +24466,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01001",
+          "customer": "Raadha Bookshop",
+          "amount": 520.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:37",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70156] RUBER CARPET GREEN &GREY",
+              "qty": 8.0,
+              "total": 520.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/00993",
           "customer": "Shakushuka Express",
           "amount": 410.0,
@@ -24551,6 +24567,22 @@
           ]
         },
         {
+          "ref": "Ike - 000887",
+          "customer": "Walk-in",
+          "amount": 36.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:43",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[25083] Spoon Small Flatware Ss #7 Green (loose pc)",
+              "qty": 6.0,
+              "total": 36.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000884",
           "customer": "Walk-in",
           "amount": 26.0,
@@ -24590,7 +24622,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2333.0,
-        "expectedClosing": 9736.0,
+        "expectedClosing": 9772.0,
         "counted": null,
         "difference": null,
         "closed": false,
