@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T10:46:08Z",
+  "generatedAt": "2026-12-15T11:01:31Z",
   "openCount": 227,
   "openTotal": 2784283.2,
-  "quotationCount": 150,
-  "quotationTotal": 1793402.75,
-  "orderCount": 77,
-  "orderTotal": 990880.45,
+  "quotationCount": 149,
+  "quotationTotal": 1790202.75,
+  "orderCount": 78,
+  "orderTotal": 994080.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -680,7 +680,7 @@
     {
       "id": 1236,
       "ref": "S01240",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Econ maldives pvt ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-15",
