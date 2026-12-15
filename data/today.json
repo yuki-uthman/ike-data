@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T11:01:21Z",
+  "generatedAt": "2026-12-15T11:15:53Z",
   "cash": {
-    "total": 595.0,
-    "count": 2
+    "total": 7045.0,
+    "count": 3
   },
   "transfer": {
     "total": 12400.0,
@@ -49,6 +49,22 @@
           "name": "Salad Bowl Lid (Case 300pcs)",
           "qty": 1.0,
           "total": 200.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/00995",
+      "customer": "Universal Enterprises",
+      "amount": 6450.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:10",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RD8-WHT-SSP-1950-X03] #RD8 White Single Perforated 1950mm x3",
+          "qty": 1.0,
+          "total": 6450.0
         }
       ]
     },
@@ -148,8 +164,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 2,
-      "total": 595.0
+      "count": 3,
+      "total": 7045.0
     },
     {
       "name": "Bank Transfer",
@@ -165,7 +181,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2333.0,
-    "expectedClosing": 2928.0,
+    "expectedClosing": 9378.0,
     "counted": null,
     "difference": null,
     "closed": false,
