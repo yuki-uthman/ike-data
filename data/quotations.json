@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T06:01:24Z",
+  "generatedAt": "2026-12-15T06:15:53Z",
   "openCount": 227,
-  "openTotal": 2784748.2,
+  "openTotal": 2784648.2,
   "quotationCount": 150,
-  "quotationTotal": 1793867.75,
+  "quotationTotal": 1793767.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -666,8 +666,8 @@
     {
       "date": "2026-12-14",
       "count": 3,
-      "outstanding": 54560.0,
-      "total": 54560.0
+      "outstanding": 54460.0,
+      "total": 54460.0
     },
     {
       "date": "2026-12-15",
@@ -685,19 +685,14 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-14",
       "expires": "2027-01-13",
-      "total": 36160.0,
+      "total": 36060.0,
       "settled": 0.0,
-      "outstanding": 36160.0,
+      "outstanding": 36060.0,
       "lines": [
         {
           "name": "[RD8-GRY-SSP-1950-X06] #RD8 Gray Single Perforated 1950mm x6",
           "qty": 1.0,
           "total": 12600.0
-        },
-        {
-          "name": "[RD8-GRY-DSP-1950-X03] #RD8 Gray Double Side Perforated 1950mm x3",
-          "qty": 2.0,
-          "total": 20200.0
         },
         {
           "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
@@ -713,6 +708,11 @@
           "name": "[70202] Miniso Counter - Type B",
           "qty": 1.0,
           "total": 3000.0
+        },
+        {
+          "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
+          "qty": 3.0,
+          "total": 20100.0
         }
       ]
     },
