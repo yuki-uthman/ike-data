@@ -24251,7 +24251,7 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T17:31:08Z",
+      "generatedAt": "2026-12-15T17:45:47Z",
       "pos": {
         "total": 1022.0,
         "count": 8
@@ -24632,13 +24632,21 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 7000.0,
+        "count": 1
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Owners drawing--Aaisha mam",
+          "amount": 7000.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:43"
+        }
+      ],
       "till": {
         "opening": 2333.0,
-        "expectedClosing": 9772.0,
+        "expectedClosing": 2772.0,
         "counted": null,
         "difference": null,
         "closed": false,
