@@ -24251,10 +24251,10 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T16:01:19Z",
+      "generatedAt": "2026-12-15T16:15:51Z",
       "pos": {
-        "total": 906.0,
-        "count": 5
+        "total": 956.0,
+        "count": 6
       },
       "regularSales": {
         "total": 23087.0,
@@ -24265,8 +24265,8 @@
         "count": 3
       },
       "cash": {
-        "total": 7353.0,
-        "count": 6
+        "total": 7403.0,
+        "count": 7
       },
       "transfer": {
         "total": 16640.0,
@@ -24478,6 +24478,22 @@
           ]
         },
         {
+          "ref": "Ike - 000886",
+          "customer": "Walk-in",
+          "amount": 50.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:08",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[BIGBRITE-SS-B14] Big Brite Stainless Steel Scourer (Bundle 14pcs)",
+              "qty": 1.0,
+              "total": 50.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000884",
           "customer": "Walk-in",
           "amount": 26.0,
@@ -24517,7 +24533,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2333.0,
-        "expectedClosing": 9686.0,
+        "expectedClosing": 9736.0,
         "counted": null,
         "difference": null,
         "closed": false,
