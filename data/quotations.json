@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T09:16:06Z",
+  "generatedAt": "2026-12-15T09:31:13Z",
   "openCount": 228,
-  "openTotal": 2785908.2,
+  "openTotal": 2786293.2,
   "quotationCount": 151,
-  "quotationTotal": 1795027.75,
+  "quotationTotal": 1795412.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -672,8 +672,8 @@
     {
       "date": "2026-12-15",
       "count": 1,
-      "outstanding": 25.0,
-      "total": 25.0
+      "outstanding": 410.0,
+      "total": 410.0
     }
   ],
   "quotations": [
@@ -685,14 +685,14 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-15",
       "expires": "2027-01-14",
-      "total": 25.0,
+      "total": 410.0,
       "settled": 0.0,
-      "outstanding": 25.0,
+      "outstanding": 410.0,
       "lines": [
         {
-          "name": "[20585] Hook Net Double 10\"",
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
           "qty": 1.0,
-          "total": 25.0
+          "total": 410.0
         }
       ]
     },
