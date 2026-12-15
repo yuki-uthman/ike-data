@@ -24251,26 +24251,26 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T10:15:48Z",
+      "generatedAt": "2026-12-15T10:31:09Z",
       "pos": {
         "total": 760.0,
         "count": 3
       },
       "regularSales": {
-        "total": 7435.0,
-        "count": 2
+        "total": 12235.0,
+        "count": 3
       },
       "pendingQuotations": {
-        "total": 0.0,
-        "count": 1
+        "total": 3200.0,
+        "count": 2
       },
       "cash": {
         "total": 595.0,
         "count": 2
       },
       "transfer": {
-        "total": 7600.0,
-        "count": 3
+        "total": 12400.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24310,6 +24310,22 @@
               "name": "Salad Bowl Lid (Case 300pcs)",
               "qty": 1.0,
               "total": 200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/00994",
+          "customer": "Hi Max F-3",
+          "amount": 4800.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "15:18",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 2.0,
+              "total": 4800.0
             }
           ]
         },

@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T10:16:05Z",
+  "generatedAt": "2026-12-15T10:31:23Z",
   "openCount": 227,
-  "openTotal": 2785883.2,
-  "quotationCount": 149,
-  "quotationTotal": 1790202.75,
-  "orderCount": 78,
-  "orderTotal": 995680.45,
+  "openTotal": 2784283.2,
+  "quotationCount": 150,
+  "quotationTotal": 1793402.75,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -672,27 +672,32 @@
     {
       "date": "2026-12-15",
       "count": 1,
-      "outstanding": 4800.0,
-      "total": 4800.0
+      "outstanding": 3200.0,
+      "total": 3200.0
     }
   ],
   "quotations": [
     {
-      "id": 1231,
-      "ref": "S01235",
-      "kind": "order",
-      "customer": "Hi Max F-3",
+      "id": 1236,
+      "ref": "S01240",
+      "kind": "quotation",
+      "customer": "Econ maldives pvt ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-15",
-      "expires": "2027-01-13",
-      "total": 4800.0,
+      "expires": "2027-01-14",
+      "total": 3200.0,
       "settled": 0.0,
-      "outstanding": 4800.0,
+      "outstanding": 3200.0,
       "lines": [
         {
-          "name": "[70178] Bunk Bed with 2 Plywood",
-          "qty": 2.0,
-          "total": 4800.0
+          "name": "Soklin Detergent Liquid White - Case (6pcs, 1 liter)",
+          "qty": 5.0,
+          "total": 1600.0
+        },
+        {
+          "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
+          "qty": 5.0,
+          "total": 1600.0
         }
       ]
     },
