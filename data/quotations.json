@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T12:01:36Z",
-  "openCount": 226,
-  "openTotal": 2768283.2,
-  "quotationCount": 148,
-  "quotationTotal": 1774202.75,
+  "generatedAt": "2026-12-15T12:16:03Z",
+  "openCount": 227,
+  "openTotal": 2769323.2,
+  "quotationCount": 149,
+  "quotationTotal": 1775242.75,
   "orderCount": 78,
   "orderTotal": 994080.45,
   "days": [
@@ -671,9 +671,9 @@
     },
     {
       "date": "2026-12-15",
-      "count": 1,
-      "outstanding": 3200.0,
-      "total": 3200.0
+      "count": 2,
+      "outstanding": 4240.0,
+      "total": 4240.0
     }
   ],
   "quotations": [
@@ -698,6 +698,30 @@
           "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
           "qty": 5.0,
           "total": 1600.0
+        }
+      ]
+    },
+    {
+      "id": 1237,
+      "ref": "S01241",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-15",
+      "expires": "2027-01-14",
+      "total": 1040.0,
+      "settled": 0.0,
+      "outstanding": 1040.0,
+      "lines": [
+        {
+          "name": "[70139] Hook Net 12\"",
+          "qty": 40.0,
+          "total": 640.0
+        },
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 40.0,
+          "total": 400.0
         }
       ]
     },
