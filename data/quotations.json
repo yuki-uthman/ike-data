@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T08:46:03Z",
+  "generatedAt": "2026-12-15T09:01:32Z",
   "openCount": 228,
-  "openTotal": 2784673.2,
+  "openTotal": 2785908.2,
   "quotationCount": 151,
-  "quotationTotal": 1793792.75,
+  "quotationTotal": 1795027.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -612,8 +612,8 @@
     {
       "date": "2026-12-05",
       "count": 3,
-      "outstanding": 88619.0,
-      "total": 88619.0
+      "outstanding": 89854.0,
+      "total": 89854.0
     },
     {
       "date": "2026-12-06",
@@ -1118,9 +1118,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-05",
       "expires": "2027-01-04",
-      "total": 2319.0,
+      "total": 3554.0,
       "settled": 0.0,
-      "outstanding": 2319.0,
+      "outstanding": 3554.0,
       "lines": [
         {
           "name": "Hanger Plastic A17 (Case 144pcs)",
@@ -1136,6 +1136,16 @@
           "name": "[LG103009-C72] Glass LG-103009 (LG-30) 250ml (Case 72pcs)",
           "qty": 1.0,
           "total": 864.0
+        },
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 1.0,
+          "total": 885.0
+        },
+        {
+          "name": "Better Sandwich Biscuit - Case (12 bundles, 23 gr)",
+          "qty": 1.0,
+          "total": 350.0
         }
       ]
     },
