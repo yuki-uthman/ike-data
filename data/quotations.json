@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-15T17:01:30Z",
+  "generatedAt": "2026-12-15T17:16:00Z",
   "openCount": 228,
-  "openTotal": 2832903.2,
+  "openTotal": 2834703.2,
   "quotationCount": 151,
-  "quotationTotal": 1842022.75,
+  "quotationTotal": 1843822.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -672,11 +672,35 @@
     {
       "date": "2026-12-15",
       "count": 3,
-      "outstanding": 56120.0,
-      "total": 56120.0
+      "outstanding": 57920.0,
+      "total": 57920.0
     }
   ],
   "quotations": [
+    {
+      "id": 1244,
+      "ref": "S01248",
+      "kind": "quotation",
+      "customer": "N Six Mart",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-15",
+      "expires": "2027-01-14",
+      "total": 28800.0,
+      "settled": 0.0,
+      "outstanding": 28800.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-DSP-1950-X04] #RD8 Gray Double Side Perforated 1950mm x4",
+          "qty": 2.0,
+          "total": 26800.0
+        },
+        {
+          "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
+          "qty": 80.0,
+          "total": 2000.0
+        }
+      ]
+    },
     {
       "id": 1239,
       "ref": "S01243",
@@ -703,30 +727,6 @@
           "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
           "qty": 78.0,
           "total": 1950.0
-        }
-      ]
-    },
-    {
-      "id": 1244,
-      "ref": "S01248",
-      "kind": "quotation",
-      "customer": "N Six Mart",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-15",
-      "expires": "2027-01-14",
-      "total": 27000.0,
-      "settled": 0.0,
-      "outstanding": 27000.0,
-      "lines": [
-        {
-          "name": "[RD8-GRY-DSP-1950-X04] #RD8 Gray Double Side Perforated 1950mm x4",
-          "qty": 2.0,
-          "total": 25000.0
-        },
-        {
-          "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
-          "qty": 80.0,
-          "total": 2000.0
         }
       ]
     },

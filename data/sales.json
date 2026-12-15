@@ -24251,17 +24251,17 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T17:01:20Z",
+      "generatedAt": "2026-12-15T17:15:50Z",
       "pos": {
-        "total": 992.0,
-        "count": 7
+        "total": 1022.0,
+        "count": 8
       },
       "regularSales": {
         "total": 24936.0,
         "count": 10
       },
       "pendingQuotations": {
-        "total": 56120.0,
+        "total": 57920.0,
         "count": 4
       },
       "cash": {
@@ -24269,8 +24269,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 18489.0,
-        "count": 9
+        "total": 18519.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24579,6 +24579,22 @@
               "name": "[25083] Spoon Small Flatware Ss #7 Green (loose pc)",
               "qty": 6.0,
               "total": 36.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000888",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:14",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soft Napkin ARMAAN",
+              "qty": 2.0,
+              "total": 30.0
             }
           ]
         },
