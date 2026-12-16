@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-16T04:15:58Z",
-  "openCount": 228,
-  "openTotal": 2834703.2,
-  "quotationCount": 151,
-  "quotationTotal": 1843822.75,
+  "generatedAt": "2026-12-16T04:31:12Z",
+  "openCount": 227,
+  "openTotal": 2806018.2,
+  "quotationCount": 150,
+  "quotationTotal": 1815137.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -671,39 +671,49 @@
     },
     {
       "date": "2026-12-15",
-      "count": 3,
-      "outstanding": 57920.0,
-      "total": 57920.0
+      "count": 1,
+      "outstanding": 27575.0,
+      "total": 27575.0
     },
     {
       "date": "2026-12-16",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 1660.0,
+      "total": 1660.0
     }
   ],
   "quotations": [
     {
-      "id": 1244,
-      "ref": "S01248",
+      "id": 1245,
+      "ref": "S01249",
       "kind": "quotation",
-      "customer": "N Six Mart",
+      "customer": "Nuha Hassan",
       "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-15",
-      "expires": "2027-01-14",
-      "total": 28800.0,
+      "date": "2026-12-16",
+      "expires": "2027-01-15",
+      "total": 1660.0,
       "settled": 0.0,
-      "outstanding": 28800.0,
+      "outstanding": 1660.0,
       "lines": [
         {
-          "name": "[RD8-GRY-DSP-1950-X04] #RD8 Gray Double Side Perforated 1950mm x4",
-          "qty": 2.0,
-          "total": 26800.0
+          "name": "[70182] Gas Burner ( High Pressure )",
+          "qty": 1.0,
+          "total": 800.0
         },
         {
-          "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
-          "qty": 80.0,
-          "total": 2000.0
+          "name": "Gas Burner Table",
+          "qty": 1.0,
+          "total": 425.0
+        },
+        {
+          "name": "[70215] Gas Pipe ( Yellow )",
+          "qty": 5.0,
+          "total": 75.0
+        },
+        {
+          "name": "[70037] Gas Regulator (High Pressure)",
+          "qty": 1.0,
+          "total": 360.0
         }
       ]
     },
@@ -715,9 +725,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-15",
       "expires": "2027-01-14",
-      "total": 27350.0,
+      "total": 27575.0,
       "settled": 0.0,
-      "outstanding": 27350.0,
+      "outstanding": 27575.0,
       "lines": [
         {
           "name": "[RD8-WHT-DSP-1950-X03] #RD8 White Double Side Perforated 1950mm x3",
@@ -731,27 +741,8 @@
         },
         {
           "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
-          "qty": 78.0,
-          "total": 1950.0
-        }
-      ]
-    },
-    {
-      "id": 1238,
-      "ref": "S01242",
-      "kind": "quotation",
-      "customer": "Menaa Mart O-11",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-15",
-      "expires": "2027-01-14",
-      "total": 1770.0,
-      "settled": 0.0,
-      "outstanding": 1770.0,
-      "lines": [
-        {
-          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
-          "qty": 2.0,
-          "total": 1770.0
+          "qty": 87.0,
+          "total": 2175.0
         }
       ]
     },

@@ -24151,32 +24151,70 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T04:15:49Z",
+      "generatedAt": "2026-12-16T04:31:04Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 30570.0,
+        "count": 2
       },
       "pendingQuotations": {
-        "total": 0,
-        "count": 0
+        "total": 1660.0,
+        "count": 1
       },
       "cash": {
         "total": 0,
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 30570.0,
+        "count": 2
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01003",
+          "customer": "N Six Mart",
+          "amount": 28800.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:23",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-GRY-DSP-1950-X04] #RD8 Gray Double Side Perforated 1950mm x4",
+              "qty": 2.0,
+              "total": 26800.0
+            },
+            {
+              "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
+              "qty": 80.0,
+              "total": 2000.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01002",
+          "customer": "Menaa Mart O-11",
+          "amount": 1770.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:22",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 2.0,
+              "total": 1770.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
