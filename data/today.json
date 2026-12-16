@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T12:45:52Z",
+  "generatedAt": "2026-12-16T13:01:23Z",
   "cash": {
     "total": 288.0,
     "count": 4
   },
   "transfer": {
-    "total": 65889.0,
-    "count": 8
+    "total": 70589.0,
+    "count": 9
   },
   "other": {
     "total": 0,
@@ -91,6 +91,22 @@
           "name": "[70178] Bunk Bed with 2 Plywood",
           "qty": 2.0,
           "total": 5000.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01010",
+      "customer": "Ring Shop A10",
+      "amount": 4700.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "17:57",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
+          "qty": 2.0,
+          "total": 4700.0
         }
       ]
     },
@@ -253,8 +269,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 7,
-      "total": 65762.0
+      "count": 8,
+      "total": 70462.0
     },
     {
       "name": "Cash",
