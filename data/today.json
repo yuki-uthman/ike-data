@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T17:15:48Z",
+  "generatedAt": "2026-12-16T17:31:12Z",
   "cash": {
-    "total": 4788.0,
-    "count": 5
+    "total": 4803.0,
+    "count": 6
   },
   "transfer": {
     "total": 71769.0,
@@ -297,6 +297,22 @@
       ]
     },
     {
+      "ref": "Ike - 000893",
+      "customer": "Walk-in",
+      "amount": 15.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:19",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[09041] Towel 042-02 30*40cm",
+          "qty": 1.0,
+          "total": 15.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000890",
       "customer": "Walk-in",
       "amount": 3.0,
@@ -323,8 +339,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 4788.0
+      "count": 6,
+      "total": 4803.0
     },
     {
       "name": "Bank Transfer",
@@ -334,13 +350,21 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 40.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Gate pass--Nagarajan",
+      "amount": 40.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:23"
+    }
+  ],
   "till": {
     "opening": 2772.0,
-    "expectedClosing": 7560.0,
+    "expectedClosing": 7535.0,
     "counted": null,
     "difference": null,
     "closed": false,
