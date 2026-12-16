@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-16T10:16:06Z",
+  "generatedAt": "2026-12-16T10:31:27Z",
   "openCount": 229,
   "openTotal": 2832258.2,
   "quotationCount": 152,
@@ -726,7 +726,7 @@
       "id": 1250,
       "ref": "S01254",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "Homeline R-1",
       "salesperson": "Ike.Retail.Sales@Gmail.Com",
       "date": "2026-12-16",
       "expires": "2027-01-15",
