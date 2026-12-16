@@ -24151,14 +24151,14 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T11:46:07Z",
+      "generatedAt": "2026-12-16T12:01:22Z",
       "pos": {
         "total": 138.0,
         "count": 3
       },
       "regularSales": {
-        "total": 65145.0,
-        "count": 6
+        "total": 65785.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 5700.0,
@@ -24169,8 +24169,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 64995.0,
-        "count": 5
+        "total": 65635.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -24289,6 +24289,27 @@
               "name": "Gas Burner Table",
               "qty": 1.0,
               "total": 425.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01008",
+          "customer": "Kauri Super Mart H-12",
+          "amount": 640.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70148] Hook Mesh 6\"",
+              "qty": 30.0,
+              "total": 360.0
+            },
+            {
+              "name": "[35940] Hook Mesh 8\"",
+              "qty": 20.0,
+              "total": 280.0
             }
           ]
         },
