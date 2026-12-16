@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-16T10:46:07Z",
-  "openCount": 229,
-  "openTotal": 2832258.2,
-  "quotationCount": 152,
-  "quotationTotal": 1841377.75,
+  "generatedAt": "2026-12-16T11:01:34Z",
+  "openCount": 228,
+  "openTotal": 2810058.2,
+  "quotationCount": 151,
+  "quotationTotal": 1819177.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -677,51 +677,12 @@
     },
     {
       "date": "2026-12-16",
-      "count": 3,
-      "outstanding": 27900.0,
-      "total": 27900.0
+      "count": 2,
+      "outstanding": 5700.0,
+      "total": 5700.0
     }
   ],
   "quotations": [
-    {
-      "id": 1246,
-      "ref": "S01250",
-      "kind": "quotation",
-      "customer": "Epitychia Holding Pvt.Ltd",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-16",
-      "expires": "2027-01-15",
-      "total": 22200.0,
-      "settled": 0.0,
-      "outstanding": 22200.0,
-      "lines": [
-        {
-          "name": "#37 White Single Side 2400mm",
-          "qty": 1.0,
-          "total": 3800.0
-        },
-        {
-          "name": "#37 White Double Side 1500mm",
-          "qty": 2.0,
-          "total": 8500.0
-        },
-        {
-          "name": "#37 White End Shelf",
-          "qty": 2.0,
-          "total": 3900.0
-        },
-        {
-          "name": "[70202] Miniso Counter - Type B",
-          "qty": 1.0,
-          "total": 3000.0
-        },
-        {
-          "name": "[70194] Miniso Counter - Type D",
-          "qty": 1.0,
-          "total": 3000.0
-        }
-      ]
-    },
     {
       "id": 1250,
       "ref": "S01254",

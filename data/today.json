@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:45:50Z",
+  "generatedAt": "2026-12-16T11:01:24Z",
   "cash": {
     "total": 288.0,
     "count": 4
   },
   "transfer": {
-    "total": 42795.0,
-    "count": 4
+    "total": 64995.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -34,6 +34,42 @@
           "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
           "qty": 80.0,
           "total": 2000.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01007",
+      "customer": "Epitychia Holding Pvt.Ltd",
+      "amount": 22200.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:01",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "#37 White Double Side 1500mm",
+          "qty": 2.0,
+          "total": 8500.0
+        },
+        {
+          "name": "#37 White End Shelf",
+          "qty": 2.0,
+          "total": 3900.0
+        },
+        {
+          "name": "#37 White Single Side 2400mm",
+          "qty": 1.0,
+          "total": 3800.0
+        },
+        {
+          "name": "[70202] Miniso Counter - Type B",
+          "qty": 1.0,
+          "total": 3000.0
+        },
+        {
+          "name": "[70194] Miniso Counter - Type D",
+          "qty": 1.0,
+          "total": 3000.0
         }
       ]
     },
@@ -164,8 +200,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 42795.0
+      "count": 5,
+      "total": 64995.0
     },
     {
       "name": "Cash",
