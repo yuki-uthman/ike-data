@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-16T08:31:25Z",
+  "generatedAt": "2026-12-16T08:45:56Z",
   "openCount": 228,
-  "openTotal": 2828218.2,
+  "openTotal": 2827783.2,
   "quotationCount": 151,
-  "quotationTotal": 1837337.75,
+  "quotationTotal": 1836902.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -678,8 +678,8 @@
     {
       "date": "2026-12-16",
       "count": 2,
-      "outstanding": 23860.0,
-      "total": 23860.0
+      "outstanding": 23425.0,
+      "total": 23425.0
     }
   ],
   "quotations": [
@@ -730,9 +730,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-16",
       "expires": "2027-01-15",
-      "total": 1660.0,
+      "total": 1225.0,
       "settled": 0.0,
-      "outstanding": 1660.0,
+      "outstanding": 1225.0,
       "lines": [
         {
           "name": "[70182] Gas Burner ( High Pressure )",
@@ -743,16 +743,6 @@
           "name": "Gas Burner Table",
           "qty": 1.0,
           "total": 425.0
-        },
-        {
-          "name": "[70215] Gas Pipe ( Yellow )",
-          "qty": 5.0,
-          "total": 75.0
-        },
-        {
-          "name": "[70037] Gas Regulator (High Pressure)",
-          "qty": 1.0,
-          "total": 360.0
         }
       ]
     },
