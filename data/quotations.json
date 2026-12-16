@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-16T08:45:56Z",
+  "generatedAt": "2026-12-16T09:01:45Z",
   "openCount": 228,
-  "openTotal": 2827783.2,
+  "openTotal": 2827458.2,
   "quotationCount": 151,
-  "quotationTotal": 1836902.75,
+  "quotationTotal": 1836577.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -678,8 +678,8 @@
     {
       "date": "2026-12-16",
       "count": 2,
-      "outstanding": 23425.0,
-      "total": 23425.0
+      "outstanding": 23100.0,
+      "total": 23100.0
     }
   ],
   "quotations": [
@@ -723,26 +723,21 @@
       ]
     },
     {
-      "id": 1245,
-      "ref": "S01249",
+      "id": 1248,
+      "ref": "S01252",
       "kind": "quotation",
-      "customer": "Nuha Hassan",
+      "customer": "Guestbox Maldives Pvt Ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-16",
       "expires": "2027-01-15",
-      "total": 1225.0,
+      "total": 900.0,
       "settled": 0.0,
-      "outstanding": 1225.0,
+      "outstanding": 900.0,
       "lines": [
         {
-          "name": "[70182] Gas Burner ( High Pressure )",
-          "qty": 1.0,
-          "total": 800.0
-        },
-        {
-          "name": "Gas Burner Table",
-          "qty": 1.0,
-          "total": 425.0
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 5.0,
+          "total": 900.0
         }
       ]
     },
