@@ -24151,22 +24151,22 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T09:45:48Z",
+      "generatedAt": "2026-12-16T10:01:17Z",
       "pos": {
-        "total": 93.0,
-        "count": 2
+        "total": 138.0,
+        "count": 3
       },
       "regularSales": {
         "total": 42945.0,
         "count": 5
       },
       "pendingQuotations": {
-        "total": 23100.0,
-        "count": 2
+        "total": 27900.0,
+        "count": 3
       },
       "cash": {
-        "total": 243.0,
-        "count": 3
+        "total": 288.0,
+        "count": 4
       },
       "transfer": {
         "total": 42795.0,
@@ -24289,6 +24289,22 @@
           ]
         },
         {
+          "ref": "Ike - 000891",
+          "customer": "Walk-in",
+          "amount": 45.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:55",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02069] Flower Pot 26x27cm E330",
+              "qty": 3.0,
+              "total": 45.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000890",
           "customer": "Walk-in",
           "amount": 3.0,
@@ -24312,7 +24328,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2772.0,
-        "expectedClosing": 3015.0,
+        "expectedClosing": 3060.0,
         "counted": null,
         "difference": null,
         "closed": false,
