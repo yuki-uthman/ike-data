@@ -24151,26 +24151,26 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T16:31:05Z",
+      "generatedAt": "2026-12-16T16:45:49Z",
       "pos": {
         "total": 265.0,
         "count": 4
       },
       "regularSales": {
-        "total": 71372.0,
-        "count": 10
+        "total": 76292.0,
+        "count": 12
       },
       "pendingQuotations": {
         "total": 5700.0,
         "count": 2
       },
       "cash": {
-        "total": 288.0,
-        "count": 4
+        "total": 4788.0,
+        "count": 5
       },
       "transfer": {
-        "total": 71349.0,
-        "count": 10
+        "total": 71769.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24272,6 +24272,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01012",
+          "customer": "Litte Coffee",
+          "amount": 4500.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:31",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70160] Hot Showcase 70x53x65cm",
+              "qty": 1.0,
+              "total": 4500.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/01002",
           "customer": "Menaa Mart O-11",
           "amount": 1770.0,
@@ -24342,6 +24358,22 @@
               "name": "[35940] Hook Mesh 8\"",
               "qty": 20.0,
               "total": 280.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01013",
+          "customer": "Blooms Supplies",
+          "amount": 420.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:43",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 2.0,
+              "total": 420.0
             }
           ]
         },
@@ -24449,7 +24481,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2772.0,
-        "expectedClosing": 3060.0,
+        "expectedClosing": 7560.0,
         "counted": null,
         "difference": null,
         "closed": false,
