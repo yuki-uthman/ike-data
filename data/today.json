@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T15:31:10Z",
+  "generatedAt": "2026-12-16T15:45:47Z",
   "cash": {
     "total": 288.0,
     "count": 4
   },
   "transfer": {
-    "total": 70589.0,
-    "count": 9
+    "total": 71349.0,
+    "count": 10
   },
   "other": {
     "total": 0,
@@ -148,6 +148,22 @@
       ]
     },
     {
+      "ref": "INV/2026/01011",
+      "customer": "Kiwano Cafe & Restaurant O-6",
+      "amount": 760.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:44",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70112] Sandwich Paper 500 Pcs",
+          "qty": 4.0,
+          "total": 760.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01008",
       "customer": "Kauri Super Mart H-12",
       "amount": 640.0,
@@ -269,8 +285,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 8,
-      "total": 70462.0
+      "count": 9,
+      "total": 71222.0
     },
     {
       "name": "Cash",
