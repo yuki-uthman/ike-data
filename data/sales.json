@@ -24151,14 +24151,14 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T12:01:22Z",
+      "generatedAt": "2026-12-16T12:16:00Z",
       "pos": {
         "total": 138.0,
         "count": 3
       },
       "regularSales": {
-        "total": 65785.0,
-        "count": 7
+        "total": 65912.0,
+        "count": 8
       },
       "pendingQuotations": {
         "total": 5700.0,
@@ -24169,8 +24169,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 65635.0,
-        "count": 6
+        "total": 65762.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -24326,6 +24326,22 @@
               "name": "Paper Plate 9'' 100pcs Bundle",
               "qty": 3.0,
               "total": 150.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01009",
+          "customer": "Kauri Super Mart H-12",
+          "amount": 127.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:03",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 7\"",
+              "qty": 1.0,
+              "total": 127.0
             }
           ]
         },
