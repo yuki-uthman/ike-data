@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-17T05:31:22Z",
+  "generatedAt": "2026-12-17T05:45:23Z",
   "totalCases": 781.0,
   "quoted": {
-    "cases": 149.0,
-    "orders": 15
+    "cases": 152.0,
+    "orders": 16
   },
   "products": [
     {

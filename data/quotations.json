@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-17T05:31:17Z",
-  "openCount": 227,
-  "openTotal": 2782483.2,
-  "quotationCount": 150,
-  "quotationTotal": 1791602.75,
+  "generatedAt": "2026-12-17T05:45:17Z",
+  "openCount": 228,
+  "openTotal": 2783548.2,
+  "quotationCount": 151,
+  "quotationTotal": 1792667.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -683,12 +683,41 @@
     },
     {
       "date": "2026-12-17",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 1065.0,
+      "total": 1065.0
     }
   ],
   "quotations": [
+    {
+      "id": 1258,
+      "ref": "S01262",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-17",
+      "expires": "2027-01-16",
+      "total": 1065.0,
+      "settled": 0.0,
+      "outstanding": 1065.0,
+      "lines": [
+        {
+          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        }
+      ]
+    },
     {
       "id": 1250,
       "ref": "S01254",
@@ -832,7 +861,7 @@
       "id": 1205,
       "ref": "S01209",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "On Point Ressort Supply",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-12",
       "expires": "2027-01-11",
