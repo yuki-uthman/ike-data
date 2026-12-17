@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-17T05:01:31Z",
+  "generatedAt": "2026-12-17T05:16:02Z",
   "openCount": 228,
   "openTotal": 2785033.2,
-  "quotationCount": 151,
-  "quotationTotal": 1794152.75,
-  "orderCount": 77,
-  "orderTotal": 990880.45,
+  "quotationCount": 150,
+  "quotationTotal": 1791602.75,
+  "orderCount": 78,
+  "orderTotal": 993430.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -677,44 +677,25 @@
     },
     {
       "date": "2026-12-16",
-      "count": 3,
-      "outstanding": 8250.0,
-      "total": 8250.0
+      "count": 2,
+      "outstanding": 5700.0,
+      "total": 5700.0
     },
     {
       "date": "2026-12-17",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 2550.0,
+      "total": 2550.0
     }
   ],
   "quotations": [
     {
-      "id": 1250,
-      "ref": "S01254",
-      "kind": "quotation",
-      "customer": "Homeline R-1",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-16",
-      "expires": "2027-01-15",
-      "total": 4800.0,
-      "settled": 0.0,
-      "outstanding": 4800.0,
-      "lines": [
-        {
-          "name": "[RD8-GRY-SSP-1950-X02] #RD8 Gray Single Perforated 1950mm x2",
-          "qty": 1.0,
-          "total": 4800.0
-        }
-      ]
-    },
-    {
       "id": 1257,
       "ref": "S01261",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Blooms Supplies",
       "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "expires": "2027-01-15",
       "total": 2550.0,
       "settled": 0.0,
@@ -734,6 +715,25 @@
           "name": "[90047] Milkshake Powder Tiramisu",
           "qty": 2.0,
           "total": 420.0
+        }
+      ]
+    },
+    {
+      "id": 1250,
+      "ref": "S01254",
+      "kind": "quotation",
+      "customer": "Homeline R-1",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-16",
+      "expires": "2027-01-15",
+      "total": 4800.0,
+      "settled": 0.0,
+      "outstanding": 4800.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-SSP-1950-X02] #RD8 Gray Single Perforated 1950mm x2",
+          "qty": 1.0,
+          "total": 4800.0
         }
       ]
     },
