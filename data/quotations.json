@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-17T05:16:02Z",
-  "openCount": 228,
-  "openTotal": 2785033.2,
+  "generatedAt": "2026-12-17T05:31:17Z",
+  "openCount": 227,
+  "openTotal": 2782483.2,
   "quotationCount": 150,
   "quotationTotal": 1791602.75,
-  "orderCount": 78,
-  "orderTotal": 993430.45,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -683,41 +683,12 @@
     },
     {
       "date": "2026-12-17",
-      "count": 1,
-      "outstanding": 2550.0,
-      "total": 2550.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1257,
-      "ref": "S01261",
-      "kind": "order",
-      "customer": "Blooms Supplies",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-17",
-      "expires": "2027-01-15",
-      "total": 2550.0,
-      "settled": 0.0,
-      "outstanding": 2550.0,
-      "lines": [
-        {
-          "name": "[90041] Milkshake Powder Red Velvet",
-          "qty": 7.0,
-          "total": 1470.0
-        },
-        {
-          "name": "[56296] Milkshake Powder Cookies & Cream",
-          "qty": 3.0,
-          "total": 660.0
-        },
-        {
-          "name": "[90047] Milkshake Powder Tiramisu",
-          "qty": 2.0,
-          "total": 420.0
-        }
-      ]
-    },
     {
       "id": 1250,
       "ref": "S01254",

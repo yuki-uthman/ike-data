@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:15:44Z",
+  "generatedAt": "2026-12-17T05:31:02Z",
   "cash": {
     "total": 12.0,
     "count": 1
   },
   "transfer": {
-    "total": 27575.0,
-    "count": 1
+    "total": 30125.0,
+    "count": 2
   },
   "other": {
     "total": 0,
@@ -43,6 +43,32 @@
       ]
     },
     {
+      "ref": "INV/2026/01015",
+      "customer": "Blooms Supplies",
+      "amount": 2550.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:16",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90041] Milkshake Powder Red Velvet",
+          "qty": 7.0,
+          "total": 1470.0
+        },
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 3.0,
+          "total": 660.0
+        },
+        {
+          "name": "[90047] Milkshake Powder Tiramisu",
+          "qty": 2.0,
+          "total": 420.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000894",
       "customer": "Walk-in",
       "amount": 12.0,
@@ -63,8 +89,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 1,
-      "total": 27575.0
+      "count": 2,
+      "total": 30125.0
     },
     {
       "name": "Cash",
