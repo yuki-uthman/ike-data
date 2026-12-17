@@ -24118,14 +24118,14 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T04:15:45Z",
+      "generatedAt": "2026-12-17T04:31:07Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 27575.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 0,
@@ -24136,14 +24136,41 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 27575.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01014",
+          "customer": "Ocean View  M. Kolhufushi",
+          "amount": 27575.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:23",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-DSP-1950-X03] #RD8 White Double Side Perforated 1950mm x3",
+              "qty": 2.0,
+              "total": 20400.0
+            },
+            {
+              "name": "[RD8-WHT-SSP-1950-X01] #RD8 White Single Perforated 1950mm x1",
+              "qty": 2.0,
+              "total": 5000.0
+            },
+            {
+              "name": "[70219] RD8 Price Border Strip Black 900mm (875)",
+              "qty": 87.0,
+              "total": 2175.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
