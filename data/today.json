@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T10:15:53Z",
+  "generatedAt": "2026-12-17T10:31:05Z",
   "cash": {
-    "total": 1694.0,
-    "count": 6
+    "total": 2928.0,
+    "count": 7
   },
   "transfer": {
     "total": 33184.0,
@@ -107,6 +107,32 @@
           "name": "[70140] Hook Net 10\"",
           "qty": 50.0,
           "total": 700.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01020",
+      "customer": "Pluvia",
+      "amount": 1234.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "15:16",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Hanger Plastic A17 (Case 144pcs)",
+          "qty": 1.0,
+          "total": 550.0
+        },
+        {
+          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Better Fun Bites - Case (6 bundles, 100 gr)",
+          "qty": 1.0,
+          "total": 329.0
         }
       ]
     },
@@ -249,8 +275,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 6,
-      "total": 1694.0
+      "count": 7,
+      "total": 2928.0
     },
     {
       "name": "Bank Transfer",
@@ -266,7 +292,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2535.0,
-    "expectedClosing": 4229.0,
+    "expectedClosing": 5463.0,
     "counted": null,
     "difference": null,
     "closed": false,
