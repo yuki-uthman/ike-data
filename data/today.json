@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:15:45Z",
+  "generatedAt": "2026-12-17T06:31:04Z",
   "cash": {
     "total": 12.0,
     "count": 1
   },
   "transfer": {
-    "total": 30125.0,
-    "count": 2
+    "total": 32905.0,
+    "count": 4
   },
   "other": {
     "total": 0,
@@ -69,6 +69,43 @@
       ]
     },
     {
+      "ref": "INV/2026/01016",
+      "customer": "Home Set B-12",
+      "amount": 1580.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:27",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Salad Bowl 500ml (Case 300pcs)",
+          "qty": 2.0,
+          "total": 1180.0
+        },
+        {
+          "name": "Salad Bowl Lid (Case 300pcs)",
+          "qty": 2.0,
+          "total": 400.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01017",
+      "customer": "Ocean View M. Kolhufush",
+      "amount": 1200.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:28",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RACKLKHS] Lui Kaana Haru Small 4 Layer",
+          "qty": 1.0,
+          "total": 1200.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000894",
       "customer": "Walk-in",
       "amount": 12.0,
@@ -89,8 +126,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 30125.0
+      "count": 4,
+      "total": 32905.0
     },
     {
       "name": "Cash",
