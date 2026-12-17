@@ -24118,7 +24118,7 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T17:31:13Z",
+      "generatedAt": "2026-12-17T17:45:51Z",
       "pos": {
         "total": 1211.0,
         "count": 12
@@ -24526,10 +24526,17 @@
         }
       ],
       "cashOut": {
-        "total": 115.0,
-        "count": 2
+        "total": 3115.0,
+        "count": 3
       },
       "cashOutTransactions": [
+        {
+          "reason": "Owners drawing--Aaisha mam",
+          "amount": 3000.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:34"
+        },
         {
           "reason": "Tea money 5 days--Jafar",
           "amount": 100.0,
@@ -24547,7 +24554,7 @@
       ],
       "till": {
         "opening": 2535.0,
-        "expectedClosing": 5571.0,
+        "expectedClosing": 2571.0,
         "counted": null,
         "difference": null,
         "closed": false,
