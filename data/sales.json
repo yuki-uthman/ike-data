@@ -24118,10 +24118,10 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T16:01:27Z",
+      "generatedAt": "2026-12-17T16:15:49Z",
       "pos": {
-        "total": 272.0,
-        "count": 7
+        "total": 476.0,
+        "count": 10
       },
       "regularSales": {
         "total": 36196.0,
@@ -24132,8 +24132,8 @@
         "count": 4
       },
       "cash": {
-        "total": 2947.0,
-        "count": 8
+        "total": 3151.0,
+        "count": 11
       },
       "transfer": {
         "total": 33521.0,
@@ -24318,6 +24318,48 @@
           ]
         },
         {
+          "ref": "Ike - 000902",
+          "customer": "Walk-in",
+          "amount": 96.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:04",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[14858] Fork Flatware Ss #2 Red (loose pc)",
+              "qty": 4.0,
+              "total": 48.0
+            },
+            {
+              "name": "Spoon Big Flatware #1 Loose Pcs",
+              "qty": 4.0,
+              "total": 48.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000901",
+          "customer": "Walk-in",
+          "amount": 83.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:04",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01786] Plastic Jug with lid 700ml#904",
+              "qty": 1.0,
+              "total": 59.0
+            },
+            {
+              "name": "[25083] Spoon Small Flatware Ss #7 Green (loose pc)",
+              "qty": 4.0,
+              "total": 24.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000897",
           "customer": "Walk-in",
           "amount": 80.0,
@@ -24382,6 +24424,22 @@
           ]
         },
         {
+          "ref": "Ike - 000903",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:05",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01920] Wall hook pink #8022",
+              "qty": 1.0,
+              "total": 25.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000900",
           "customer": "Walk-in",
           "amount": 19.0,
@@ -24431,13 +24489,28 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 115.0,
+        "count": 2
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Tea money 5 days--Jafar",
+          "amount": 100.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:15"
+        },
+        {
+          "reason": "Gate pass-Nagarajan",
+          "amount": 15.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:15"
+        }
+      ],
       "till": {
         "opening": 2535.0,
-        "expectedClosing": 5482.0,
+        "expectedClosing": 5571.0,
         "counted": null,
         "difference": null,
         "closed": false,
