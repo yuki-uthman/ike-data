@@ -24118,14 +24118,14 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T09:01:27Z",
+      "generatedAt": "2026-12-17T09:15:53Z",
       "pos": {
         "total": 27.0,
         "count": 2
       },
       "regularSales": {
-        "total": 34405.0,
-        "count": 5
+        "total": 34625.0,
+        "count": 6
       },
       "pendingQuotations": {
         "total": 1065.0,
@@ -24136,8 +24136,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 32905.0,
-        "count": 4
+        "total": 33125.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24251,6 +24251,22 @@
               "name": "[RACKLKHS] Lui Kaana Haru Small 4 Layer",
               "qty": 1.0,
               "total": 1200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01019",
+          "customer": "Dolphin View Cafe",
+          "amount": 220.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:02",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 1.0,
+              "total": 220.0
             }
           ]
         },
