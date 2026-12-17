@@ -24118,10 +24118,10 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T16:45:47Z",
+      "generatedAt": "2026-12-17T17:01:21Z",
       "pos": {
-        "total": 1076.0,
-        "count": 11
+        "total": 1211.0,
+        "count": 12
       },
       "regularSales": {
         "total": 36196.0,
@@ -24136,8 +24136,8 @@
         "count": 11
       },
       "transfer": {
-        "total": 34121.0,
-        "count": 8
+        "total": 34256.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24330,6 +24330,27 @@
               "name": "[90036] Milkshake Powder Chocolate",
               "qty": 1.0,
               "total": 220.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000905",
+          "customer": "Walk-in",
+          "amount": 135.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:01",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Geo Peck",
+              "qty": 1.0,
+              "total": 110.0
+            },
+            {
+              "name": "[02228] Paper Cup 6oz (Bundle)",
+              "qty": 1.0,
+              "total": 25.0
             }
           ]
         },
