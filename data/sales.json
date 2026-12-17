@@ -24118,10 +24118,10 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T09:15:53Z",
+      "generatedAt": "2026-12-17T09:31:09Z",
       "pos": {
-        "total": 27.0,
-        "count": 2
+        "total": 135.0,
+        "count": 4
       },
       "regularSales": {
         "total": 34625.0,
@@ -24132,8 +24132,8 @@
         "count": 2
       },
       "cash": {
-        "total": 1527.0,
-        "count": 3
+        "total": 1635.0,
+        "count": 5
       },
       "transfer": {
         "total": 33125.0,
@@ -24271,6 +24271,38 @@
           ]
         },
         {
+          "ref": "Ike - 000897",
+          "customer": "Walk-in",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:26",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02070] Flower Pot 33x31cm E360x320",
+              "qty": 4.0,
+              "total": 80.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000896",
+          "customer": "Walk-in",
+          "amount": 28.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:23",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[83241-OLD] Aluminium Foil Box 83241 (old)",
+              "qty": 4.0,
+              "total": 28.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000895",
           "customer": "Walk-in",
           "amount": 15.0,
@@ -24310,7 +24342,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2535.0,
-        "expectedClosing": 4062.0,
+        "expectedClosing": 4170.0,
         "counted": null,
         "difference": null,
         "closed": false,
