@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T12:15:47Z",
+  "generatedAt": "2026-12-17T12:31:10Z",
   "cash": {
-    "total": 2928.0,
-    "count": 7
+    "total": 2947.0,
+    "count": 8
   },
   "transfer": {
     "total": 33521.0,
@@ -254,6 +254,22 @@
       ]
     },
     {
+      "ref": "Ike - 000900",
+      "customer": "Walk-in",
+      "amount": 19.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:18",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70071] Sponge 5pcs X 6pkts #23",
+          "qty": 1.0,
+          "total": 19.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000895",
       "customer": "Walk-in",
       "amount": 15.0,
@@ -296,8 +312,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 7,
-      "total": 2928.0
+      "count": 8,
+      "total": 2947.0
     },
     {
       "name": "Bank Transfer",
@@ -313,7 +329,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2535.0,
-    "expectedClosing": 5463.0,
+    "expectedClosing": 5482.0,
     "counted": null,
     "difference": null,
     "closed": false,
