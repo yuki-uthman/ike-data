@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-17T12:31:27Z",
-  "openCount": 228,
-  "openTotal": 2788211.2,
-  "quotationCount": 151,
-  "quotationTotal": 1797330.75,
+  "generatedAt": "2026-12-17T12:45:57Z",
+  "openCount": 229,
+  "openTotal": 2796361.2,
+  "quotationCount": 152,
+  "quotationTotal": 1805480.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -683,12 +683,31 @@
     },
     {
       "date": "2026-12-17",
-      "count": 2,
-      "outstanding": 6065.0,
-      "total": 6065.0
+      "count": 3,
+      "outstanding": 14215.0,
+      "total": 14215.0
     }
   ],
   "quotations": [
+    {
+      "id": 1266,
+      "ref": "S01270",
+      "kind": "quotation",
+      "customer": "High Way A-8",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-17",
+      "expires": "2027-01-16",
+      "total": 8150.0,
+      "settled": 0.0,
+      "outstanding": 8150.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-SS-2000-X05] #2C Black Single Side 2000mm x5",
+          "qty": 1.0,
+          "total": 8150.0
+        }
+      ]
+    },
     {
       "id": 1265,
       "ref": "S01269",
