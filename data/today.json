@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T04:31:07Z",
+  "generatedAt": "2026-12-17T04:45:52Z",
   "cash": {
-    "total": 0,
-    "count": 0
+    "total": 12.0,
+    "count": 1
   },
   "transfer": {
     "total": 27575.0,
@@ -41,6 +41,22 @@
           "total": 2175.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000894",
+      "customer": "Walk-in",
+      "amount": 12.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "09:44",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[83241-OLD] Aluminium Foil Box 83241 (old)",
+          "qty": 2.0,
+          "total": 12.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -49,6 +65,12 @@
       "method": "transfer",
       "count": 1,
       "total": 27575.0
+    },
+    {
+      "name": "Cash",
+      "method": "cash",
+      "count": 1,
+      "total": 12.0
     }
   ],
   "cashOut": {
@@ -58,7 +80,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2535.0,
-    "expectedClosing": 2535.0,
+    "expectedClosing": 2547.0,
     "counted": null,
     "difference": null,
     "closed": false,
