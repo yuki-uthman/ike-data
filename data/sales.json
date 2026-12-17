@@ -24118,10 +24118,10 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T16:31:15Z",
+      "generatedAt": "2026-12-17T16:45:47Z",
       "pos": {
-        "total": 476.0,
-        "count": 10
+        "total": 1076.0,
+        "count": 11
       },
       "regularSales": {
         "total": 36196.0,
@@ -24136,8 +24136,8 @@
         "count": 11
       },
       "transfer": {
-        "total": 33521.0,
-        "count": 7
+        "total": 34121.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24277,6 +24277,22 @@
               "name": "[RACKLKHS] Lui Kaana Haru Small 4 Layer",
               "qty": 1.0,
               "total": 1200.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000904",
+          "customer": "Walk-in",
+          "amount": 600.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "21:36",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[3042] Mix-Lah Barista Matcha",
+              "qty": 1.0,
+              "total": 600.0
             }
           ]
         },
