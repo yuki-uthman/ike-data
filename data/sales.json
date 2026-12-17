@@ -24118,10 +24118,10 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T09:45:49Z",
+      "generatedAt": "2026-12-17T10:01:21Z",
       "pos": {
-        "total": 194.0,
-        "count": 5
+        "total": 253.0,
+        "count": 6
       },
       "regularSales": {
         "total": 34625.0,
@@ -24136,8 +24136,8 @@
         "count": 6
       },
       "transfer": {
-        "total": 33125.0,
-        "count": 5
+        "total": 33184.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -24283,6 +24283,22 @@
               "name": "[02070] Flower Pot 33x31cm E360x320",
               "qty": 4.0,
               "total": 80.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000899",
+          "customer": "Walk-in",
+          "amount": 59.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:52",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02137] Plastic container round big 02061",
+              "qty": 1.0,
+              "total": 59.0
             }
           ]
         },
