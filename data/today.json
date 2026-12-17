@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:01:22Z",
+  "generatedAt": "2026-12-17T11:15:48Z",
   "cash": {
     "total": 2928.0,
     "count": 7
   },
   "transfer": {
-    "total": 33184.0,
-    "count": 6
+    "total": 33521.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -153,6 +153,27 @@
       ]
     },
     {
+      "ref": "INV/2026/01021",
+      "customer": "Sales",
+      "amount": 337.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:10",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[6972518000053] Sponge D5 5pcs",
+          "qty": 10.0,
+          "total": 190.0
+        },
+        {
+          "name": "Sponge Green D6 4pcs",
+          "qty": 7.0,
+          "total": 147.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01019",
       "customer": "Dolphin View Cafe",
       "amount": 220.0,
@@ -269,8 +290,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 5,
-      "total": 33125.0
+      "count": 6,
+      "total": 33462.0
     },
     {
       "name": "Cash",
