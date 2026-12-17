@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:45:46Z",
+  "generatedAt": "2026-12-17T07:01:17Z",
   "cash": {
-    "total": 12.0,
-    "count": 1
+    "total": 1527.0,
+    "count": 3
   },
   "transfer": {
     "total": 32905.0,
@@ -90,6 +90,27 @@
       ]
     },
     {
+      "ref": "INV/2026/01018",
+      "customer": "H.Miz",
+      "amount": 1500.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:59",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70139] Hook Net 12\"",
+          "qty": 50.0,
+          "total": 800.0
+        },
+        {
+          "name": "[70140] Hook Net 10\"",
+          "qty": 50.0,
+          "total": 700.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01017",
       "customer": "Ocean View M. Kolhufush",
       "amount": 1200.0,
@@ -102,6 +123,22 @@
           "name": "[RACKLKHS] Lui Kaana Haru Small 4 Layer",
           "qty": 1.0,
           "total": 1200.0
+        }
+      ]
+    },
+    {
+      "ref": "Ike - 000895",
+      "customer": "Walk-in",
+      "amount": 15.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:46",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70114] Paper Bag with Twist Handle 47x33x44cm",
+          "qty": 3.0,
+          "total": 15.0
         }
       ]
     },
@@ -132,8 +169,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 1,
-      "total": 12.0
+      "count": 3,
+      "total": 1527.0
     }
   ],
   "cashOut": {
@@ -143,7 +180,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2535.0,
-    "expectedClosing": 2547.0,
+    "expectedClosing": 4062.0,
     "counted": null,
     "difference": null,
     "closed": false,
