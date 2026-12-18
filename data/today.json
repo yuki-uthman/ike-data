@@ -2,20 +2,56 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:46:07Z",
+  "generatedAt": "2026-12-18T12:01:21Z",
   "cash": {
     "total": 46.0,
     "count": 3
   },
   "transfer": {
-    "total": 0,
-    "count": 0
+    "total": 3960.0,
+    "count": 1
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01022",
+      "customer": "Pink / C-16",
+      "amount": 3960.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:55",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 5.0,
+          "total": 1100.0
+        },
+        {
+          "name": "[60033] Milkshake Powder Cappuccino",
+          "qty": 4.0,
+          "total": 880.0
+        },
+        {
+          "name": "[90052] Milkshake Powder Mocha",
+          "qty": 3.0,
+          "total": 660.0
+        },
+        {
+          "name": "[90042] Milkshake Powder Avocado",
+          "qty": 3.0,
+          "total": 660.0
+        },
+        {
+          "name": "[90041] Milkshake Powder Red Velvet",
+          "qty": 3.0,
+          "total": 660.0
+        }
+      ]
+    },
     {
       "ref": "Ike - 000906",
       "customer": "Walk-in",
@@ -66,6 +102,12 @@
     }
   ],
   "methodsSeen": [
+    {
+      "name": "Bank",
+      "method": "transfer",
+      "count": 1,
+      "total": 3960.0
+    },
     {
       "name": "Cash",
       "method": "cash",
