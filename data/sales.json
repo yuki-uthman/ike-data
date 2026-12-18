@@ -24103,10 +24103,10 @@
     },
     {
       "date": "2026-12-18",
-      "generatedAt": "2026-12-18T17:16:11Z",
+      "generatedAt": "2026-12-18T17:31:27Z",
       "pos": {
-        "total": 46.0,
-        "count": 3
+        "total": 137.0,
+        "count": 5
       },
       "regularSales": {
         "total": 3960.0,
@@ -24121,8 +24121,8 @@
         "count": 3
       },
       "transfer": {
-        "total": 3960.0,
-        "count": 1
+        "total": 4051.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24162,6 +24162,38 @@
               "name": "[90041] Milkshake Powder Red Velvet",
               "qty": 3.0,
               "total": 660.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000909",
+          "customer": "Walk-in",
+          "amount": 66.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:23",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[28246] Wallpaper European Style",
+              "qty": 2.0,
+              "total": 66.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000910",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:31",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70010] Plastic Container Standard #1331 0.75ltr",
+              "qty": 1.0,
+              "total": 25.0
             }
           ]
         },
