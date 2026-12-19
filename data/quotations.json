@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-19T16:16:11Z",
-  "openCount": 233,
-  "openTotal": 2838041.2,
-  "quotationCount": 156,
-  "quotationTotal": 1847160.75,
+  "generatedAt": "2026-12-19T16:31:17Z",
+  "openCount": 234,
+  "openTotal": 2839541.2,
+  "quotationCount": 157,
+  "quotationTotal": 1848660.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -695,9 +695,9 @@
     },
     {
       "date": "2026-12-19",
-      "count": 5,
-      "outstanding": 43570.0,
-      "total": 43570.0
+      "count": 6,
+      "outstanding": 45070.0,
+      "total": 45070.0
     }
   ],
   "quotations": [
@@ -879,6 +879,25 @@
           "name": "Hanger Plastic A17 (Case 144pcs)",
           "qty": 2.0,
           "total": 1100.0
+        }
+      ]
+    },
+    {
+      "id": 1278,
+      "ref": "S01282",
+      "kind": "quotation",
+      "customer": "Nahuza",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-19",
+      "expires": "2027-01-18",
+      "total": 1500.0,
+      "settled": 0.0,
+      "outstanding": 1500.0,
+      "lines": [
+        {
+          "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
+          "qty": 6.0,
+          "total": 1500.0
         }
       ]
     },
