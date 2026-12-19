@@ -23954,10 +23954,10 @@
     },
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T09:31:07Z",
+      "generatedAt": "2026-12-19T09:45:49Z",
       "pos": {
-        "total": 557.0,
-        "count": 3
+        "total": 997.0,
+        "count": 4
       },
       "regularSales": {
         "total": 49870.0,
@@ -23972,8 +23972,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 50207.0,
-        "count": 3
+        "total": 50647.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24059,6 +24059,22 @@
               "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
               "qty": 2.0,
               "total": 710.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000914",
+          "customer": "Walk-in",
+          "amount": 440.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:38",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[06705] Milkshake Powder Vanilla",
+              "qty": 2.0,
+              "total": 440.0
             }
           ]
         },
