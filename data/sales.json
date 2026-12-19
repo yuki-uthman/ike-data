@@ -23954,22 +23954,22 @@
     },
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T06:01:15Z",
+      "generatedAt": "2026-12-19T06:15:46Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 40.0,
+        "count": 1
       },
       "regularSales": {
         "total": 0,
         "count": 0
       },
       "pendingQuotations": {
-        "total": 40595.0,
-        "count": 3
+        "total": 46890.0,
+        "count": 4
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 40.0,
+        "count": 1
       },
       "transfer": {
         "total": 0,
@@ -23979,7 +23979,24 @@
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01023 (Ike - 000911)",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 40.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:15",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70069] Brush Long Handle #SH270",
+              "qty": 2.0,
+              "total": 40.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
@@ -23987,7 +24004,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2617.0,
-        "expectedClosing": 2617.0,
+        "expectedClosing": 2657.0,
         "counted": null,
         "difference": null,
         "closed": false,
