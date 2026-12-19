@@ -23954,26 +23954,26 @@
     },
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T11:15:53Z",
+      "generatedAt": "2026-12-19T11:27:48Z",
       "pos": {
-        "total": 1220.0,
-        "count": 7
+        "total": 1320.0,
+        "count": 8
       },
       "regularSales": {
-        "total": 50864.0,
-        "count": 3
-      },
-      "pendingQuotations": {
-        "total": 44596.0,
+        "total": 54770.0,
         "count": 5
       },
-      "cash": {
-        "total": 1239.0,
+      "pendingQuotations": {
+        "total": 42580.0,
         "count": 4
       },
+      "cash": {
+        "total": 1339.0,
+        "count": 5
+      },
       "transfer": {
-        "total": 50845.0,
-        "count": 6
+        "total": 54751.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24059,6 +24059,73 @@
               "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
               "qty": 2.0,
               "total": 710.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01028",
+          "customer": "Home Set B-12",
+          "amount": 2016.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:22",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[01624] Ceramic Plate 9\"#7",
+              "qty": 12.0,
+              "total": 396.0
+            },
+            {
+              "name": "[01616] Ceramic Plate 9\"#4",
+              "qty": 12.0,
+              "total": 396.0
+            },
+            {
+              "name": "[01623] Ceramic Plate 8\"#12",
+              "qty": 12.0,
+              "total": 396.0
+            },
+            {
+              "name": "[01617] Creamic Bowl 7\"#5",
+              "qty": 12.0,
+              "total": 276.0
+            },
+            {
+              "name": "[01613] Creamic Bowl 7\"#1",
+              "qty": 12.0,
+              "total": 276.0
+            },
+            {
+              "name": "[01620] Creamic Bowl 7\"#9",
+              "qty": 12.0,
+              "total": 276.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01027",
+          "customer": "Lavie Mart Q-10",
+          "amount": 1890.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:17",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-SHTOP-900] RD8 White Shelf Top 900x300mm",
+              "qty": 6.0,
+              "total": 1740.0
+            },
+            {
+              "name": "[70217] RD8 Price Border Strip Red 900mm (875)",
+              "qty": 6.0,
+              "total": 150.0
+            },
+            {
+              "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
+              "qty": 12.0,
+              "total": 0.0
             }
           ]
         },
@@ -24168,6 +24235,22 @@
           ]
         },
         {
+          "ref": "Ike - 000918",
+          "customer": "Walk-in",
+          "amount": 100.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "16:22",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70143] Hook Slat 6\"",
+              "qty": 10.0,
+              "total": 100.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000916",
           "customer": "Walk-in",
           "amount": 40.0,
@@ -24223,7 +24306,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2617.0,
-        "expectedClosing": 3856.0,
+        "expectedClosing": 3956.0,
         "counted": null,
         "difference": null,
         "closed": false,
