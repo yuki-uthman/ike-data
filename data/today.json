@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T17:31:10Z",
+  "generatedAt": "2026-12-19T17:45:46Z",
   "cash": {
     "total": 3139.0,
     "count": 6
@@ -372,13 +372,28 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 3010.0,
+    "count": 2
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Owners drawin--Aaisha mam",
+      "amount": 3000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:42"
+    },
+    {
+      "reason": "Gate pass--Nagarajn",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:43"
+    }
+  ],
   "till": {
     "opening": 2617.0,
-    "expectedClosing": 5756.0,
+    "expectedClosing": 2746.0,
     "counted": null,
     "difference": null,
     "closed": false,
