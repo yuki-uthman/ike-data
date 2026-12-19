@@ -23954,26 +23954,26 @@
     },
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T09:45:49Z",
+      "generatedAt": "2026-12-19T10:01:20Z",
       "pos": {
-        "total": 997.0,
-        "count": 4
+        "total": 1155.0,
+        "count": 5
       },
       "regularSales": {
         "total": 49870.0,
         "count": 2
       },
       "pendingQuotations": {
-        "total": 42580.0,
-        "count": 4
+        "total": 44596.0,
+        "count": 5
       },
       "cash": {
         "total": 220.0,
         "count": 2
       },
       "transfer": {
-        "total": 50647.0,
-        "count": 4
+        "total": 50805.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24112,6 +24112,37 @@
               "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
               "qty": 1.0,
               "total": 180.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000915",
+          "customer": "Walk-in",
+          "amount": 158.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:52",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70025] Deck Brush T-5908",
+              "qty": 1.0,
+              "total": 65.0
+            },
+            {
+              "name": "[70126] Dustbin Plastic 26cm #601",
+              "qty": 1.0,
+              "total": 39.0
+            },
+            {
+              "name": "[01797] Toilet Brush Plastic #328-10048-1",
+              "qty": 1.0,
+              "total": 39.0
+            },
+            {
+              "name": "[01912] Spray Bottle A33",
+              "qty": 1.0,
+              "total": 15.0
             }
           ]
         },

@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T09:45:49Z",
+  "generatedAt": "2026-12-19T10:01:20Z",
   "cash": {
     "total": 220.0,
     "count": 2
   },
   "transfer": {
-    "total": 50647.0,
-    "count": 4
+    "total": 50805.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -152,6 +152,37 @@
       ]
     },
     {
+      "ref": "Ike - 000915",
+      "customer": "Walk-in",
+      "amount": 158.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "14:52",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70025] Deck Brush T-5908",
+          "qty": 1.0,
+          "total": 65.0
+        },
+        {
+          "name": "[70126] Dustbin Plastic 26cm #601",
+          "qty": 1.0,
+          "total": 39.0
+        },
+        {
+          "name": "[01797] Toilet Brush Plastic #328-10048-1",
+          "qty": 1.0,
+          "total": 39.0
+        },
+        {
+          "name": "[01912] Spray Bottle A33",
+          "qty": 1.0,
+          "total": 15.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01023 (Ike - 000911)",
       "customer": "United Huvadhoo Holding PVT LTD",
       "amount": 40.0,
@@ -178,8 +209,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 2,
-      "total": 777.0
+      "count": 3,
+      "total": 935.0
     },
     {
       "name": "Cash",

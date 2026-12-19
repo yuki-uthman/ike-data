@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-19T09:45:59Z",
-  "openCount": 233,
-  "openTotal": 2838941.2,
-  "quotationCount": 156,
-  "quotationTotal": 1848060.75,
+  "generatedAt": "2026-12-19T10:01:33Z",
+  "openCount": 234,
+  "openTotal": 2840957.2,
+  "quotationCount": 157,
+  "quotationTotal": 1850076.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -695,9 +695,9 @@
     },
     {
       "date": "2026-12-19",
-      "count": 4,
-      "outstanding": 42580.0,
-      "total": 42580.0
+      "count": 5,
+      "outstanding": 44596.0,
+      "total": 44596.0
     }
   ],
   "quotations": [
@@ -879,6 +879,50 @@
           "name": "Hanger Plastic A17 (Case 144pcs)",
           "qty": 2.0,
           "total": 1100.0
+        }
+      ]
+    },
+    {
+      "id": 1274,
+      "ref": "S01278",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-19",
+      "expires": "2027-01-18",
+      "total": 2016.0,
+      "settled": 0.0,
+      "outstanding": 2016.0,
+      "lines": [
+        {
+          "name": "[01624] Ceramic Plate 9\"#7",
+          "qty": 12.0,
+          "total": 396.0
+        },
+        {
+          "name": "[01616] Ceramic Plate 9\"#4",
+          "qty": 12.0,
+          "total": 396.0
+        },
+        {
+          "name": "[01623] Ceramic Plate 8\"#12",
+          "qty": 12.0,
+          "total": 396.0
+        },
+        {
+          "name": "[01617] Creamic Bowl 7\"#5",
+          "qty": 12.0,
+          "total": 276.0
+        },
+        {
+          "name": "[01613] Creamic Bowl 7\"#1",
+          "qty": 12.0,
+          "total": 276.0
+        },
+        {
+          "name": "[01620] Creamic Bowl 7\"#9",
+          "qty": 12.0,
+          "total": 276.0
         }
       ]
     },
