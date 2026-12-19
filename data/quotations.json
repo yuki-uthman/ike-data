@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-19T08:31:17Z",
-  "openCount": 233,
-  "openTotal": 2876581.2,
-  "quotationCount": 156,
-  "quotationTotal": 1885700.75,
+  "generatedAt": "2026-12-19T08:46:11Z",
+  "openCount": 232,
+  "openTotal": 2834981.2,
+  "quotationCount": 155,
+  "quotationTotal": 1844100.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -695,41 +695,12 @@
     },
     {
       "date": "2026-12-19",
-      "count": 4,
-      "outstanding": 80220.0,
-      "total": 80220.0
+      "count": 3,
+      "outstanding": 38620.0,
+      "total": 38620.0
     }
   ],
   "quotations": [
-    {
-      "id": 1272,
-      "ref": "S01276",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-19",
-      "expires": "2027-01-18",
-      "total": 41600.0,
-      "settled": 0.0,
-      "outstanding": 41600.0,
-      "lines": [
-        {
-          "name": "[RD8-WHT-SSP-1950-X02] #RD8 White Single Side Perforated 1950mm x2",
-          "qty": 3.0,
-          "total": 14400.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X03] #RD8 White Single Side Perforated 1950mm x3",
-          "qty": 1.0,
-          "total": 7100.0
-        },
-        {
-          "name": "[RD8-WHT-DSP-1950-X06] #RD8 White Double Side Perforated 1950mm x6",
-          "qty": 1.0,
-          "total": 20100.0
-        }
-      ]
-    },
     {
       "id": 1270,
       "ref": "S01274",
