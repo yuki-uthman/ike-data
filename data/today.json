@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:15:55Z",
+  "generatedAt": "2026-12-19T10:31:10Z",
   "cash": {
     "total": 1214.0,
     "count": 3
   },
   "transfer": {
-    "total": 50805.0,
-    "count": 5
+    "total": 50845.0,
+    "count": 6
   },
   "other": {
     "total": 0,
@@ -204,6 +204,22 @@
       ]
     },
     {
+      "ref": "Ike - 000916",
+      "customer": "Walk-in",
+      "amount": 40.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "15:25",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02393] Dustbin Bag",
+          "qty": 1.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01023 (Ike - 000911)",
       "customer": "United Huvadhoo Holding PVT LTD",
       "amount": 40.0,
@@ -236,8 +252,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 3,
-      "total": 935.0
+      "count": 4,
+      "total": 975.0
     }
   ],
   "cashOut": {
