@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-19T09:01:30Z",
-  "openCount": 232,
-  "openTotal": 2834981.2,
-  "quotationCount": 155,
-  "quotationTotal": 1844100.75,
+  "generatedAt": "2026-12-19T09:15:59Z",
+  "openCount": 233,
+  "openTotal": 2838941.2,
+  "quotationCount": 156,
+  "quotationTotal": 1848060.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -695,9 +695,9 @@
     },
     {
       "date": "2026-12-19",
-      "count": 3,
-      "outstanding": 38620.0,
-      "total": 38620.0
+      "count": 4,
+      "outstanding": 42580.0,
+      "total": 42580.0
     }
   ],
   "quotations": [
@@ -806,6 +806,35 @@
           "name": "Soklin Floor Cleaner Rose (Pink) - Case (6pcs, 800 ml)",
           "qty": 2.0,
           "total": 320.0
+        }
+      ]
+    },
+    {
+      "id": 1273,
+      "ref": "S01277",
+      "kind": "quotation",
+      "customer": "Azure Choice Pvt Ltd",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-19",
+      "expires": "2027-01-18",
+      "total": 3960.0,
+      "settled": 0.0,
+      "outstanding": 3960.0,
+      "lines": [
+        {
+          "name": "[90037] Milkshake Powder Blueberry",
+          "qty": 6.0,
+          "total": 1320.0
+        },
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 6.0,
+          "total": 1320.0
+        },
+        {
+          "name": "[90035] Milkshake Powder Strawberry",
+          "qty": 6.0,
+          "total": 1320.0
         }
       ]
     },
