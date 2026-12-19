@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-19T06:15:59Z",
-  "totalCases": 783.0,
+  "generatedAt": "2026-12-19T06:31:19Z",
+  "totalCases": 800.0,
   "quoted": {
-    "cases": 177.0,
-    "orders": 19
+    "cases": 160.0,
+    "orders": 18
   },
   "products": [
     {
@@ -26,7 +26,7 @@
       "size": "23 gr",
       "pack": "12 bundles",
       "active": true,
-      "cases": 9.0,
+      "cases": 14.0,
       "profitBasis": "sold",
       "profitPct": 0.0
     },
@@ -116,7 +116,7 @@
       "size": "17 gr",
       "pack": "20 bundles",
       "active": true,
-      "cases": 62.0,
+      "cases": 64.0,
       "profitBasis": "sold",
       "profitPct": 0.0
     },
@@ -226,7 +226,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 12.0,
+      "cases": 14.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -236,9 +236,9 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 20.0,
+      "cases": 22.0,
       "profitBasis": "sold",
-      "profitPct": 3.4
+      "profitPct": 3.5
     },
     {
       "id": 2054,
@@ -246,7 +246,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 6.0,
+      "cases": 8.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -256,7 +256,7 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 5.0,
+      "cases": 7.0,
       "profitBasis": "sold",
       "profitPct": 4.6
     },
@@ -276,9 +276,9 @@
       "size": "700 gr",
       "pack": "12 pcs",
       "active": true,
-      "cases": 6.0,
+      "cases": 8.0,
       "profitBasis": "sold",
-      "profitPct": 0.4
+      "profitPct": 1.5
     },
     {
       "id": 2081,
@@ -465,9 +465,9 @@
           "productId": 2052,
           "cases": 30.0,
           "cost": 313.52,
-          "netPrice": 324.49,
-          "profitPerCase": 10.97,
-          "profit": 329.1
+          "netPrice": 324.87,
+          "profitPerCase": 11.35,
+          "profit": 340.5
         },
         {
           "productId": 2054,
@@ -497,9 +497,9 @@
           "productId": 2060,
           "cases": 40.0,
           "cost": 313.52,
-          "netPrice": 314.66,
-          "profitPerCase": 1.14,
-          "profit": 45.6
+          "netPrice": 318.17,
+          "profitPerCase": 4.65,
+          "profit": 186.0
         },
         {
           "productId": 2062,
@@ -1402,6 +1402,20 @@
       "byProduct": {
         "2016": 1.0,
         "2058": 1.0
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "cases": 17.0,
+      "orders": 1,
+      "byProduct": {
+        "2050": 2.0,
+        "2052": 2.0,
+        "2054": 2.0,
+        "2056": 2.0,
+        "2060": 2.0,
+        "2075": 5.0,
+        "2078": 2.0
       }
     }
   ]
