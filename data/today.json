@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T06:31:03Z",
+  "generatedAt": "2026-12-19T06:46:04Z",
   "cash": {
-    "total": 40.0,
-    "count": 1
+    "total": 220.0,
+    "count": 2
   },
   "transfer": {
     "total": 8270.0,
@@ -73,6 +73,22 @@
       ]
     },
     {
+      "ref": "Ike - 000912",
+      "customer": "Walk-in",
+      "amount": 180.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:44",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 1.0,
+          "total": 180.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01023 (Ike - 000911)",
       "customer": "United Huvadhoo Holding PVT LTD",
       "amount": 40.0,
@@ -99,8 +115,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 1,
-      "total": 40.0
+      "count": 2,
+      "total": 220.0
     }
   ],
   "cashOut": {
@@ -110,7 +126,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2617.0,
-    "expectedClosing": 2657.0,
+    "expectedClosing": 2837.0,
     "counted": null,
     "difference": null,
     "closed": false,
