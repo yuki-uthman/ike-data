@@ -23954,22 +23954,22 @@
     },
     {
       "date": "2026-12-19",
-      "generatedAt": "2026-12-19T10:01:20Z",
+      "generatedAt": "2026-12-19T10:15:55Z",
       "pos": {
         "total": 1155.0,
         "count": 5
       },
       "regularSales": {
-        "total": 49870.0,
-        "count": 2
+        "total": 50864.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 44596.0,
         "count": 5
       },
       "cash": {
-        "total": 220.0,
-        "count": 2
+        "total": 1214.0,
+        "count": 3
       },
       "transfer": {
         "total": 50805.0,
@@ -24059,6 +24059,27 @@
               "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
               "qty": 2.0,
               "total": 710.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01026",
+          "customer": "The Royal Crest",
+          "amount": 994.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "15:06",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[53921] CASH DRAWER REGISTER 5 COMPARTMENT",
+              "qty": 1.0,
+              "total": 885.0
+            },
+            {
+              "name": "[01893] Mosquito Racket 47*19cm JY-777",
+              "qty": 1.0,
+              "total": 109.0
             }
           ]
         },
@@ -24170,7 +24191,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2617.0,
-        "expectedClosing": 2837.0,
+        "expectedClosing": 3831.0,
         "counted": null,
         "difference": null,
         "closed": false,
