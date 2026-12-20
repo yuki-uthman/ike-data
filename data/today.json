@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T17:15:50Z",
+  "generatedAt": "2026-12-20T17:31:17Z",
   "cash": {
-    "total": 5474.0,
-    "count": 8
+    "total": 5689.0,
+    "count": 9
   },
   "transfer": {
     "total": 16457.0,
@@ -260,6 +260,27 @@
       ]
     },
     {
+      "ref": "Ike - 000923",
+      "customer": "Walk-in",
+      "amount": 215.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:27",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[MILO900] Milo 900g",
+          "qty": 1.0,
+          "total": 150.0
+        },
+        {
+          "name": "Soklin Detergent Liquid Purple (1 liter)",
+          "qty": 1.0,
+          "total": 65.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01038",
       "customer": "Blooms Supplies",
       "amount": 210.0,
@@ -397,8 +418,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 8,
-      "total": 5474.0
+      "count": 9,
+      "total": 5689.0
     }
   ],
   "cashOut": {
@@ -430,7 +451,7 @@
   ],
   "till": {
     "opening": 2746.0,
-    "expectedClosing": 7420.0,
+    "expectedClosing": 7635.0,
     "counted": null,
     "difference": null,
     "closed": false,
