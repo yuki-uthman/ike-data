@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T05:31:15Z",
-  "openCount": 234,
-  "openTotal": 2839541.2,
-  "quotationCount": 156,
-  "quotationTotal": 1847595.75,
+  "generatedAt": "2026-12-20T05:45:57Z",
+  "openCount": 233,
+  "openTotal": 2838476.2,
+  "quotationCount": 155,
+  "quotationTotal": 1846605.75,
   "orderCount": 78,
-  "orderTotal": 991945.45,
+  "orderTotal": 991870.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -695,44 +695,34 @@
     },
     {
       "date": "2026-12-19",
-      "count": 6,
-      "outstanding": 45070.0,
-      "total": 45070.0
+      "count": 5,
+      "outstanding": 44080.0,
+      "total": 44080.0
     },
     {
       "date": "2026-12-20",
       "count": 1,
-      "outstanding": 1065.0,
-      "total": 1065.0
+      "outstanding": 990.0,
+      "total": 990.0
     }
   ],
   "quotations": [
     {
-      "id": 1258,
-      "ref": "S01262",
+      "id": 1277,
+      "ref": "S01281",
       "kind": "order",
-      "customer": "Snow Plus",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "customer": "Jameel Traders Q 10",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-20",
-      "expires": "2027-01-16",
-      "total": 1065.0,
+      "expires": "2027-01-18",
+      "total": 990.0,
       "settled": 0.0,
-      "outstanding": 1065.0,
+      "outstanding": 990.0,
       "lines": [
         {
-          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
+          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
           "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
-        },
-        {
-          "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
+          "total": 990.0
         }
       ]
     },
@@ -933,25 +923,6 @@
           "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
           "qty": 6.0,
           "total": 1500.0
-        }
-      ]
-    },
-    {
-      "id": 1277,
-      "ref": "S01281",
-      "kind": "quotation",
-      "customer": "Jameel Traders Q 10",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-19",
-      "expires": "2027-01-18",
-      "total": 990.0,
-      "settled": 0.0,
-      "outstanding": 990.0,
-      "lines": [
-        {
-          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
-          "qty": 1.0,
-          "total": 990.0
         }
       ]
     },
