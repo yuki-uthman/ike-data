@@ -24120,26 +24120,26 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T10:01:15Z",
+      "generatedAt": "2026-12-20T10:15:47Z",
       "pos": {
-        "total": 385.0,
-        "count": 3
-      },
-      "regularSales": {
-        "total": 10757.0,
-        "count": 7
-      },
-      "pendingQuotations": {
-        "total": 3652.0,
-        "count": 2
-      },
-      "cash": {
-        "total": 535.0,
+        "total": 504.0,
         "count": 4
       },
+      "regularSales": {
+        "total": 12657.0,
+        "count": 8
+      },
+      "pendingQuotations": {
+        "total": 10002.0,
+        "count": 3
+      },
+      "cash": {
+        "total": 654.0,
+        "count": 5
+      },
       "transfer": {
-        "total": 10607.0,
-        "count": 6
+        "total": 12507.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -24159,6 +24159,22 @@
               "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
               "qty": 2.0,
               "total": 3700.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01037",
+          "customer": "Fast Food Gourmet Restaurant",
+          "amount": 1900.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "15:05",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70187] Trolley Stand 5 Layer White",
+              "qty": 1.0,
+              "total": 1900.0
             }
           ]
         },
@@ -24321,6 +24337,27 @@
           ]
         },
         {
+          "ref": "Ike - 000922",
+          "customer": "Walk-in",
+          "amount": 119.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "15:07",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70059] Dust Pan Dm-044",
+              "qty": 2.0,
+              "total": 100.0
+            },
+            {
+              "name": "[70016] Storage Fridge Box Plastic White 22x7x13.5cm #313",
+              "qty": 1.0,
+              "total": 19.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000921",
           "customer": "Walk-in",
           "amount": 30.0,
@@ -24344,7 +24381,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2746.0,
-        "expectedClosing": 3281.0,
+        "expectedClosing": 3400.0,
         "counted": null,
         "difference": null,
         "closed": false,

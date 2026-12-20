@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T10:01:26Z",
-  "openCount": 233,
-  "openTotal": 2839986.2,
-  "quotationCount": 156,
-  "quotationTotal": 1849105.75,
+  "generatedAt": "2026-12-20T10:15:59Z",
+  "openCount": 234,
+  "openTotal": 2846336.2,
+  "quotationCount": 157,
+  "quotationTotal": 1855455.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,28 +701,47 @@
     },
     {
       "date": "2026-12-20",
-      "count": 2,
-      "outstanding": 3652.0,
-      "total": 3652.0
+      "count": 3,
+      "outstanding": 10002.0,
+      "total": 10002.0
     }
   ],
   "quotations": [
     {
-      "id": 1282,
-      "ref": "S01286",
+      "id": 1285,
+      "ref": "S01289",
       "kind": "quotation",
-      "customer": "Fast Food Gourmet Restaurant",
+      "customer": "Sales",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-20",
       "expires": "2027-01-19",
-      "total": 1900.0,
+      "total": 5400.0,
       "settled": 0.0,
-      "outstanding": 1900.0,
+      "outstanding": 5400.0,
       "lines": [
         {
-          "name": "[70187] Trolley Stand 5 Layer White",
+          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
           "qty": 1.0,
-          "total": 1900.0
+          "total": 5400.0
+        }
+      ]
+    },
+    {
+      "id": 1286,
+      "ref": "S01290",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-20",
+      "expires": "2027-01-19",
+      "total": 2850.0,
+      "settled": 0.0,
+      "outstanding": 2850.0,
+      "lines": [
+        {
+          "name": "[70161] Vegetable Rack 4 Square Baskets",
+          "qty": 1.0,
+          "total": 2850.0
         }
       ]
     },
