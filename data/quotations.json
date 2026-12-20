@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T05:45:57Z",
-  "openCount": 233,
-  "openTotal": 2838476.2,
+  "generatedAt": "2026-12-20T06:01:23Z",
+  "openCount": 232,
+  "openTotal": 2837486.2,
   "quotationCount": 155,
   "quotationTotal": 1846605.75,
-  "orderCount": 78,
-  "orderTotal": 991870.45,
+  "orderCount": 77,
+  "orderTotal": 990880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -701,31 +701,12 @@
     },
     {
       "date": "2026-12-20",
-      "count": 1,
-      "outstanding": 990.0,
-      "total": 990.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1277,
-      "ref": "S01281",
-      "kind": "order",
-      "customer": "Jameel Traders Q 10",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-20",
-      "expires": "2027-01-18",
-      "total": 990.0,
-      "settled": 0.0,
-      "outstanding": 990.0,
-      "lines": [
-        {
-          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
-          "qty": 1.0,
-          "total": 990.0
-        }
-      ]
-    },
     {
       "id": 1270,
       "ref": "S01274",
