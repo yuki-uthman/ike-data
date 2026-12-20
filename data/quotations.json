@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T09:01:25Z",
-  "openCount": 233,
-  "openTotal": 2840084.2,
-  "quotationCount": 156,
-  "quotationTotal": 1849203.75,
+  "generatedAt": "2026-12-20T09:15:59Z",
+  "openCount": 234,
+  "openTotal": 2841836.2,
+  "quotationCount": 157,
+  "quotationTotal": 1850955.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,9 +701,9 @@
     },
     {
       "date": "2026-12-20",
-      "count": 2,
-      "outstanding": 3750.0,
-      "total": 3750.0
+      "count": 3,
+      "outstanding": 5502.0,
+      "total": 5502.0
     }
   ],
   "quotations": [
@@ -742,6 +742,30 @@
           "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
           "qty": 1.0,
           "total": 1850.0
+        }
+      ]
+    },
+    {
+      "id": 1284,
+      "ref": "S01288",
+      "kind": "quotation",
+      "customer": "Ts Mart",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-20",
+      "expires": "2027-01-19",
+      "total": 1752.0,
+      "settled": 0.0,
+      "outstanding": 1752.0,
+      "lines": [
+        {
+          "name": "[RD8-WHT-SHTOP-900] RD8 White Shelf Top 900x300mm",
+          "qty": 6.0,
+          "total": 1740.0
+        },
+        {
+          "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
+          "qty": 12.0,
+          "total": 12.0
         }
       ]
     },
