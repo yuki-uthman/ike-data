@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T16:31:18Z",
+  "generatedAt": "2026-12-20T16:45:47Z",
   "cash": {
-    "total": 2284.0,
-    "count": 7
+    "total": 5474.0,
+    "count": 8
   },
   "transfer": {
-    "total": 15637.0,
-    "count": 11
+    "total": 16457.0,
+    "count": 12
   },
   "other": {
     "total": 0,
@@ -29,6 +29,32 @@
           "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
           "qty": 2.0,
           "total": 3700.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01045",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 3190.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:43",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
+          "qty": 1.0,
+          "total": 2890.0
+        },
+        {
+          "name": "PET Cup 90U - 12oz",
+          "qty": 100.0,
+          "total": 300.0
+        },
+        {
+          "name": "PET Lid 90 Dome Lid",
+          "qty": 100.0,
+          "total": 0.0
         }
       ]
     },
@@ -177,6 +203,22 @@
           "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
           "qty": 1.0,
           "total": 990.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01044",
+      "customer": "Creamy Bakers U-7",
+      "amount": 820.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:36",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+          "qty": 2.0,
+          "total": 820.0
         }
       ]
     },
@@ -349,14 +391,14 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 11,
-      "total": 15637.0
+      "count": 12,
+      "total": 16457.0
     },
     {
       "name": "Cash",
       "method": "cash",
-      "count": 7,
-      "total": 2284.0
+      "count": 8,
+      "total": 5474.0
     }
   ],
   "cashOut": {
@@ -388,7 +430,7 @@
   ],
   "till": {
     "opening": 2746.0,
-    "expectedClosing": 4230.0,
+    "expectedClosing": 7420.0,
     "counted": null,
     "difference": null,
     "closed": false,

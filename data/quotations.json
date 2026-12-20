@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T16:31:28Z",
-  "openCount": 236,
-  "openTotal": 2956126.2,
-  "quotationCount": 159,
-  "quotationTotal": 1965245.75,
+  "generatedAt": "2026-12-20T16:45:55Z",
+  "openCount": 235,
+  "openTotal": 2955306.2,
+  "quotationCount": 158,
+  "quotationTotal": 1964425.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,9 +701,9 @@
     },
     {
       "date": "2026-12-20",
-      "count": 5,
-      "outstanding": 119792.0,
-      "total": 119792.0
+      "count": 4,
+      "outstanding": 118972.0,
+      "total": 118972.0
     }
   ],
   "quotations": [
@@ -805,25 +805,6 @@
           "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
           "qty": 12.0,
           "total": 12.0
-        }
-      ]
-    },
-    {
-      "id": 1292,
-      "ref": "S01296",
-      "kind": "quotation",
-      "customer": "Bageechaa Niru",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-20",
-      "expires": "2027-01-19",
-      "total": 820.0,
-      "settled": 0.0,
-      "outstanding": 820.0,
-      "lines": [
-        {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 2.0,
-          "total": 820.0
         }
       ]
     },
