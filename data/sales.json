@@ -24120,14 +24120,14 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T09:45:50Z",
+      "generatedAt": "2026-12-20T10:01:15Z",
       "pos": {
         "total": 385.0,
         "count": 3
       },
       "regularSales": {
-        "total": 8907.0,
-        "count": 6
+        "total": 10757.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 3652.0,
@@ -24138,8 +24138,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 8757.0,
-        "count": 5
+        "total": 10607.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -24159,6 +24159,22 @@
               "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
               "qty": 2.0,
               "total": 3700.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01036",
+          "customer": "Cafe Baavanna / N-5",
+          "amount": 1850.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "15:00",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+              "qty": 1.0,
+              "total": 1850.0
             }
           ]
         },
