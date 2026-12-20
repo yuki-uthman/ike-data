@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T08:31:20Z",
+  "generatedAt": "2026-12-20T08:46:03Z",
   "openCount": 232,
   "openTotal": 2840034.2,
-  "quotationCount": 155,
-  "quotationTotal": 1849153.75,
-  "orderCount": 77,
-  "orderTotal": 990880.45,
+  "quotationCount": 154,
+  "quotationTotal": 1845453.75,
+  "orderCount": 78,
+  "orderTotal": 994580.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -710,7 +710,7 @@
     {
       "id": 1280,
       "ref": "S01284",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Maza Restaurant A-6",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-20",
