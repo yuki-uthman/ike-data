@@ -24120,26 +24120,26 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T15:31:03Z",
+      "generatedAt": "2026-12-20T15:46:06Z",
       "pos": {
         "total": 504.0,
         "count": 4
       },
       "regularSales": {
-        "total": 14787.0,
-        "count": 11
+        "total": 15567.0,
+        "count": 13
       },
       "pendingQuotations": {
         "total": 121642.0,
         "count": 6
       },
       "cash": {
-        "total": 2154.0,
-        "count": 6
+        "total": 2284.0,
+        "count": 7
       },
       "transfer": {
-        "total": 13137.0,
-        "count": 9
+        "total": 13787.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24295,6 +24295,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01042",
+          "customer": "Ahmed Mujthaba U-4",
+          "amount": 650.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:45",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Paper Straw Wrapped 8mm - bundle (100pcs)",
+              "qty": 10.0,
+              "total": 650.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/01039",
           "customer": "Hotaa Fushi",
           "amount": 420.0,
@@ -24390,6 +24406,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01041",
+          "customer": "Tides Cafe",
+          "amount": 130.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:43",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[01010] Paper Straw 8mm",
+              "qty": 2.0,
+              "total": 130.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000922",
           "customer": "Walk-in",
           "amount": 119.0,
@@ -24434,7 +24466,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2746.0,
-        "expectedClosing": 4900.0,
+        "expectedClosing": 5030.0,
         "counted": null,
         "difference": null,
         "closed": false,
