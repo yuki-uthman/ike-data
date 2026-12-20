@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T15:46:06Z",
+  "generatedAt": "2026-12-20T16:01:28Z",
   "cash": {
     "total": 2284.0,
     "count": 7
   },
   "transfer": {
-    "total": 13787.0,
-    "count": 10
+    "total": 15637.0,
+    "count": 11
   },
   "other": {
     "total": 0,
@@ -45,6 +45,22 @@
           "name": "[70187] Trolley Stand 5 Layer White",
           "qty": 1.0,
           "total": 1900.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01043",
+      "customer": "H A Plus E-1",
+      "amount": 1850.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:49",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+          "qty": 1.0,
+          "total": 1850.0
         }
       ]
     },
@@ -333,8 +349,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 10,
-      "total": 13787.0
+      "count": 11,
+      "total": 15637.0
     },
     {
       "name": "Cash",
