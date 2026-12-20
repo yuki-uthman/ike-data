@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T11:31:15Z",
-  "openCount": 234,
-  "openTotal": 2846336.2,
-  "quotationCount": 157,
-  "quotationTotal": 1855455.75,
+  "generatedAt": "2026-12-20T11:45:57Z",
+  "openCount": 235,
+  "openTotal": 2955306.2,
+  "quotationCount": 158,
+  "quotationTotal": 1964425.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,12 +701,51 @@
     },
     {
       "date": "2026-12-20",
-      "count": 3,
-      "outstanding": 10002.0,
-      "total": 10002.0
+      "count": 4,
+      "outstanding": 118972.0,
+      "total": 118972.0
     }
   ],
   "quotations": [
+    {
+      "id": 1289,
+      "ref": "S01293",
+      "kind": "quotation",
+      "customer": "Mohamed Fazeel",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-20",
+      "expires": "2027-01-19",
+      "total": 108970.0,
+      "settled": 0.0,
+      "outstanding": 108970.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
+          "qty": 3.0,
+          "total": 5850.0
+        },
+        {
+          "name": "[RD8-GRY-DSP-1950-X03] #RD8 Gray Double Side Perforated 1950mm x3",
+          "qty": 6.0,
+          "total": 80400.0
+        },
+        {
+          "name": "#37 Black Single Side 2400mm",
+          "qty": 2.0,
+          "total": 7600.0
+        },
+        {
+          "name": "37# Black Shelf Clip",
+          "qty": 3.0,
+          "total": 1050.0
+        },
+        {
+          "name": "[70196] Cash Counter 6ftx2ft",
+          "qty": 2.0,
+          "total": 14070.0
+        }
+      ]
+    },
     {
       "id": 1285,
       "ref": "S01289",
