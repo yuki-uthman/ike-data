@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T11:01:29Z",
+  "generatedAt": "2026-12-20T11:15:57Z",
   "openCount": 234,
   "openTotal": 2846336.2,
   "quotationCount": 157,
@@ -1058,16 +1058,6 @@
       "outstanding": 47760.0,
       "lines": [
         {
-          "name": "[RD8-GRY-SSP-1950-X06] #RD8 Gray Single Perforated 1950mm x6",
-          "qty": 1.0,
-          "total": 12600.0
-        },
-        {
-          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
-          "qty": 6.0,
-          "total": 11700.0
-        },
-        {
           "name": "[70148] Hook Mesh 6\"",
           "qty": 30.0,
           "total": 360.0
@@ -1078,7 +1068,17 @@
           "total": 3000.0
         },
         {
-          "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
+          "name": "[RD8-WHT-SSP-1950-X06] #RD8 White Single Side Perforated 1950mm x6",
+          "qty": 1.0,
+          "total": 12600.0
+        },
+        {
+          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+          "qty": 6.0,
+          "total": 11700.0
+        },
+        {
+          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
           "qty": 3.0,
           "total": 20100.0
         }
