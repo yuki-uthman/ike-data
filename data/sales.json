@@ -24120,32 +24120,48 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T06:01:14Z",
+      "generatedAt": "2026-12-20T06:15:48Z",
       "pos": {
         "total": 385.0,
         "count": 3
       },
       "regularSales": {
-        "total": 2055.0,
-        "count": 2
+        "total": 3905.0,
+        "count": 3
       },
       "pendingQuotations": {
-        "total": 0.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 385.0,
         "count": 3
       },
       "transfer": {
-        "total": 2055.0,
-        "count": 2
+        "total": 3905.0,
+        "count": 3
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01032",
+          "customer": "Okaaz R1",
+          "amount": 1850.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:03",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+              "qty": 1.0,
+              "total": 1850.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01030",
           "customer": "Snow Plus",
