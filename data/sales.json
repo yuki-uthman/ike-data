@@ -24120,14 +24120,14 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T11:15:46Z",
+      "generatedAt": "2026-12-20T11:31:05Z",
       "pos": {
         "total": 504.0,
         "count": 4
       },
       "regularSales": {
-        "total": 12867.0,
-        "count": 9
+        "total": 13287.0,
+        "count": 10
       },
       "pendingQuotations": {
         "total": 10002.0,
@@ -24138,8 +24138,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 12717.0,
-        "count": 8
+        "total": 13137.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24275,6 +24275,27 @@
               "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
               "qty": 1.0,
               "total": 990.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01039",
+          "customer": "Hotaa Fushi",
+          "amount": 420.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:30",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[A16] Plastic Container A16",
+              "qty": 100.0,
+              "total": 300.0
+            },
+            {
+              "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
+              "qty": 2.0,
+              "total": 120.0
             }
           ]
         },
