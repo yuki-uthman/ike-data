@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-20T17:46:00Z",
-  "openCount": 235,
-  "openTotal": 2955306.2,
-  "quotationCount": 158,
-  "quotationTotal": 1964425.75,
+  "generatedAt": "2026-12-20T18:01:24Z",
+  "openCount": 236,
+  "openTotal": 2956756.2,
+  "quotationCount": 159,
+  "quotationTotal": 1965875.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,9 +701,9 @@
     },
     {
       "date": "2026-12-20",
-      "count": 4,
-      "outstanding": 118972.0,
-      "total": 118972.0
+      "count": 5,
+      "outstanding": 120422.0,
+      "total": 120422.0
     }
   ],
   "quotations": [
@@ -805,6 +805,25 @@
           "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
           "qty": 12.0,
           "total": 12.0
+        }
+      ]
+    },
+    {
+      "id": 1296,
+      "ref": "S01300",
+      "kind": "quotation",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-20",
+      "expires": "2027-01-19",
+      "total": 1450.0,
+      "settled": 0.0,
+      "outstanding": 1450.0,
+      "lines": [
+        {
+          "name": "Black Base Container 16oz (Case 300pcs)",
+          "qty": 1.0,
+          "total": 1450.0
         }
       ]
     },
