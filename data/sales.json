@@ -24120,7 +24120,7 @@
     },
     {
       "date": "2026-12-20",
-      "generatedAt": "2026-12-20T16:01:28Z",
+      "generatedAt": "2026-12-20T16:15:49Z",
       "pos": {
         "total": 504.0,
         "count": 4
@@ -24476,13 +24476,35 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 800.0,
+        "count": 3
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Waste disposal--Ashraf",
+          "amount": 750.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:14"
+        },
+        {
+          "reason": "All tyre air fitting -Nagarajan",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:12"
+        },
+        {
+          "reason": "Gate pass-- Ashraf and Nagarajan",
+          "amount": 20.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:13"
+        }
+      ],
       "till": {
         "opening": 2746.0,
-        "expectedClosing": 5030.0,
+        "expectedClosing": 4230.0,
         "counted": null,
         "difference": null,
         "closed": false,
