@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-21T11:16:04Z",
-  "openCount": 239,
-  "openTotal": 2993464.2,
-  "quotationCount": 162,
-  "quotationTotal": 2004583.75,
+  "generatedAt": "2026-12-21T11:31:19Z",
+  "openCount": 238,
+  "openTotal": 2987169.2,
+  "quotationCount": 161,
+  "quotationTotal": 1998288.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -695,9 +695,9 @@
     },
     {
       "date": "2026-12-19",
-      "count": 5,
-      "outstanding": 44080.0,
-      "total": 44080.0
+      "count": 4,
+      "outstanding": 37785.0,
+      "total": 37785.0
     },
     {
       "date": "2026-12-20",
@@ -956,75 +956,6 @@
           "name": "[RD8-GRY-SSP-1950-X03] #RD8 Gray Single Side Perforated 1950mm x3",
           "qty": 1.0,
           "total": 7100.0
-        }
-      ]
-    },
-    {
-      "id": 1271,
-      "ref": "S01275",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-19",
-      "expires": "2027-01-18",
-      "total": 6295.0,
-      "settled": 0.0,
-      "outstanding": 6295.0,
-      "lines": [
-        {
-          "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
-          "qty": 1.0,
-          "total": 1225.0
-        },
-        {
-          "name": "[10007] Plastic Container T2 [case]",
-          "qty": 2.0,
-          "total": 2000.0
-        },
-        {
-          "name": "Mojito Syrup Nutifres - Calamansi 1kg",
-          "qty": 2.0,
-          "total": 310.0
-        },
-        {
-          "name": "Maggi Seasoning",
-          "qty": 1.0,
-          "total": 240.0
-        },
-        {
-          "name": "Belacan Shrimp Paste 1kg",
-          "qty": 1.0,
-          "total": 85.0
-        },
-        {
-          "name": "Tea Powder A1 1kg",
-          "qty": 2.0,
-          "total": 230.0
-        },
-        {
-          "name": "Paprika Powder",
-          "qty": 3.0,
-          "total": 450.0
-        },
-        {
-          "name": "[90036] Milkshake Powder Chocolate",
-          "qty": 3.0,
-          "total": 660.0
-        },
-        {
-          "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
-          "qty": 6.0,
-          "total": 360.0
-        },
-        {
-          "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
-          "qty": 1.0,
-          "total": 415.0
-        },
-        {
-          "name": "Soklin Floor Cleaner Rose (Pink) - Case (6pcs, 800 ml)",
-          "qty": 2.0,
-          "total": 320.0
         }
       ]
     },

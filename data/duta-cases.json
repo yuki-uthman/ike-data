@@ -3,11 +3,11 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2026-12-21T11:16:09Z",
-  "totalCases": 804.0,
+  "generatedAt": "2026-12-21T11:31:25Z",
+  "totalCases": 807.0,
   "quoted": {
-    "cases": 197.0,
-    "orders": 18
+    "cases": 194.0,
+    "orders": 17
   },
   "products": [
     {
@@ -86,7 +86,7 @@
       "size": "450 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 11.0,
+      "cases": 12.0,
       "profitBasis": "sold",
       "profitPct": 2.4
     },
@@ -186,7 +186,7 @@
       "size": "800 ml",
       "pack": "6 pcs",
       "active": true,
-      "cases": 43.0,
+      "cases": 45.0,
       "profitBasis": "sold",
       "profitPct": 11.1
     },
@@ -417,9 +417,9 @@
           "productId": 2040,
           "cases": 50.0,
           "cost": 131.74,
-          "netPrice": 148.24,
-          "profitPerCase": 16.5,
-          "profit": 825.0
+          "netPrice": 148.23,
+          "profitPerCase": 16.49,
+          "profit": 824.5
         },
         {
           "productId": 2042,
@@ -600,9 +600,9 @@
           "productId": 2040,
           "cases": 140,
           "cost": 131.74,
-          "netPrice": 148.24,
-          "profitPerCase": 16.5,
-          "profit": 2310.0
+          "netPrice": 148.23,
+          "profitPerCase": 16.49,
+          "profit": 2308.6
         },
         {
           "productId": 2044,
@@ -1427,6 +1427,15 @@
         "2050": 1.0,
         "2056": 1.0,
         "2060": 1.0
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "cases": 3.0,
+      "orders": 1,
+      "byProduct": {
+        "2028": 1.0,
+        "2040": 2.0
       }
     }
   ]

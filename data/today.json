@@ -2,20 +2,86 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T11:15:50Z",
+  "generatedAt": "2026-12-21T11:31:10Z",
   "cash": {
     "total": 10.0,
     "count": 1
   },
   "transfer": {
-    "total": 10432.0,
-    "count": 5
+    "total": 16837.0,
+    "count": 7
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01049",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 6295.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:21",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[10007] Plastic Container T2 [case]",
+          "qty": 2.0,
+          "total": 2000.0
+        },
+        {
+          "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
+          "qty": 1.0,
+          "total": 1225.0
+        },
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 3.0,
+          "total": 660.0
+        },
+        {
+          "name": "Paprika Powder",
+          "qty": 3.0,
+          "total": 450.0
+        },
+        {
+          "name": "Harpic Toilet Cleaner Original - Case (12pcs, 450 ml)",
+          "qty": 1.0,
+          "total": 415.0
+        },
+        {
+          "name": "[02423] KRAFT PAPER BAG 50PCS Medium",
+          "qty": 6.0,
+          "total": 360.0
+        },
+        {
+          "name": "Soklin Floor Cleaner Rose (Pink) - Case (6pcs, 800 ml)",
+          "qty": 2.0,
+          "total": 320.0
+        },
+        {
+          "name": "Mojito Syrup Nutifres - Calamansi 1kg",
+          "qty": 2.0,
+          "total": 310.0
+        },
+        {
+          "name": "Maggi Seasoning",
+          "qty": 1.0,
+          "total": 240.0
+        },
+        {
+          "name": "Tea Powder A1 1kg",
+          "qty": 2.0,
+          "total": 230.0
+        },
+        {
+          "name": "Belacan Shrimp Paste 1kg",
+          "qty": 1.0,
+          "total": 85.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01048",
       "customer": "Ehkala Packaging",
@@ -146,6 +212,22 @@
       ]
     },
     {
+      "ref": "Ike - 000928",
+      "customer": "Walk-in",
+      "amount": 110.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "16:27",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Geo Peck",
+          "qty": 1.0,
+          "total": 110.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000927",
       "customer": "Walk-in",
       "amount": 40.0,
@@ -182,14 +264,14 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 10392.0
+      "count": 5,
+      "total": 16687.0
     },
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 1,
-      "total": 40.0
+      "count": 2,
+      "total": 150.0
     },
     {
       "name": "Cash",
