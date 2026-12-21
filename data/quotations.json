@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-21T10:16:12Z",
-  "openCount": 240,
-  "openTotal": 2997064.2,
-  "quotationCount": 163,
-  "quotationTotal": 2008183.75,
+  "generatedAt": "2026-12-21T10:31:22Z",
+  "openCount": 239,
+  "openTotal": 2993464.2,
+  "quotationCount": 162,
+  "quotationTotal": 2004583.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -707,9 +707,9 @@
     },
     {
       "date": "2026-12-21",
-      "count": 5,
-      "outstanding": 44060.0,
-      "total": 44060.0
+      "count": 4,
+      "outstanding": 40460.0,
+      "total": 40460.0
     }
   ],
   "quotations": [
@@ -821,30 +821,6 @@
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
           "qty": 1.0,
           "total": 885.0
-        }
-      ]
-    },
-    {
-      "id": 1301,
-      "ref": "S01305",
-      "kind": "quotation",
-      "customer": "Ehkala Packaging",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-21",
-      "expires": "2027-01-20",
-      "total": 3600.0,
-      "settled": 0.0,
-      "outstanding": 3600.0,
-      "lines": [
-        {
-          "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
-          "qty": 2.0,
-          "total": 2400.0
-        },
-        {
-          "name": "Paper Straw 8mm (Case 5000pcs)",
-          "qty": 1.0,
-          "total": 1200.0
         }
       ]
     },
