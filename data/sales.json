@@ -24243,14 +24243,14 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T17:31:24Z",
+      "generatedAt": "2026-12-21T17:45:55Z",
       "pos": {
-        "total": 598.0,
-        "count": 9
+        "total": 677.0,
+        "count": 10
       },
       "regularSales": {
-        "total": 22927.0,
-        "count": 7
+        "total": 70687.0,
+        "count": 8
       },
       "pendingQuotations": {
         "total": 40460.0,
@@ -24261,14 +24261,50 @@
         "count": 5
       },
       "transfer": {
-        "total": 17355.0,
-        "count": 11
+        "total": 65194.0,
+        "count": 13
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01052",
+          "customer": "Dial, Dhoodigan R-1",
+          "amount": 47760.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:31",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
+              "qty": 3.0,
+              "total": 20100.0
+            },
+            {
+              "name": "[RD8-WHT-SSP-1950-X06] #RD8 White Single Side Perforated 1950mm x6",
+              "qty": 1.0,
+              "total": 12600.0
+            },
+            {
+              "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+              "qty": 6.0,
+              "total": 11700.0
+            },
+            {
+              "name": "[70202] Miniso Counter - Type B",
+              "qty": 1.0,
+              "total": 3000.0
+            },
+            {
+              "name": "[70148] Hook Mesh 6\"",
+              "qty": 30.0,
+              "total": 360.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01049",
           "customer": "United Huvadhoo Holding PVT LTD",
@@ -24551,6 +24587,22 @@
               "name": "Bagasse Plate 9\" Geo Peck",
               "qty": 1.0,
               "total": 110.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000935",
+          "customer": "Walk-in",
+          "amount": 79.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:35",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70049] Slipper 57(1)",
+              "qty": 1.0,
+              "total": 79.0
             }
           ]
         },
