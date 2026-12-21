@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-21T17:16:06Z",
-  "openCount": 238,
-  "openTotal": 2987169.2,
-  "quotationCount": 161,
-  "quotationTotal": 1998288.75,
+  "generatedAt": "2026-12-21T17:31:32Z",
+  "openCount": 237,
+  "openTotal": 2939409.2,
+  "quotationCount": 160,
+  "quotationTotal": 1950528.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -665,9 +665,9 @@
     },
     {
       "date": "2026-12-14",
-      "count": 2,
-      "outstanding": 61360.0,
-      "total": 61360.0
+      "count": 1,
+      "outstanding": 13600.0,
+      "total": 13600.0
     },
     {
       "date": "2026-12-15",
@@ -1124,45 +1124,6 @@
           "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
           "qty": 5.0,
           "total": 900.0
-        }
-      ]
-    },
-    {
-      "id": 1230,
-      "ref": "S01234",
-      "kind": "quotation",
-      "customer": "Yamin Rasheed",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-14",
-      "expires": "2027-01-13",
-      "total": 47760.0,
-      "settled": 0.0,
-      "outstanding": 47760.0,
-      "lines": [
-        {
-          "name": "[70148] Hook Mesh 6\"",
-          "qty": 30.0,
-          "total": 360.0
-        },
-        {
-          "name": "[70202] Miniso Counter - Type B",
-          "qty": 1.0,
-          "total": 3000.0
-        },
-        {
-          "name": "[RD8-WHT-SSP-1950-X06] #RD8 White Single Side Perforated 1950mm x6",
-          "qty": 1.0,
-          "total": 12600.0
-        },
-        {
-          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
-          "qty": 6.0,
-          "total": 11700.0
-        },
-        {
-          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
-          "qty": 3.0,
-          "total": 20100.0
         }
       ]
     },

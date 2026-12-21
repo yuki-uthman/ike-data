@@ -24243,14 +24243,14 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T17:15:53Z",
+      "generatedAt": "2026-12-21T17:31:24Z",
       "pos": {
         "total": 598.0,
         "count": 9
       },
       "regularSales": {
-        "total": 22687.0,
-        "count": 6
+        "total": 22927.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 40460.0,
@@ -24261,8 +24261,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 17115.0,
-        "count": 10
+        "total": 17355.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24477,6 +24477,22 @@
               "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
               "qty": 12.0,
               "total": 12.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01051",
+          "customer": "Faisal K-3",
+          "amount": 240.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:25",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Tile White Double Layer 600x600mm",
+              "qty": 4.0,
+              "total": 240.0
             }
           ]
         },
