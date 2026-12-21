@@ -24243,26 +24243,26 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T12:31:12Z",
+      "generatedAt": "2026-12-21T12:45:50Z",
       "pos": {
-        "total": 215.0,
-        "count": 5
+        "total": 250.0,
+        "count": 6
       },
       "regularSales": {
-        "total": 16687.0,
-        "count": 5
+        "total": 22687.0,
+        "count": 6
       },
       "pendingQuotations": {
         "total": 40460.0,
         "count": 4
       },
       "cash": {
-        "total": 40.0,
-        "count": 2
+        "total": 6040.0,
+        "count": 3
       },
       "transfer": {
-        "total": 16862.0,
-        "count": 8
+        "total": 16897.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24332,6 +24332,22 @@
               "name": "Belacan Shrimp Paste 1kg",
               "qty": 1.0,
               "total": 85.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01050",
+          "customer": "Faisal K-3",
+          "amount": 6000.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:38",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Tile White Double Layer 600x600mm",
+              "qty": 100.0,
+              "total": 6000.0
             }
           ]
         },
@@ -24493,6 +24509,27 @@
               "name": "[83241] Aluminium Foil Box 83241",
               "qty": 8.0,
               "total": 40.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000931",
+          "customer": "Walk-in",
+          "amount": 35.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:33",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02228] Paper Cup 6oz (Bundle)",
+              "qty": 1.0,
+              "total": 20.0
+            },
+            {
+              "name": "[5069] Aluminium Foil Container Round 5069 Loose",
+              "qty": 5.0,
+              "total": 15.0
             }
           ]
         },
