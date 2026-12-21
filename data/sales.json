@@ -24243,32 +24243,54 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T04:15:48Z",
+      "generatedAt": "2026-12-21T04:31:05Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 1752.0,
+        "count": 1
       },
       "pendingQuotations": {
-        "total": 0,
-        "count": 0
+        "total": 5400.0,
+        "count": 1
       },
       "cash": {
         "total": 0,
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 1752.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01046",
+          "customer": "Ts Mart",
+          "amount": 1752.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:28",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-SHTOP-900] RD8 White Shelf Top 900x300mm",
+              "qty": 6.0,
+              "total": 1740.0
+            },
+            {
+              "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
+              "qty": 12.0,
+              "total": 12.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0

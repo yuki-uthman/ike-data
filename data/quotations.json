@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-21T04:15:55Z",
+  "generatedAt": "2026-12-21T04:31:12Z",
   "openCount": 236,
-  "openTotal": 2956756.2,
+  "openTotal": 2960404.2,
   "quotationCount": 159,
-  "quotationTotal": 1965875.75,
+  "quotationTotal": 1969523.75,
   "orderCount": 77,
   "orderTotal": 990880.45,
   "days": [
@@ -701,18 +701,37 @@
     },
     {
       "date": "2026-12-20",
-      "count": 5,
-      "outstanding": 120422.0,
-      "total": 120422.0
+      "count": 4,
+      "outstanding": 118670.0,
+      "total": 118670.0
     },
     {
       "date": "2026-12-21",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 5400.0,
+      "total": 5400.0
     }
   ],
   "quotations": [
+    {
+      "id": 1297,
+      "ref": "S01301",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-21",
+      "expires": "2027-01-20",
+      "total": 5400.0,
+      "settled": 0.0,
+      "outstanding": 5400.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
+          "qty": 1.0,
+          "total": 5400.0
+        }
+      ]
+    },
     {
       "id": 1289,
       "ref": "S01293",
@@ -787,30 +806,6 @@
           "name": "[70161] Vegetable Rack 4 Square Baskets",
           "qty": 1.0,
           "total": 2850.0
-        }
-      ]
-    },
-    {
-      "id": 1284,
-      "ref": "S01288",
-      "kind": "quotation",
-      "customer": "Ts Mart",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-20",
-      "expires": "2027-01-19",
-      "total": 1752.0,
-      "settled": 0.0,
-      "outstanding": 1752.0,
-      "lines": [
-        {
-          "name": "[RD8-WHT-SHTOP-900] RD8 White Shelf Top 900x300mm",
-          "qty": 6.0,
-          "total": 1740.0
-        },
-        {
-          "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
-          "qty": 12.0,
-          "total": 12.0
         }
       ]
     },
