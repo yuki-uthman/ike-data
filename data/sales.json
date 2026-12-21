@@ -24243,10 +24243,10 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T15:31:11Z",
+      "generatedAt": "2026-12-21T15:45:54Z",
       "pos": {
-        "total": 380.0,
-        "count": 8
+        "total": 598.0,
+        "count": 9
       },
       "regularSales": {
         "total": 22687.0,
@@ -24261,8 +24261,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 16897.0,
-        "count": 9
+        "total": 17115.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24477,6 +24477,32 @@
               "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
               "qty": 12.0,
               "total": 12.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000934",
+          "customer": "Walk-in",
+          "amount": 218.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "20:37",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01894] Mosquito Racket 47*19cm #JY-666",
+              "qty": 1.0,
+              "total": 159.0
+            },
+            {
+              "name": "Soklin Softener Tokyo Spring (Purple) (820 ml)",
+              "qty": 1.0,
+              "total": 30.0
+            },
+            {
+              "name": "[01698] Strainer Steel 12cm Ym-055#16",
+              "qty": 1.0,
+              "total": 29.0
             }
           ]
         },
