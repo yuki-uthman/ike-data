@@ -24243,10 +24243,10 @@
     },
     {
       "date": "2026-12-21",
-      "generatedAt": "2026-12-21T11:31:10Z",
+      "generatedAt": "2026-12-21T11:45:54Z",
       "pos": {
-        "total": 160.0,
-        "count": 3
+        "total": 185.0,
+        "count": 4
       },
       "regularSales": {
         "total": 16687.0,
@@ -24261,8 +24261,8 @@
         "count": 1
       },
       "transfer": {
-        "total": 16837.0,
-        "count": 7
+        "total": 16862.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24493,6 +24493,22 @@
               "name": "[83241] Aluminium Foil Box 83241",
               "qty": 8.0,
               "total": 40.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000929",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "16:36",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02228] Paper Cup 6oz (Bundle)",
+              "qty": 1.0,
+              "total": 25.0
             }
           ]
         },
