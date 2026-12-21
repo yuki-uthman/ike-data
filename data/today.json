@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T04:31:05Z",
+  "generatedAt": "2026-12-21T04:45:48Z",
   "cash": {
-    "total": 0,
-    "count": 0
+    "total": 10.0,
+    "count": 1
   },
   "transfer": {
     "total": 1752.0,
@@ -36,6 +36,22 @@
           "total": 12.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000926",
+      "customer": "Walk-in",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "09:31",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[X0001] Damaged Aluminum Foil Container",
+          "qty": 10.0,
+          "total": 10.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -44,6 +60,12 @@
       "method": "transfer",
       "count": 1,
       "total": 1752.0
+    },
+    {
+      "name": "Cash",
+      "method": "cash",
+      "count": 1,
+      "total": 10.0
     }
   ],
   "cashOut": {
@@ -53,7 +75,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 3172.0,
-    "expectedClosing": 3172.0,
+    "expectedClosing": 3182.0,
     "counted": null,
     "difference": null,
     "closed": false,
