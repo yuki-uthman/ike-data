@@ -2,20 +2,41 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T05:31:06Z",
+  "generatedAt": "2026-12-21T05:45:50Z",
   "cash": {
     "total": 10.0,
     "count": 1
   },
   "transfer": {
-    "total": 1752.0,
-    "count": 1
+    "total": 4792.0,
+    "count": 2
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01047",
+      "customer": "Akiri corner Coral & CO",
+      "amount": 3040.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:39",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70186] Trolley Stand 5 Layer Black",
+          "qty": 1.0,
+          "total": 1900.0
+        },
+        {
+          "name": "[RACKLKHS] Lui Kaana Haru Small 4 Layer",
+          "qty": 1.0,
+          "total": 1140.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01046",
       "customer": "Ts Mart",
@@ -58,8 +79,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 1,
-      "total": 1752.0
+      "count": 2,
+      "total": 4792.0
     },
     {
       "name": "Cash",
