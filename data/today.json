@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T17:45:55Z",
+  "generatedAt": "2026-12-21T18:01:24Z",
   "cash": {
-    "total": 6170.0,
-    "count": 5
+    "total": 6270.0,
+    "count": 6
   },
   "transfer": {
     "total": 65194.0,
@@ -338,6 +338,22 @@
       ]
     },
     {
+      "ref": "Ike - 000936",
+      "customer": "Walk-in",
+      "amount": 100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:47",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02228] Paper Cup 6oz (Bundle)",
+          "qty": 4.0,
+          "total": 100.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000935",
       "customer": "Walk-in",
       "amount": 79.0,
@@ -470,8 +486,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 5,
-      "total": 6170.0
+      "count": 6,
+      "total": 6270.0
     },
     {
       "name": "Bank Transfer",
@@ -509,10 +525,10 @@
   ],
   "till": {
     "opening": 3172.0,
-    "expectedClosing": 2912.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 3012.0,
+    "counted": 3012.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
