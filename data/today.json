@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T16:31:10Z",
+  "generatedAt": "2026-12-21T16:45:54Z",
   "cash": {
     "total": 6170.0,
     "count": 5
@@ -413,13 +413,28 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 420.0,
+    "count": 2
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Diesel--Nagarajan",
+      "amount": 400.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:45"
+    },
+    {
+      "reason": "Medicine--Hassan",
+      "amount": 20.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "21:45"
+    }
+  ],
   "till": {
     "opening": 3172.0,
-    "expectedClosing": 3342.0,
+    "expectedClosing": 2922.0,
     "counted": null,
     "difference": null,
     "closed": false,
