@@ -24517,26 +24517,26 @@
     },
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22T09:15:52Z",
+      "generatedAt": "2026-12-22T09:31:07Z",
       "pos": {
         "total": 30.0,
         "count": 3
       },
       "regularSales": {
-        "total": 103275.0,
-        "count": 3
+        "total": 105125.0,
+        "count": 4
       },
       "pendingQuotations": {
-        "total": 1989.0,
-        "count": 2
+        "total": 789.0,
+        "count": 1
       },
       "cash": {
         "total": 30.0,
         "count": 3
       },
       "transfer": {
-        "total": 103275.0,
-        "count": 3
+        "total": 105125.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24613,6 +24613,22 @@
               "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
               "qty": 5.0,
               "total": 1775.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01056",
+          "customer": "Sales",
+          "amount": 1850.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:19",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+              "qty": 1.0,
+              "total": 1850.0
             }
           ]
         },

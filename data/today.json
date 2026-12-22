@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T09:15:52Z",
+  "generatedAt": "2026-12-22T09:31:07Z",
   "cash": {
     "total": 30.0,
     "count": 3
   },
   "transfer": {
-    "total": 103275.0,
-    "count": 3
+    "total": 105125.0,
+    "count": 4
   },
   "other": {
     "total": 0,
@@ -90,6 +90,22 @@
       ]
     },
     {
+      "ref": "INV/2026/01056",
+      "customer": "Sales",
+      "amount": 1850.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:19",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+          "qty": 1.0,
+          "total": 1850.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000939",
       "customer": "Walk-in",
       "amount": 15.0,
@@ -142,8 +158,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 103275.0
+      "count": 4,
+      "total": 105125.0
     },
     {
       "name": "Cash",

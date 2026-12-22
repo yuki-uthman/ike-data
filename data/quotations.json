@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T09:16:03Z",
+  "generatedAt": "2026-12-22T09:31:16Z",
   "openCount": 236,
   "openTotal": 2801453.2,
-  "quotationCount": 159,
-  "quotationTotal": 1812572.75,
-  "orderCount": 77,
-  "orderTotal": 988880.45,
+  "quotationCount": 158,
+  "quotationTotal": 1811372.75,
+  "orderCount": 78,
+  "orderTotal": 990080.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -722,7 +722,7 @@
     {
       "id": 1306,
       "ref": "S01310",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "United Huvadhoo Holding PVT LTD",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-22",
