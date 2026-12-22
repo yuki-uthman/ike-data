@@ -24517,14 +24517,14 @@
     },
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22T15:01:19Z",
+      "generatedAt": "2026-12-22T15:15:49Z",
       "pos": {
         "total": 314.0,
         "count": 6
       },
       "regularSales": {
-        "total": 111725.0,
-        "count": 8
+        "total": 112425.0,
+        "count": 9
       },
       "pendingQuotations": {
         "total": 789.0,
@@ -24535,8 +24535,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 108059.0,
-        "count": 9
+        "total": 108759.0,
+        "count": 10
       },
       "other": {
         "total": 0,
@@ -24677,6 +24677,22 @@
               "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
               "qty": 5.0,
               "total": 900.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01061",
+          "customer": "N.F Three E-8",
+          "amount": 700.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:10",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70140] Hook Net 10\"",
+              "qty": 50.0,
+              "total": 700.0
             }
           ]
         },
