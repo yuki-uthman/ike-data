@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T15:15:49Z",
+  "generatedAt": "2026-12-22T15:31:14Z",
   "cash": {
     "total": 3980.0,
     "count": 5
@@ -308,13 +308,35 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 180.0,
+    "count": 3
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Tea money 5 days--Jaffar",
+      "amount": 100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:22"
+    },
+    {
+      "reason": "Central pick up--Hassan",
+      "amount": 70.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:21"
+    },
+    {
+      "reason": "Gate pass--Nagarajan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:20"
+    }
+  ],
   "till": {
     "opening": 3012.0,
-    "expectedClosing": 6992.0,
+    "expectedClosing": 6812.0,
     "counted": null,
     "difference": null,
     "closed": false,
