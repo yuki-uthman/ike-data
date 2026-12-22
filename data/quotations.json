@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T08:31:26Z",
-  "openCount": 235,
-  "openTotal": 2800253.2,
-  "quotationCount": 158,
-  "quotationTotal": 1811372.75,
+  "generatedAt": "2026-12-22T08:46:01Z",
+  "openCount": 236,
+  "openTotal": 2801453.2,
+  "quotationCount": 159,
+  "quotationTotal": 1812572.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -713,12 +713,31 @@
     },
     {
       "date": "2026-12-22",
-      "count": 1,
-      "outstanding": 789.0,
-      "total": 789.0
+      "count": 2,
+      "outstanding": 1989.0,
+      "total": 1989.0
     }
   ],
   "quotations": [
+    {
+      "id": 1306,
+      "ref": "S01310",
+      "kind": "quotation",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-22",
+      "expires": "2027-01-21",
+      "total": 1200.0,
+      "settled": 0.0,
+      "outstanding": 1200.0,
+      "lines": [
+        {
+          "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+          "qty": 1.0,
+          "total": 1200.0
+        }
+      ]
+    },
     {
       "id": 1305,
       "ref": "S01309",
