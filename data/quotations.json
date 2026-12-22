@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T05:45:57Z",
-  "openCount": 235,
-  "openTotal": 2908434.2,
-  "quotationCount": 158,
-  "quotationTotal": 1919553.75,
+  "generatedAt": "2026-12-22T06:01:39Z",
+  "openCount": 236,
+  "openTotal": 2909223.2,
+  "quotationCount": 159,
+  "quotationTotal": 1920342.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -713,12 +713,36 @@
     },
     {
       "date": "2026-12-22",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 789.0,
+      "total": 789.0
     }
   ],
   "quotations": [
+    {
+      "id": 1305,
+      "ref": "S01309",
+      "kind": "quotation",
+      "customer": "Lucky Way / H-1",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-22",
+      "expires": "2027-01-21",
+      "total": 789.0,
+      "settled": 0.0,
+      "outstanding": 789.0,
+      "lines": [
+        {
+          "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
+          "qty": 1.0,
+          "total": 339.0
+        },
+        {
+          "name": "Willie Wafer Chocolate Stick - Case (6 bundles, 40 gr)",
+          "qty": 1.0,
+          "total": 450.0
+        }
+      ]
+    },
     {
       "id": 1297,
       "ref": "S01301",
