@@ -24517,26 +24517,26 @@
     },
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22T04:45:45Z",
+      "generatedAt": "2026-12-22T05:01:17Z",
       "pos": {
-        "total": 6.0,
-        "count": 1
+        "total": 15.0,
+        "count": 2
       },
       "regularSales": {
-        "total": 17300.0,
-        "count": 1
+        "total": 30975.0,
+        "count": 2
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 6.0,
-        "count": 1
+        "total": 15.0,
+        "count": 2
       },
       "transfer": {
-        "total": 17300.0,
-        "count": 1
+        "total": 30975.0,
+        "count": 2
       },
       "other": {
         "total": 0,
@@ -24565,6 +24565,53 @@
           ]
         },
         {
+          "ref": "INV/2026/01054",
+          "customer": "Arafa Traders 0-8",
+          "amount": 13675.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:47",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
+              "qty": 15.0,
+              "total": 4800.0
+            },
+            {
+              "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
+              "qty": 10.0,
+              "total": 3550.0
+            },
+            {
+              "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
+              "qty": 10.0,
+              "total": 3550.0
+            },
+            {
+              "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
+              "qty": 5.0,
+              "total": 1775.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000938",
+          "customer": "Walk-in",
+          "amount": 9.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "09:57",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[09805] Towel 042-0980 30*30cm",
+              "qty": 1.0,
+              "total": 9.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000937",
           "customer": "Walk-in",
           "amount": 6.0,
@@ -24588,7 +24635,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3012.0,
-        "expectedClosing": 3018.0,
+        "expectedClosing": 3027.0,
         "counted": null,
         "difference": null,
         "closed": false,

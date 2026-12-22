@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T04:45:57Z",
-  "openCount": 236,
-  "openTotal": 2922109.2,
-  "quotationCount": 159,
-  "quotationTotal": 1933228.75,
+  "generatedAt": "2026-12-22T05:01:26Z",
+  "openCount": 235,
+  "openTotal": 2908434.2,
+  "quotationCount": 158,
+  "quotationTotal": 1919553.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -707,9 +707,9 @@
     },
     {
       "date": "2026-12-21",
-      "count": 3,
-      "outstanding": 23160.0,
-      "total": 23160.0
+      "count": 2,
+      "outstanding": 9485.0,
+      "total": 9485.0
     },
     {
       "date": "2026-12-22",
@@ -719,40 +719,6 @@
     }
   ],
   "quotations": [
-    {
-      "id": 1299,
-      "ref": "S01303",
-      "kind": "quotation",
-      "customer": "Arafa Traders 0-8",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-21",
-      "expires": "2027-01-20",
-      "total": 13675.0,
-      "settled": 0.0,
-      "outstanding": 13675.0,
-      "lines": [
-        {
-          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
-          "qty": 10.0,
-          "total": 3550.0
-        },
-        {
-          "name": "Soklin Softergent Magnolia Berries (Red) - Case (12pcs, 700 gr)",
-          "qty": 10.0,
-          "total": 3550.0
-        },
-        {
-          "name": "Soklin Detergent Liquid Purple - Case (6pcs, 1 liter)",
-          "qty": 15.0,
-          "total": 4800.0
-        },
-        {
-          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
-          "qty": 5.0,
-          "total": 1775.0
-        }
-      ]
-    },
     {
       "id": 1297,
       "ref": "S01301",
