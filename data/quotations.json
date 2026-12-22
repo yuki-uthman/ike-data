@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T07:01:29Z",
-  "openCount": 236,
-  "openTotal": 2872553.2,
+  "generatedAt": "2026-12-22T07:16:01Z",
+  "openCount": 235,
+  "openTotal": 2800253.2,
   "quotationCount": 158,
   "quotationTotal": 1811372.75,
-  "orderCount": 78,
-  "orderTotal": 1061180.45,
+  "orderCount": 77,
+  "orderTotal": 988880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -713,36 +713,12 @@
     },
     {
       "date": "2026-12-22",
-      "count": 2,
-      "outstanding": 73089.0,
-      "total": 73089.0
+      "count": 1,
+      "outstanding": 789.0,
+      "total": 789.0
     }
   ],
   "quotations": [
-    {
-      "id": 1289,
-      "ref": "S01293",
-      "kind": "order",
-      "customer": "Mohamed Fazeel",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-22",
-      "expires": "2027-01-19",
-      "total": 72300.0,
-      "settled": 0.0,
-      "outstanding": 72300.0,
-      "lines": [
-        {
-          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
-          "qty": 6.0,
-          "total": 11700.0
-        },
-        {
-          "name": "[RD8-GRY-DSP-1950-X03] #RD8 Gray Double Side Perforated 1950mm x3",
-          "qty": 6.0,
-          "total": 60600.0
-        }
-      ]
-    },
     {
       "id": 1305,
       "ref": "S01309",

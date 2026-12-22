@@ -2,20 +2,41 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T07:01:18Z",
+  "generatedAt": "2026-12-22T07:15:49Z",
   "cash": {
     "total": 30.0,
     "count": 3
   },
   "transfer": {
-    "total": 30975.0,
-    "count": 2
+    "total": 103275.0,
+    "count": 3
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01055",
+      "customer": "Mohamed Fazeel",
+      "amount": 72300.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "12:02",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RD8-GRY-DSP-1950-X03] #RD8 Gray Double Side Perforated 1950mm x3",
+          "qty": 6.0,
+          "total": 60600.0
+        },
+        {
+          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
+          "qty": 6.0,
+          "total": 11700.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01053",
       "customer": "Kauri Super Mart H-12",
@@ -121,8 +142,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 30975.0
+      "count": 3,
+      "total": 103275.0
     },
     {
       "name": "Cash",
