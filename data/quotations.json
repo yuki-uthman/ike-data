@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T06:31:18Z",
+  "generatedAt": "2026-12-22T06:46:03Z",
   "openCount": 236,
-  "openTotal": 2909223.2,
+  "openTotal": 2894103.2,
   "quotationCount": 159,
-  "quotationTotal": 1920342.75,
+  "quotationTotal": 1905222.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -702,8 +702,8 @@
     {
       "date": "2026-12-20",
       "count": 4,
-      "outstanding": 118670.0,
-      "total": 118670.0
+      "outstanding": 103550.0,
+      "total": 103550.0
     },
     {
       "date": "2026-12-21",
@@ -804,9 +804,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-20",
       "expires": "2027-01-19",
-      "total": 108970.0,
+      "total": 93850.0,
       "settled": 0.0,
-      "outstanding": 108970.0,
+      "outstanding": 93850.0,
       "lines": [
         {
           "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
@@ -822,16 +822,6 @@
           "name": "#37 Black Single Side 2400mm",
           "qty": 2.0,
           "total": 7600.0
-        },
-        {
-          "name": "37# Black Shelf Clip",
-          "qty": 3.0,
-          "total": 1050.0
-        },
-        {
-          "name": "[70196] Cash Counter 6ftx2ft",
-          "qty": 2.0,
-          "total": 14070.0
         }
       ]
     },
