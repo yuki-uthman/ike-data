@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T04:16:18Z",
-  "openCount": 237,
-  "openTotal": 2939409.2,
-  "quotationCount": 160,
-  "quotationTotal": 1950528.75,
+  "generatedAt": "2026-12-22T04:31:19Z",
+  "openCount": 236,
+  "openTotal": 2922109.2,
+  "quotationCount": 159,
+  "quotationTotal": 1933228.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -707,9 +707,9 @@
     },
     {
       "date": "2026-12-21",
-      "count": 4,
-      "outstanding": 40460.0,
-      "total": 40460.0
+      "count": 3,
+      "outstanding": 23160.0,
+      "total": 23160.0
     },
     {
       "date": "2026-12-22",
@@ -719,30 +719,6 @@
     }
   ],
   "quotations": [
-    {
-      "id": 1302,
-      "ref": "S01306",
-      "kind": "quotation",
-      "customer": "Kauri Super Mart H-12",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-21",
-      "expires": "2027-01-20",
-      "total": 17300.0,
-      "settled": 0.0,
-      "outstanding": 17300.0,
-      "lines": [
-        {
-          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
-          "qty": 2.0,
-          "total": 13400.0
-        },
-        {
-          "name": "[RD8-WHT-ERF-1950] #RD8 White End Rack Flat 1950mm",
-          "qty": 2.0,
-          "total": 3900.0
-        }
-      ]
-    },
     {
       "id": 1299,
       "ref": "S01303",
