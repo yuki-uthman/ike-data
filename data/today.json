@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:01:22Z",
+  "generatedAt": "2026-12-22T12:15:49Z",
   "cash": {
     "total": 80.0,
     "count": 4
   },
   "transfer": {
-    "total": 106325.0,
-    "count": 5
+    "total": 106925.0,
+    "count": 6
   },
   "other": {
     "total": 0,
@@ -122,6 +122,27 @@
       ]
     },
     {
+      "ref": "INV/2026/01058",
+      "customer": "Sweeto B-17",
+      "amount": 600.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "17:10",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "PET Cup 90U - 12oz",
+          "qty": 200.0,
+          "total": 600.0
+        },
+        {
+          "name": "PET Lid 90 Dome Lid",
+          "qty": 200.0,
+          "total": 0.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000940",
       "customer": "Walk-in",
       "amount": 50.0,
@@ -190,8 +211,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 5,
-      "total": 106325.0
+      "count": 6,
+      "total": 106925.0
     },
     {
       "name": "Cash",
