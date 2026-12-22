@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-22T12:31:16Z",
-  "openCount": 235,
-  "openTotal": 2800253.2,
-  "quotationCount": 158,
-  "quotationTotal": 1811372.75,
+  "generatedAt": "2026-12-22T12:45:55Z",
+  "openCount": 234,
+  "openTotal": 2799353.2,
+  "quotationCount": 157,
+  "quotationTotal": 1810472.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -677,9 +677,9 @@
     },
     {
       "date": "2026-12-16",
-      "count": 2,
-      "outstanding": 5700.0,
-      "total": 5700.0
+      "count": 1,
+      "outstanding": 4800.0,
+      "total": 4800.0
     },
     {
       "date": "2026-12-17",
@@ -1038,25 +1038,6 @@
           "name": "[RD8-GRY-SSP-1950-X02] #RD8 Gray Single Perforated 1950mm x2",
           "qty": 1.0,
           "total": 4800.0
-        }
-      ]
-    },
-    {
-      "id": 1248,
-      "ref": "S01252",
-      "kind": "quotation",
-      "customer": "Guestbox Maldives Pvt Ltd",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-16",
-      "expires": "2027-01-22",
-      "total": 900.0,
-      "settled": 0.0,
-      "outstanding": 900.0,
-      "lines": [
-        {
-          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
-          "qty": 5.0,
-          "total": 900.0
         }
       ]
     },

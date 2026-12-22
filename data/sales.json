@@ -24517,26 +24517,26 @@
     },
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22T12:31:03Z",
+      "generatedAt": "2026-12-22T12:45:46Z",
       "pos": {
         "total": 314.0,
         "count": 6
       },
       "regularSales": {
-        "total": 106925.0,
-        "count": 6
+        "total": 111725.0,
+        "count": 8
       },
       "pendingQuotations": {
         "total": 789.0,
         "count": 1
       },
       "cash": {
-        "total": 80.0,
-        "count": 4
+        "total": 3980.0,
+        "count": 5
       },
       "transfer": {
-        "total": 107159.0,
-        "count": 8
+        "total": 108059.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24617,6 +24617,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01060",
+          "customer": "Mr.Tek3",
+          "amount": 3900.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:44",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+              "qty": 2.0,
+              "total": 3900.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/01056",
           "customer": "Sales",
           "amount": 1850.0,
@@ -24645,6 +24661,22 @@
               "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
               "qty": 1.0,
               "total": 1200.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01059",
+          "customer": "Guestbox Maldives Pvt Ltd",
+          "amount": 900.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:39",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+              "qty": 5.0,
+              "total": 900.0
             }
           ]
         },
@@ -24773,7 +24805,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3012.0,
-        "expectedClosing": 3092.0,
+        "expectedClosing": 6992.0,
         "counted": null,
         "difference": null,
         "closed": false,
