@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:49:12Z",
+  "generatedAt": "2026-12-22T09:01:21Z",
   "cash": {
     "total": 30.0,
     "count": 3
@@ -18,7 +18,7 @@
   "transactions": [
     {
       "ref": "INV/2026/01055",
-      "customer": "Mohamed Fazeel",
+      "customer": "Daymark Maldives Private Limited",
       "amount": 72300.0,
       "method": "transfer",
       "rawMethod": "Bank",
