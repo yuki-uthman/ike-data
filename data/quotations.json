@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-23T05:31:13Z",
+  "generatedAt": "2026-12-23T05:45:54Z",
   "openCount": 236,
   "openTotal": 2825803.2,
   "quotationCount": 159,
@@ -801,7 +801,7 @@
       "id": 1300,
       "ref": "S01304",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "Faathinaa Store",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-21",
       "expires": "2027-01-20",
