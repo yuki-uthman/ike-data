@@ -24380,26 +24380,26 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T08:31:06Z",
+      "generatedAt": "2026-12-23T08:45:51Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 69.0,
+        "count": 2
       },
       "regularSales": {
-        "total": 8205.0,
-        "count": 4
+        "total": 9255.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 22700.0,
         "count": 1
       },
       "cash": {
-        "total": 150.0,
-        "count": 1
+        "total": 219.0,
+        "count": 3
       },
       "transfer": {
-        "total": 8055.0,
-        "count": 3
+        "total": 9105.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24459,6 +24459,27 @@
           ]
         },
         {
+          "ref": "INV/2026/01066",
+          "customer": "4H Food Suppiy  S-2",
+          "amount": 1050.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:44",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
+              "qty": 1.0,
+              "total": 1050.0
+            },
+            {
+              "name": "[SBR172L-C300] Salad Bowl Rectangular Lid 172mm (Case 300pcs)",
+              "qty": 1.0,
+              "total": 0.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/01063",
           "customer": "Dough Depot",
           "amount": 220.0,
@@ -24489,6 +24510,38 @@
               "total": 150.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000943",
+          "customer": "Walk-in",
+          "amount": 50.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "13:37",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01773] Wall Clip Adhesive Plastic#22808",
+              "qty": 2.0,
+              "total": 50.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000944",
+          "customer": "Walk-in",
+          "amount": 19.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "13:38",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[80203] Towel 042-0983 35*75cm",
+              "qty": 1.0,
+              "total": 19.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24498,7 +24551,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 6812.0,
-        "expectedClosing": 6962.0,
+        "expectedClosing": 7031.0,
         "counted": null,
         "difference": null,
         "closed": false,
