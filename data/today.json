@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T06:15:51Z",
+  "generatedAt": "2026-12-23T06:31:07Z",
   "cash": {
     "total": 150.0,
     "count": 1
   },
   "transfer": {
-    "total": 6155.0,
-    "count": 2
+    "total": 8055.0,
+    "count": 3
   },
   "other": {
     "total": 0,
@@ -53,6 +53,22 @@
       ]
     },
     {
+      "ref": "INV/2026/01065",
+      "customer": "Sobah L-1",
+      "amount": 1900.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:18",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[70187] Trolley Stand 5 Layer White",
+          "qty": 1.0,
+          "total": 1900.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01063",
       "customer": "Dough Depot",
       "amount": 220.0,
@@ -89,8 +105,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 6155.0
+      "count": 3,
+      "total": 8055.0
     },
     {
       "name": "Cash",

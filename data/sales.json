@@ -24380,14 +24380,14 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T06:15:51Z",
+      "generatedAt": "2026-12-23T06:31:07Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 6305.0,
-        "count": 3
+        "total": 8205.0,
+        "count": 4
       },
       "pendingQuotations": {
         "total": 22700.0,
@@ -24398,8 +24398,8 @@
         "count": 1
       },
       "transfer": {
-        "total": 6155.0,
-        "count": 2
+        "total": 8055.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24439,6 +24439,22 @@
               "name": "[SBR172L-C300] Salad Bowl Rectangular Lid 172mm (Case 300pcs)",
               "qty": 1.0,
               "total": 0.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01065",
+          "customer": "Sobah L-1",
+          "amount": 1900.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:18",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70187] Trolley Stand 5 Layer White",
+              "qty": 1.0,
+              "total": 1900.0
             }
           ]
         },
