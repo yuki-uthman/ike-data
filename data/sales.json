@@ -24380,22 +24380,22 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T09:31:10Z",
+      "generatedAt": "2026-12-23T09:46:10Z",
       "pos": {
-        "total": 69.0,
-        "count": 2
+        "total": 133.0,
+        "count": 3
       },
       "regularSales": {
         "total": 16915.0,
         "count": 7
       },
       "pendingQuotations": {
-        "total": 22700.0,
-        "count": 1
+        "total": 24240.0,
+        "count": 2
       },
       "cash": {
-        "total": 219.0,
-        "count": 3
+        "total": 283.0,
+        "count": 4
       },
       "transfer": {
         "total": 16765.0,
@@ -24554,6 +24554,22 @@
           ]
         },
         {
+          "ref": "Ike - 000945",
+          "customer": "Walk-in",
+          "amount": 64.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:34",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Sponges Colorful 10pcs#31",
+              "qty": 2.0,
+              "total": 64.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000943",
           "customer": "Walk-in",
           "amount": 50.0,
@@ -24593,7 +24609,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 6812.0,
-        "expectedClosing": 7031.0,
+        "expectedClosing": 7095.0,
         "counted": null,
         "difference": null,
         "closed": false,
