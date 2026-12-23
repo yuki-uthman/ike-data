@@ -24380,10 +24380,10 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T16:01:43Z",
+      "generatedAt": "2026-12-23T16:15:50Z",
       "pos": {
-        "total": 500.0,
-        "count": 9
+        "total": 599.0,
+        "count": 10
       },
       "regularSales": {
         "total": 16915.0,
@@ -24394,8 +24394,8 @@
         "count": 3
       },
       "cash": {
-        "total": 650.0,
-        "count": 10
+        "total": 749.0,
+        "count": 11
       },
       "transfer": {
         "total": 16765.0,
@@ -24570,6 +24570,22 @@
           ]
         },
         {
+          "ref": "Ike - 000952",
+          "customer": "Walk-in",
+          "amount": 99.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:13",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01895] Mosquito Racket 47*19cm 0008",
+              "qty": 1.0,
+              "total": 99.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000951",
           "customer": "Walk-in",
           "amount": 75.0,
@@ -24720,7 +24736,7 @@
       ],
       "till": {
         "opening": 6812.0,
-        "expectedClosing": 6952.0,
+        "expectedClosing": 7051.0,
         "counted": null,
         "difference": null,
         "closed": false,
