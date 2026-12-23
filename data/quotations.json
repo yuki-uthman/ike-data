@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-23T04:31:26Z",
+  "generatedAt": "2026-12-23T04:45:56Z",
   "openCount": 236,
-  "openTotal": 2822453.2,
+  "openTotal": 2825803.2,
   "quotationCount": 159,
-  "quotationTotal": 1833572.75,
+  "quotationTotal": 1836922.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -708,8 +708,8 @@
     {
       "date": "2026-12-21",
       "count": 2,
-      "outstanding": 9485.0,
-      "total": 9485.0
+      "outstanding": 11335.0,
+      "total": 11335.0
     },
     {
       "date": "2026-12-22",
@@ -720,8 +720,8 @@
     {
       "date": "2026-12-23",
       "count": 2,
-      "outstanding": 23100.0,
-      "total": 23100.0
+      "outstanding": 24600.0,
+      "total": 24600.0
     }
   ],
   "quotations": [
@@ -733,9 +733,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-23",
       "expires": "2027-01-22",
-      "total": 21200.0,
+      "total": 22700.0,
       "settled": 0.0,
-      "outstanding": 21200.0,
+      "outstanding": 22700.0,
       "lines": [
         {
           "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
@@ -746,6 +746,11 @@
           "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
           "qty": 4.0,
           "total": 7800.0
+        },
+        {
+          "name": "[70216] RD8 Price Border Strip White 900mm (875)",
+          "qty": 60.0,
+          "total": 1500.0
         }
       ]
     },
@@ -793,25 +798,6 @@
       ]
     },
     {
-      "id": 1297,
-      "ref": "S01301",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-21",
-      "expires": "2027-01-20",
-      "total": 5400.0,
-      "settled": 0.0,
-      "outstanding": 5400.0,
-      "lines": [
-        {
-          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
-          "qty": 1.0,
-          "total": 5400.0
-        }
-      ]
-    },
-    {
       "id": 1300,
       "ref": "S01304",
       "kind": "quotation",
@@ -819,9 +805,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-21",
       "expires": "2027-01-20",
-      "total": 4085.0,
+      "total": 5935.0,
       "settled": 0.0,
-      "outstanding": 4085.0,
+      "outstanding": 5935.0,
       "lines": [
         {
           "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
@@ -842,6 +828,30 @@
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
           "qty": 1.0,
           "total": 885.0
+        },
+        {
+          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+          "qty": 1.0,
+          "total": 1850.0
+        }
+      ]
+    },
+    {
+      "id": 1297,
+      "ref": "S01301",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-21",
+      "expires": "2027-01-20",
+      "total": 5400.0,
+      "settled": 0.0,
+      "outstanding": 5400.0,
+      "lines": [
+        {
+          "name": "[2C-BLK-DS-2000-X02] #2C Black Double Side 2000mm x2",
+          "qty": 1.0,
+          "total": 5400.0
         }
       ]
     },
