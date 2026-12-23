@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-23T04:15:59Z",
-  "openCount": 234,
-  "openTotal": 2799353.2,
-  "quotationCount": 157,
-  "quotationTotal": 1810472.75,
+  "generatedAt": "2026-12-23T04:31:26Z",
+  "openCount": 236,
+  "openTotal": 2822453.2,
+  "quotationCount": 159,
+  "quotationTotal": 1833572.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -719,12 +719,55 @@
     },
     {
       "date": "2026-12-23",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 2,
+      "outstanding": 23100.0,
+      "total": 23100.0
     }
   ],
   "quotations": [
+    {
+      "id": 1312,
+      "ref": "S01316",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-23",
+      "expires": "2027-01-22",
+      "total": 21200.0,
+      "settled": 0.0,
+      "outstanding": 21200.0,
+      "lines": [
+        {
+          "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
+          "qty": 2.0,
+          "total": 13400.0
+        },
+        {
+          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
+          "qty": 4.0,
+          "total": 7800.0
+        }
+      ]
+    },
+    {
+      "id": 1311,
+      "ref": "S01315",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-23",
+      "expires": "2027-01-22",
+      "total": 1900.0,
+      "settled": 0.0,
+      "outstanding": 1900.0,
+      "lines": [
+        {
+          "name": "[70186] Trolley Stand 5 Layer Black",
+          "qty": 1.0,
+          "total": 1900.0
+        }
+      ]
+    },
     {
       "id": 1305,
       "ref": "S01309",
