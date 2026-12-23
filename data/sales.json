@@ -24380,22 +24380,22 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T06:01:18Z",
+      "generatedAt": "2026-12-23T06:15:51Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 6155.0,
-        "count": 2
+        "total": 6305.0,
+        "count": 3
       },
       "pendingQuotations": {
-        "total": 24600.0,
-        "count": 2
+        "total": 22700.0,
+        "count": 1
       },
       "cash": {
-        "total": 0,
-        "count": 0
+        "total": 150.0,
+        "count": 1
       },
       "transfer": {
         "total": 6155.0,
@@ -24457,6 +24457,22 @@
               "total": 220.0
             }
           ]
+        },
+        {
+          "ref": "INV/2026/01064",
+          "customer": "Dough Depot",
+          "amount": 150.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:02",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[02360] Tea Cup 90ml",
+              "qty": 6.0,
+              "total": 150.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24466,7 +24482,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 6812.0,
-        "expectedClosing": 6812.0,
+        "expectedClosing": 6962.0,
         "counted": null,
         "difference": null,
         "closed": false,

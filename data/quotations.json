@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-23T06:01:25Z",
+  "generatedAt": "2026-12-23T06:15:59Z",
   "openCount": 235,
   "openTotal": 2819868.2,
-  "quotationCount": 158,
-  "quotationTotal": 1830987.75,
-  "orderCount": 77,
-  "orderTotal": 988880.45,
+  "quotationCount": 157,
+  "quotationTotal": 1829087.75,
+  "orderCount": 78,
+  "orderTotal": 990780.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -757,8 +757,8 @@
     {
       "id": 1311,
       "ref": "S01315",
-      "kind": "quotation",
-      "customer": "Sales",
+      "kind": "order",
+      "customer": "Sobah L-1",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-23",
       "expires": "2027-01-22",
