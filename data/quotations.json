@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-23T16:46:05Z",
-  "openCount": 236,
-  "openTotal": 2854408.2,
-  "quotationCount": 159,
-  "quotationTotal": 1865527.75,
+  "generatedAt": "2026-12-23T17:01:33Z",
+  "openCount": 235,
+  "openTotal": 2819508.2,
+  "quotationCount": 158,
+  "quotationTotal": 1830627.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -719,36 +719,12 @@
     },
     {
       "date": "2026-12-23",
-      "count": 3,
-      "outstanding": 59140.0,
-      "total": 59140.0
+      "count": 2,
+      "outstanding": 24240.0,
+      "total": 24240.0
     }
   ],
   "quotations": [
-    {
-      "id": 1319,
-      "ref": "S01323",
-      "kind": "quotation",
-      "customer": "The Gluten S-4",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-23",
-      "expires": "2027-01-22",
-      "total": 34900.0,
-      "settled": 0.0,
-      "outstanding": 34900.0,
-      "lines": [
-        {
-          "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
-          "qty": 10.0,
-          "total": 28900.0
-        },
-        {
-          "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
-          "qty": 5.0,
-          "total": 6000.0
-        }
-      ]
-    },
     {
       "id": 1312,
       "ref": "S01316",

@@ -24380,32 +24380,53 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T16:45:50Z",
+      "generatedAt": "2026-12-23T17:01:23Z",
       "pos": {
-        "total": 599.0,
-        "count": 10
+        "total": 749.0,
+        "count": 11
       },
       "regularSales": {
-        "total": 16915.0,
-        "count": 7
+        "total": 51815.0,
+        "count": 8
       },
       "pendingQuotations": {
-        "total": 59140.0,
-        "count": 3
+        "total": 24240.0,
+        "count": 2
       },
       "cash": {
         "total": 749.0,
         "count": 11
       },
       "transfer": {
-        "total": 16765.0,
-        "count": 6
+        "total": 51815.0,
+        "count": 8
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01069",
+          "customer": "The Gluten S-4",
+          "amount": 34900.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:00",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8389-C1000] Aluminium Foil Box 8389 (Case 1000pcs)",
+              "qty": 10.0,
+              "total": 28900.0
+            },
+            {
+              "name": "[8582-C500] Aluminium Foil Box 2 compartments 8582 (Case 500pcs)",
+              "qty": 5.0,
+              "total": 6000.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01067",
           "customer": "Mimzi O-6",
@@ -24534,6 +24555,22 @@
               "name": "[06705] Milkshake Powder Vanilla",
               "qty": 1.0,
               "total": 220.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000953",
+          "customer": "Walk-in",
+          "amount": 150.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:00",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[A16] Plastic Container A16",
+              "qty": 50.0,
+              "total": 150.0
             }
           ]
         },
