@@ -2,20 +2,36 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T09:15:50Z",
+  "generatedAt": "2026-12-23T09:31:10Z",
   "cash": {
     "total": 219.0,
     "count": 3
   },
   "transfer": {
-    "total": 9105.0,
-    "count": 4
+    "total": 16765.0,
+    "count": 6
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01067",
+      "customer": "Mimzi O-6",
+      "amount": 6800.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:22",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
+          "qty": 1.0,
+          "total": 6800.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01062",
       "customer": "Faathinaa Store E-12",
@@ -90,6 +106,32 @@
       ]
     },
     {
+      "ref": "INV/2026/01068",
+      "customer": "Teal Choice D08",
+      "amount": 860.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:27",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "PET Cup 90U - 12oz",
+          "qty": 200.0,
+          "total": 600.0
+        },
+        {
+          "name": "Paper straw 12 mm 100 pcs(bundle)",
+          "qty": 4.0,
+          "total": 260.0
+        },
+        {
+          "name": "PET Lid 90 Dome Lid",
+          "qty": 1.0,
+          "total": 0.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01063",
       "customer": "Dough Depot",
       "amount": 220.0,
@@ -158,8 +200,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 9105.0
+      "count": 6,
+      "total": 16765.0
     },
     {
       "name": "Cash",
