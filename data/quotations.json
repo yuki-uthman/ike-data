@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T17:31:38Z",
+  "generatedAt": "2026-12-24T17:45:54Z",
   "openCount": 236,
   "openTotal": 2822319.2,
   "quotationCount": 159,
@@ -763,16 +763,6 @@
       "outstanding": 22400.0,
       "lines": [
         {
-          "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
-          "qty": 2.0,
-          "total": 13400.0
-        },
-        {
-          "name": "[RD8-GRY-ERP-1950] #RD8 Gray End Rack Perforated 1950mm",
-          "qty": 4.0,
-          "total": 7800.0
-        },
-        {
           "name": "[70216] RD8 Price Border Strip White 900mm (875)",
           "qty": 60.0,
           "total": 1500.0
@@ -781,6 +771,16 @@
           "name": "Discount",
           "qty": 1.0,
           "total": -300.0
+        },
+        {
+          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
+          "qty": 2.0,
+          "total": 13400.0
+        },
+        {
+          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+          "qty": 4.0,
+          "total": 7800.0
         }
       ]
     },
