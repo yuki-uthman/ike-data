@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T09:16:18Z",
-  "openCount": 235,
-  "openTotal": 2819019.2,
-  "quotationCount": 158,
-  "quotationTotal": 1830138.75,
+  "generatedAt": "2026-12-24T09:31:16Z",
+  "openCount": 236,
+  "openTotal": 2821419.2,
+  "quotationCount": 159,
+  "quotationTotal": 1832538.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -725,12 +725,31 @@
     },
     {
       "date": "2026-12-24",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 2400.0,
+      "total": 2400.0
     }
   ],
   "quotations": [
+    {
+      "id": 1323,
+      "ref": "S01327",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-24",
+      "expires": "2027-01-23",
+      "total": 2400.0,
+      "settled": 0.0,
+      "outstanding": 2400.0,
+      "lines": [
+        {
+          "name": "[70178] Bunk Bed with 2 Plywood",
+          "qty": 1.0,
+          "total": 2400.0
+        }
+      ]
+    },
     {
       "id": 1312,
       "ref": "S01316",
