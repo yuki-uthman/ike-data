@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T09:01:27Z",
+  "generatedAt": "2026-12-24T09:16:08Z",
   "cash": {
-    "total": 65.0,
-    "count": 2
+    "total": 74.0,
+    "count": 3
   },
   "transfer": {
     "total": 1920.0,
@@ -121,6 +121,22 @@
           "total": 15.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 000956",
+      "customer": "Walk-in",
+      "amount": 9.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "14:13",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[5069] Aluminium Foil Container Round 5069 Loose",
+          "qty": 3.0,
+          "total": 9.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
@@ -139,8 +155,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 2,
-      "total": 65.0
+      "count": 3,
+      "total": 74.0
     }
   ],
   "cashOut": {
@@ -150,7 +166,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 7051.0,
-    "expectedClosing": 7116.0,
+    "expectedClosing": 7125.0,
     "counted": null,
     "difference": null,
     "closed": false,
