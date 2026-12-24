@@ -24376,10 +24376,10 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T15:15:48Z",
+      "generatedAt": "2026-12-24T15:31:06Z",
       "pos": {
-        "total": 193.0,
-        "count": 4
+        "total": 223.0,
+        "count": 5
       },
       "regularSales": {
         "total": 8445.0,
@@ -24390,8 +24390,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2318.0,
-        "count": 6
+        "total": 2348.0,
+        "count": 7
       },
       "transfer": {
         "total": 6320.0,
@@ -24603,6 +24603,22 @@
           ]
         },
         {
+          "ref": "Ike - 000958",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:27",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Hanger Plastic A17 - Bundle (6pcs)",
+              "qty": 1.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000954",
           "customer": "Walk-in",
           "amount": 15.0,
@@ -24642,7 +24658,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 9369.0,
+        "expectedClosing": 9399.0,
         "counted": null,
         "difference": null,
         "closed": false,
