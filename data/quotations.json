@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T15:46:01Z",
+  "generatedAt": "2026-12-24T16:01:34Z",
   "openCount": 236,
-  "openTotal": 2822619.2,
+  "openTotal": 2822319.2,
   "quotationCount": 159,
-  "quotationTotal": 1833738.75,
+  "quotationTotal": 1833438.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -720,8 +720,8 @@
     {
       "date": "2026-12-23",
       "count": 3,
-      "outstanding": 24540.0,
-      "total": 24540.0
+      "outstanding": 24240.0,
+      "total": 24240.0
     },
     {
       "date": "2026-12-24",
@@ -758,9 +758,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-23",
       "expires": "2027-01-22",
-      "total": 22700.0,
+      "total": 22400.0,
       "settled": 0.0,
-      "outstanding": 22700.0,
+      "outstanding": 22400.0,
       "lines": [
         {
           "name": "[RD8-GRY-DSP-1950-X02] #RD8 Gray Double Side Perforated 1950mm x2",
@@ -776,6 +776,11 @@
           "name": "[70216] RD8 Price Border Strip White 900mm (875)",
           "qty": 60.0,
           "total": 1500.0
+        },
+        {
+          "name": "Discount",
+          "qty": 1.0,
+          "total": -300.0
         }
       ]
     },
