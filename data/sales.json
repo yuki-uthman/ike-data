@@ -24376,14 +24376,14 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T11:45:49Z",
+      "generatedAt": "2026-12-24T12:01:21Z",
       "pos": {
         "total": 193.0,
         "count": 4
       },
       "regularSales": {
-        "total": 5820.0,
-        "count": 6
+        "total": 7820.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 3600.0,
@@ -24394,8 +24394,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 4320.0,
-        "count": 5
+        "total": 6320.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -24415,6 +24415,22 @@
               "name": "[70178] Bunk Bed with 2 Plywood",
               "qty": 1.0,
               "total": 2400.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01075",
+          "customer": "MS Resorts Rentals PVT LTD",
+          "amount": 2000.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "16:58",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70143] Hook Slat 6\"",
+              "qty": 200.0,
+              "total": 2000.0
             }
           ]
         },
