@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T08:46:02Z",
-  "openCount": 236,
-  "openTotal": 2819439.2,
+  "generatedAt": "2026-12-24T09:01:41Z",
+  "openCount": 235,
+  "openTotal": 2819019.2,
   "quotationCount": 158,
   "quotationTotal": 1830138.75,
-  "orderCount": 78,
-  "orderTotal": 989300.45,
+  "orderCount": 77,
+  "orderTotal": 988880.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -725,31 +725,12 @@
     },
     {
       "date": "2026-12-24",
-      "count": 1,
-      "outstanding": 420.0,
-      "total": 420.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1322,
-      "ref": "S01326",
-      "kind": "order",
-      "customer": "Blooms Supplies",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-24",
-      "expires": "2027-01-23",
-      "total": 420.0,
-      "settled": 0.0,
-      "outstanding": 420.0,
-      "lines": [
-        {
-          "name": "[56296] Milkshake Powder Cookies & Cream",
-          "qty": 2.0,
-          "total": 420.0
-        }
-      ]
-    },
     {
       "id": 1312,
       "ref": "S01316",
