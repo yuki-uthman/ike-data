@@ -24376,10 +24376,10 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T16:31:05Z",
+      "generatedAt": "2026-12-24T16:45:53Z",
       "pos": {
-        "total": 223.0,
-        "count": 5
+        "total": 463.0,
+        "count": 7
       },
       "regularSales": {
         "total": 8445.0,
@@ -24390,8 +24390,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2348.0,
-        "count": 7
+        "total": 2588.0,
+        "count": 9
       },
       "transfer": {
         "total": 6320.0,
@@ -24540,6 +24540,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01077 (Ike - 000960)",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 210.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:34",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70099] Cake Cup Paper 8.5cm 1000pcs",
+              "qty": 3.0,
+              "total": 210.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000955",
           "customer": "Walk-in",
           "amount": 100.0,
@@ -24603,6 +24619,22 @@
           ]
         },
         {
+          "ref": "Ike - 000959",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:32",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Softergent Lavender Lily (Purple) (700 gr)",
+              "qty": 1.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000958",
           "customer": "Walk-in",
           "amount": 30.0,
@@ -24658,7 +24690,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 9399.0,
+        "expectedClosing": 9639.0,
         "counted": null,
         "difference": null,
         "closed": false,
