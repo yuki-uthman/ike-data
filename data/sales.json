@@ -24376,10 +24376,10 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T16:45:53Z",
+      "generatedAt": "2026-12-24T17:01:20Z",
       "pos": {
-        "total": 463.0,
-        "count": 7
+        "total": 580.0,
+        "count": 9
       },
       "regularSales": {
         "total": 8445.0,
@@ -24390,8 +24390,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2588.0,
-        "count": 9
+        "total": 2705.0,
+        "count": 11
       },
       "transfer": {
         "total": 6320.0,
@@ -24572,6 +24572,22 @@
           ]
         },
         {
+          "ref": "Ike - 000961",
+          "customer": "Walk-in",
+          "amount": 90.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:59",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Hanger Plastic A17 - Bundle (6pcs)",
+              "qty": 3.0,
+              "total": 90.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000957",
           "customer": "Walk-in",
           "amount": 69.0,
@@ -24651,6 +24667,22 @@
           ]
         },
         {
+          "ref": "Ike - 000962",
+          "customer": "Walk-in",
+          "amount": 27.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:00",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[09805] Towel 042-0980 30*30cm",
+              "qty": 3.0,
+              "total": 27.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000954",
           "customer": "Walk-in",
           "amount": 15.0,
@@ -24690,7 +24722,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 9639.0,
+        "expectedClosing": 9756.0,
         "counted": null,
         "difference": null,
         "closed": false,
