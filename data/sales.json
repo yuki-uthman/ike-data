@@ -24376,22 +24376,22 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T17:01:20Z",
+      "generatedAt": "2026-12-24T17:15:50Z",
       "pos": {
-        "total": 580.0,
-        "count": 9
+        "total": 583.0,
+        "count": 10
       },
       "regularSales": {
-        "total": 8445.0,
-        "count": 8
+        "total": 13945.0,
+        "count": 9
       },
       "pendingQuotations": {
         "total": 3600.0,
         "count": 1
       },
       "cash": {
-        "total": 2705.0,
-        "count": 11
+        "total": 8208.0,
+        "count": 13
       },
       "transfer": {
         "total": 6320.0,
@@ -24402,6 +24402,27 @@
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01078",
+          "customer": "Matheen",
+          "amount": 5500.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:06",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70183] Mattress Spring 91x190x20cm N-M02032",
+              "qty": 2.0,
+              "total": 3100.0
+            },
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 1.0,
+              "total": 2400.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01073",
           "customer": "Ahmed Rishwan",
@@ -24713,6 +24734,22 @@
               "total": 9.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 000963",
+          "customer": "Walk-in",
+          "amount": 3.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:11",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[BC96B] Bagasse Clamshell 9\"X6\" Loose",
+              "qty": 1.0,
+              "total": 3.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24722,7 +24759,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 9756.0,
+        "expectedClosing": 15259.0,
         "counted": null,
         "difference": null,
         "closed": false,
