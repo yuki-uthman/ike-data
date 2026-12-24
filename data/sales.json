@@ -24376,32 +24376,48 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T09:31:06Z",
+      "generatedAt": "2026-12-24T09:45:49Z",
       "pos": {
         "total": 124.0,
         "count": 3
       },
       "regularSales": {
-        "total": 1870.0,
-        "count": 4
+        "total": 4270.0,
+        "count": 5
       },
       "pendingQuotations": {
-        "total": 2400.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 74.0,
         "count": 3
       },
       "transfer": {
-        "total": 1920.0,
-        "count": 4
+        "total": 4320.0,
+        "count": 5
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01073",
+          "customer": "Ahmed Rishwan",
+          "amount": 2400.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:36",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70178] Bunk Bed with 2 Plywood",
+              "qty": 1.0,
+              "total": 2400.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01070",
           "customer": "Lucky Way / H-1",
