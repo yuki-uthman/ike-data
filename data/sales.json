@@ -24376,26 +24376,26 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T06:15:52Z",
+      "generatedAt": "2026-12-24T06:31:05Z",
       "pos": {
         "total": 115.0,
         "count": 2
       },
       "regularSales": {
-        "total": 900.0,
-        "count": 1
+        "total": 1450.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 15.0,
-        "count": 1
+        "total": 65.0,
+        "count": 2
       },
       "transfer": {
-        "total": 1000.0,
-        "count": 2
+        "total": 1500.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24419,6 +24419,27 @@
           ]
         },
         {
+          "ref": "INV/2026/01071",
+          "customer": "Ubuntu",
+          "amount": 500.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:21",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Top Kokoa Salted Caramel 1kg",
+              "qty": 1.0,
+              "total": 300.0
+            },
+            {
+              "name": "Top Kokoa Hokkaido White Chocolate 1kg",
+              "qty": 1.0,
+              "total": 250.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000955",
           "customer": "Walk-in",
           "amount": 100.0,
@@ -24431,6 +24452,27 @@
               "name": "[02228] Paper Cup 6oz (Bundle)",
               "qty": 4.0,
               "total": 100.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01071",
+          "customer": "Ubuntu",
+          "amount": 50.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "11:22",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Top Kokoa Salted Caramel 1kg",
+              "qty": 1.0,
+              "total": 300.0
+            },
+            {
+              "name": "Top Kokoa Hokkaido White Chocolate 1kg",
+              "qty": 1.0,
+              "total": 250.0
             }
           ]
         },
@@ -24458,7 +24500,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 7066.0,
+        "expectedClosing": 7116.0,
         "counted": null,
         "difference": null,
         "closed": false,
