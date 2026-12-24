@@ -24376,7 +24376,7 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T17:45:45Z",
+      "generatedAt": "2026-12-24T18:01:14Z",
       "pos": {
         "total": 598.0,
         "count": 11
@@ -24784,9 +24784,9 @@
       "till": {
         "opening": 7051.0,
         "expectedClosing": 3274.0,
-        "counted": null,
-        "difference": null,
-        "closed": false,
+        "counted": 3274.0,
+        "difference": 0.0,
+        "closed": true,
         "sessionCount": 1
       }
     }

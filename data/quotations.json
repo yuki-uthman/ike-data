@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T17:45:54Z",
+  "generatedAt": "2026-12-24T18:01:23Z",
   "openCount": 236,
   "openTotal": 2822319.2,
   "quotationCount": 159,
@@ -754,7 +754,7 @@
       "id": 1312,
       "ref": "S01316",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "Palminvestments Maldives",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-23",
       "expires": "2027-01-22",
