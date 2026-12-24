@@ -24376,22 +24376,22 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T15:01:21Z",
+      "generatedAt": "2026-12-24T15:15:48Z",
       "pos": {
         "total": 193.0,
         "count": 4
       },
       "regularSales": {
-        "total": 7820.0,
-        "count": 7
+        "total": 8445.0,
+        "count": 8
       },
       "pendingQuotations": {
         "total": 3600.0,
         "count": 1
       },
       "cash": {
-        "total": 1693.0,
-        "count": 5
+        "total": 2318.0,
+        "count": 6
       },
       "transfer": {
         "total": 6320.0,
@@ -24473,6 +24473,32 @@
               "name": "Willie Wafer Chocolate Stick - Case (6 bundles, 40 gr)",
               "qty": 2.0,
               "total": 900.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01076",
+          "customer": "Sales",
+          "amount": 625.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:11",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70150] Hook Slat Double 8\"",
+              "qty": 10.0,
+              "total": 300.0
+            },
+            {
+              "name": "[86096] Hook Slat White 10\"",
+              "qty": 5.0,
+              "total": 175.0
+            },
+            {
+              "name": "[43079] Hook Slat White 6\"",
+              "qty": 10.0,
+              "total": 150.0
             }
           ]
         },
@@ -24616,7 +24642,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 7051.0,
-        "expectedClosing": 8744.0,
+        "expectedClosing": 9369.0,
         "counted": null,
         "difference": null,
         "closed": false,
