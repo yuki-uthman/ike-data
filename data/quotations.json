@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-24T11:31:22Z",
-  "openCount": 235,
-  "openTotal": 2819019.2,
-  "quotationCount": 158,
-  "quotationTotal": 1830138.75,
+  "generatedAt": "2026-12-24T11:45:59Z",
+  "openCount": 236,
+  "openTotal": 2822619.2,
+  "quotationCount": 159,
+  "quotationTotal": 1833738.75,
   "orderCount": 77,
   "orderTotal": 988880.45,
   "days": [
@@ -725,12 +725,31 @@
     },
     {
       "date": "2026-12-24",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 3600.0,
+      "total": 3600.0
     }
   ],
   "quotations": [
+    {
+      "id": 1325,
+      "ref": "S01329",
+      "kind": "quotation",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-24",
+      "expires": "2027-01-23",
+      "total": 3600.0,
+      "settled": 0.0,
+      "outstanding": 3600.0,
+      "lines": [
+        {
+          "name": "[43381] Glass Ocean Sensation Rock B21607 205ml",
+          "qty": 200.0,
+          "total": 3600.0
+        }
+      ]
+    },
     {
       "id": 1312,
       "ref": "S01316",
