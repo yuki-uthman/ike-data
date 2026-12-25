@@ -24379,32 +24379,58 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T15:15:45Z",
+      "generatedAt": "2026-12-25T15:31:07Z",
       "pos": {
-        "total": 352.0,
-        "count": 3
+        "total": 382.0,
+        "count": 4
       },
       "regularSales": {
-        "total": 10045.0,
-        "count": 2
-      },
-      "pendingQuotations": {
-        "total": 10040.0,
-        "count": 1
-      },
-      "cash": {
-        "total": 257.0,
+        "total": 20085.0,
         "count": 3
       },
+      "pendingQuotations": {
+        "total": 0,
+        "count": 0
+      },
+      "cash": {
+        "total": 287.0,
+        "count": 4
+      },
       "transfer": {
-        "total": 10140.0,
-        "count": 2
+        "total": 20180.0,
+        "count": 3
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01081",
+          "customer": "Izuna Trade L-6",
+          "amount": 10040.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:24",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 5.0,
+              "total": 4990.0
+            },
+            {
+              "name": "[83185-C500] Aluminium Foil Box 83185 (Case 500pcs)",
+              "qty": 2.0,
+              "total": 4700.0
+            },
+            {
+              "name": "Hanger Plastic C1-10 (Case 120pcs)",
+              "qty": 1.0,
+              "total": 350.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01079",
           "customer": "Palminvestments Maldives",
@@ -24495,6 +24521,22 @@
           ]
         },
         {
+          "ref": "Ike - 000968",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:20",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Softergent Rosy Pink (700 gr)",
+              "qty": 1.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000967",
           "customer": "Walk-in",
           "amount": 18.0,
@@ -24518,7 +24560,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3274.0,
-        "expectedClosing": 3531.0,
+        "expectedClosing": 3561.0,
         "counted": null,
         "difference": null,
         "closed": false,
