@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T17:45:48Z",
+  "generatedAt": "2026-12-25T18:01:14Z",
   "cash": {
     "total": 976.0,
     "count": 10
@@ -302,16 +302,24 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 1000.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "aisha mam take",
+      "amount": 1000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:50"
+    }
+  ],
   "till": {
     "opening": 3274.0,
-    "expectedClosing": 4250.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 3250.0,
+    "counted": 3251.0,
+    "difference": 1.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
