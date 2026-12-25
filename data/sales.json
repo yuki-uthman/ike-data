@@ -24379,10 +24379,10 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T17:01:17Z",
+      "generatedAt": "2026-12-25T17:15:48Z",
       "pos": {
-        "total": 541.0,
-        "count": 8
+        "total": 621.0,
+        "count": 9
       },
       "regularSales": {
         "total": 20535.0,
@@ -24393,8 +24393,8 @@
         "count": 0
       },
       "cash": {
-        "total": 896.0,
-        "count": 9
+        "total": 976.0,
+        "count": 10
       },
       "transfer": {
         "total": 20180.0,
@@ -24537,6 +24537,22 @@
           ]
         },
         {
+          "ref": "Ike - 000973",
+          "customer": "Walk-in",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:09",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Paper straw 12 mm 100 pcs(bundle)",
+              "qty": 1.0,
+              "total": 80.0
+            }
+          ]
+        },
+        {
           "ref": "INV/2026/01080",
           "customer": "United Huvadhoo Holding PVT LTD",
           "amount": 45.0,
@@ -24640,7 +24656,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3274.0,
-        "expectedClosing": 4170.0,
+        "expectedClosing": 4250.0,
         "counted": null,
         "difference": null,
         "closed": false,
