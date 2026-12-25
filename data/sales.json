@@ -24379,10 +24379,10 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T17:31:05Z",
+      "generatedAt": "2026-12-25T17:45:48Z",
       "pos": {
-        "total": 621.0,
-        "count": 9
+        "total": 865.0,
+        "count": 10
       },
       "regularSales": {
         "total": 20535.0,
@@ -24397,8 +24397,8 @@
         "count": 10
       },
       "transfer": {
-        "total": 20180.0,
-        "count": 3
+        "total": 20424.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24475,6 +24475,27 @@
               "name": "[3044] Mix-Lah Cheese Foam Powder 500g",
               "qty": 3.0,
               "total": 450.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000974",
+          "customer": "Walk-in",
+          "amount": 244.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:32",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02197] Bath towel",
+              "qty": 1.0,
+              "total": 129.0
+            },
+            {
+              "name": "[88182] Towel 126-23 Bath 70*140cm",
+              "qty": 1.0,
+              "total": 115.0
             }
           ]
         },
