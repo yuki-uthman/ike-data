@@ -24379,22 +24379,22 @@
     },
     {
       "date": "2026-12-25",
-      "generatedAt": "2026-12-25T12:31:06Z",
+      "generatedAt": "2026-12-25T12:45:44Z",
       "pos": {
-        "total": 334.0,
-        "count": 2
+        "total": 352.0,
+        "count": 3
       },
       "regularSales": {
-        "total": 10000.0,
-        "count": 1
+        "total": 10045.0,
+        "count": 2
       },
       "pendingQuotations": {
         "total": 0,
         "count": 0
       },
       "cash": {
-        "total": 194.0,
-        "count": 1
+        "total": 257.0,
+        "count": 3
       },
       "transfer": {
         "total": 10140.0,
@@ -24477,6 +24477,38 @@
               "total": 140.0
             }
           ]
+        },
+        {
+          "ref": "INV/2026/01080",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 45.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:42",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70053] Bamboo Skewer 8\"/20cm MTL",
+              "qty": 1.0,
+              "total": 45.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000967",
+          "customer": "Walk-in",
+          "amount": 18.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:34",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70065] Sponges 5pcs YQE07",
+              "qty": 1.0,
+              "total": 18.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -24486,7 +24518,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3274.0,
-        "expectedClosing": 3468.0,
+        "expectedClosing": 3531.0,
         "counted": null,
         "difference": null,
         "closed": false,
