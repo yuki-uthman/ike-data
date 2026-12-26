@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-26T09:15:57Z",
+  "generatedAt": "2026-12-26T09:31:13Z",
   "openCount": 237,
-  "openTotal": 2820269.2,
+  "openTotal": 2822677.2,
   "quotationCount": 159,
-  "quotationTotal": 1818988.75,
+  "quotationTotal": 1821396.75,
   "orderCount": 78,
   "orderTotal": 1001280.45,
   "days": [
@@ -701,9 +701,9 @@
     },
     {
       "date": "2026-12-20",
-      "count": 3,
-      "outstanding": 9700.0,
-      "total": 9700.0
+      "count": 2,
+      "outstanding": 8250.0,
+      "total": 8250.0
     },
     {
       "date": "2026-12-21",
@@ -737,9 +737,9 @@
     },
     {
       "date": "2026-12-26",
-      "count": 1,
-      "outstanding": 7950.0,
-      "total": 7950.0
+      "count": 2,
+      "outstanding": 11808.0,
+      "total": 11808.0
     }
   ],
   "quotations": [
@@ -774,6 +774,45 @@
           "name": "Paper Straw 8mm (Case 5000pcs)",
           "qty": 1.0,
           "total": 1200.0
+        }
+      ]
+    },
+    {
+      "id": 1334,
+      "ref": "S01338",
+      "kind": "quotation",
+      "customer": "Finifen Rose  I-2",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-26",
+      "expires": "2027-01-25",
+      "total": 3858.0,
+      "settled": 0.0,
+      "outstanding": 3858.0,
+      "lines": [
+        {
+          "name": "Paper Straw 8mm (Case 5000pcs)",
+          "qty": 1.0,
+          "total": 1200.0
+        },
+        {
+          "name": "Paper Straw Wrapped 12mm (Case 2000pcs)",
+          "qty": 1.0,
+          "total": 1200.0
+        },
+        {
+          "name": "Better Fun Bites - Case (6 bundles, 100 gr)",
+          "qty": 2.0,
+          "total": 658.0
+        },
+        {
+          "name": "Better Sandwich Biscuit - Case (12 bundles, 23 gr)",
+          "qty": 1.0,
+          "total": 350.0
+        },
+        {
+          "name": "Willie Wafer Chocolate Stick - Case (6 bundles, 40 gr)",
+          "qty": 1.0,
+          "total": 450.0
         }
       ]
     },
@@ -922,25 +961,6 @@
           "name": "[70161] Vegetable Rack 4 Square Baskets",
           "qty": 1.0,
           "total": 2850.0
-        }
-      ]
-    },
-    {
-      "id": 1296,
-      "ref": "S01300",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-20",
-      "expires": "2027-01-19",
-      "total": 1450.0,
-      "settled": 0.0,
-      "outstanding": 1450.0,
-      "lines": [
-        {
-          "name": "Black Base Container 16oz (Case 300pcs)",
-          "qty": 1.0,
-          "total": 1450.0
         }
       ]
     },

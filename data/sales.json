@@ -24300,32 +24300,48 @@
     },
     {
       "date": "2026-12-26",
-      "generatedAt": "2026-12-26T09:15:47Z",
+      "generatedAt": "2026-12-26T09:31:04Z",
       "pos": {
         "total": 100.0,
         "count": 1
       },
       "regularSales": {
-        "total": 420.0,
-        "count": 1
+        "total": 1870.0,
+        "count": 2
       },
       "pendingQuotations": {
-        "total": 7950.0,
-        "count": 1
+        "total": 11808.0,
+        "count": 2
       },
       "cash": {
         "total": 100.0,
         "count": 1
       },
       "transfer": {
-        "total": 420.0,
-        "count": 1
+        "total": 1870.0,
+        "count": 2
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01084",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 1450.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:26",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Black Base Container 16oz (Case 300pcs)",
+              "qty": 1.0,
+              "total": 1450.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01083",
           "customer": "Trade Maldives Pvt Ltd",
