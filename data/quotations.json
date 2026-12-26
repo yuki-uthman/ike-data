@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-26T06:15:57Z",
+  "generatedAt": "2026-12-26T06:31:34Z",
   "openCount": 237,
   "openTotal": 2820269.2,
   "quotationCount": 159,
@@ -761,11 +761,6 @@
           "total": 2400.0
         },
         {
-          "name": "Paper Straw Wrapped 8mm (Case 3000pcs)",
-          "qty": 1.0,
-          "total": 1200.0
-        },
-        {
           "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
           "qty": 1.0,
           "total": 950.0
@@ -774,6 +769,11 @@
           "name": "[02532] Printer roll",
           "qty": 250.0,
           "total": 3400.0
+        },
+        {
+          "name": "Paper Straw 8mm (Case 5000pcs)",
+          "qty": 1.0,
+          "total": 1200.0
         }
       ]
     },
