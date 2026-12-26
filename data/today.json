@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T17:45:52Z",
+  "generatedAt": "2026-12-26T18:01:13Z",
   "cash": {
     "total": 1894.0,
     "count": 8
@@ -389,9 +389,9 @@
   "till": {
     "opening": 3251.0,
     "expectedClosing": 5115.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "counted": 5115.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
