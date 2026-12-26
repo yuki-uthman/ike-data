@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T12:01:18Z",
+  "generatedAt": "2026-12-26T12:15:51Z",
   "cash": {
-    "total": 600.0,
-    "count": 4
+    "total": 1600.0,
+    "count": 5
   },
   "transfer": {
     "total": 8608.0,
@@ -111,6 +111,27 @@
       ]
     },
     {
+      "ref": "INV/2026/01089",
+      "customer": "Sales",
+      "amount": 1000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "17:03",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Hanger Plastic A17 (Case 144pcs)",
+          "qty": 1.0,
+          "total": 550.0
+        },
+        {
+          "name": "Willie Wafer Chocolate Stick - Case (6 bundles, 40 gr)",
+          "qty": 1.0,
+          "total": 450.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01083",
       "customer": "Trade Maldives Pvt Ltd",
       "amount": 420.0,
@@ -211,8 +232,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 4,
-      "total": 600.0
+      "count": 5,
+      "total": 1600.0
     }
   ],
   "cashOut": {
@@ -222,7 +243,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 3251.0,
-    "expectedClosing": 3851.0,
+    "expectedClosing": 4851.0,
     "counted": null,
     "difference": null,
     "closed": false,
