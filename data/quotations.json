@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-26T17:01:28Z",
-  "openCount": 239,
-  "openTotal": 2825254.2,
+  "generatedAt": "2026-12-26T17:16:01Z",
+  "openCount": 238,
+  "openTotal": 2823404.2,
   "quotationCount": 160,
   "quotationTotal": 1822123.75,
-  "orderCount": 79,
-  "orderTotal": 1003130.45,
+  "orderCount": 78,
+  "orderTotal": 1001280.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -737,9 +737,9 @@
     },
     {
       "date": "2026-12-26",
-      "count": 4,
-      "outstanding": 14385.0,
-      "total": 14385.0
+      "count": 3,
+      "outstanding": 12535.0,
+      "total": 12535.0
     }
   ],
   "quotations": [
@@ -808,25 +808,6 @@
           "name": "[A16] Plastic Container A16",
           "qty": 500.0,
           "total": 1500.0
-        }
-      ]
-    },
-    {
-      "id": 1344,
-      "ref": "S01348",
-      "kind": "order",
-      "customer": "Usfas Cafe L-5",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-26",
-      "expires": "2027-01-25",
-      "total": 1850.0,
-      "settled": 0.0,
-      "outstanding": 1850.0,
-      "lines": [
-        {
-          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
-          "qty": 1.0,
-          "total": 1850.0
         }
       ]
     },
