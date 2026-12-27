@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-27T04:31:16Z",
-  "openCount": 239,
-  "openTotal": 2825304.2,
-  "quotationCount": 161,
-  "quotationTotal": 1824023.75,
+  "generatedAt": "2026-12-27T04:45:58Z",
+  "openCount": 238,
+  "openTotal": 2824779.2,
+  "quotationCount": 160,
+  "quotationTotal": 1823498.75,
   "orderCount": 78,
   "orderTotal": 1001280.45,
   "days": [
@@ -737,9 +737,9 @@
     },
     {
       "date": "2026-12-26",
-      "count": 3,
-      "outstanding": 12535.0,
-      "total": 12535.0
+      "count": 2,
+      "outstanding": 12010.0,
+      "total": 12010.0
     },
     {
       "date": "2026-12-27",
@@ -833,25 +833,6 @@
           "name": "[A16] Plastic Container A16",
           "qty": 500.0,
           "total": 1500.0
-        }
-      ]
-    },
-    {
-      "id": 1335,
-      "ref": "S01339",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-26",
-      "expires": "2027-01-25",
-      "total": 525.0,
-      "settled": 0.0,
-      "outstanding": 525.0,
-      "lines": [
-        {
-          "name": "[R750-B50] Plastic Container R750 (Bundle 50pcs)",
-          "qty": 3.0,
-          "total": 525.0
         }
       ]
     },

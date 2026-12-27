@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:31:03Z",
+  "generatedAt": "2026-12-27T04:45:47Z",
   "cash": {
     "total": 0,
     "count": 0
   },
   "transfer": {
-    "total": 630.0,
-    "count": 1
+    "total": 1362.0,
+    "count": 3
   },
   "other": {
     "total": 0,
@@ -31,14 +31,57 @@
           "total": 630.0
         }
       ]
+    },
+    {
+      "ref": "INV/2026/01095",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 525.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "09:45",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[R750-B50] Plastic Container R750 (Bundle 50pcs)",
+          "qty": 3.0,
+          "total": 525.0
+        }
+      ]
+    },
+    {
+      "ref": "Ike - 000981",
+      "customer": "Walk-in",
+      "amount": 207.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "09:34",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70029] Rain Coat Bunny#1",
+          "qty": 2.0,
+          "total": 178.0
+        },
+        {
+          "name": "[01903] Laundry Bag Mesh 30*30*46cm",
+          "qty": 1.0,
+          "total": 29.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
+      "count": 2,
+      "total": 1155.0
+    },
+    {
+      "name": "Bank Transfer",
+      "method": "transfer",
       "count": 1,
-      "total": 630.0
+      "total": 207.0
     }
   ],
   "cashOut": {
