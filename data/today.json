@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T15:45:44Z",
+  "generatedAt": "2026-12-27T16:01:15Z",
   "cash": {
-    "total": 5156.0,
-    "count": 3
+    "total": 10146.0,
+    "count": 5
   },
   "transfer": {
     "total": 4882.0,
@@ -44,6 +44,58 @@
           "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
           "qty": 12.0,
           "total": 0.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01101",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 3100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:57",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[A16] Plastic Container A16",
+          "qty": 500.0,
+          "total": 1500.0
+        },
+        {
+          "name": "[10007] Plastic Container T2 [case]",
+          "qty": 1.0,
+          "total": 1000.0
+        },
+        {
+          "name": "[10001] Wrapping Paper 12\" (Thoum) 1000pcs",
+          "qty": 1.0,
+          "total": 600.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01100",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 1890.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:56",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[MACHA100] Macha Green Tea 100g",
+          "qty": 4.0,
+          "total": 960.0
+        },
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 3.0,
+          "total": 630.0
+        },
+        {
+          "name": "Paprika Powder",
+          "qty": 2.0,
+          "total": 300.0
         }
       ]
     },
@@ -195,8 +247,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 3,
-      "total": 5156.0
+      "count": 5,
+      "total": 10146.0
     },
     {
       "name": "Bank",
@@ -212,13 +264,21 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 100.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Tea money 5 days--Jaffar",
+      "amount": 100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:52"
+    }
+  ],
   "till": {
     "opening": 5115.0,
-    "expectedClosing": 10271.0,
+    "expectedClosing": 15161.0,
     "counted": null,
     "difference": null,
     "closed": false,
