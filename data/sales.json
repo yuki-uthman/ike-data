@@ -24338,10 +24338,10 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T17:15:49Z",
+      "generatedAt": "2026-12-27T17:31:02Z",
       "pos": {
-        "total": 355.0,
-        "count": 4
+        "total": 742.0,
+        "count": 8
       },
       "regularSales": {
         "total": 14705.0,
@@ -24352,12 +24352,12 @@
         "count": 5
       },
       "cash": {
-        "total": 10178.0,
-        "count": 6
+        "total": 10256.0,
+        "count": 8
       },
       "transfer": {
-        "total": 4882.0,
-        "count": 6
+        "total": 5191.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24559,6 +24559,38 @@
           ]
         },
         {
+          "ref": "Ike - 000988",
+          "customer": "Walk-in",
+          "amount": 159.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:25",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01894] Mosquito Racket 47*19cm #JY-666",
+              "qty": 1.0,
+              "total": 159.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000985",
+          "customer": "Walk-in",
+          "amount": 150.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:17",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[A16] Plastic Container A16",
+              "qty": 50.0,
+              "total": 150.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000983",
           "customer": "Walk-in",
           "amount": 110.0,
@@ -24571,6 +24603,38 @@
               "name": "Bagasse Plate 9\" Geo Peck",
               "qty": 1.0,
               "total": 110.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000986",
+          "customer": "Walk-in",
+          "amount": 43.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:24",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70056] Basin 1041",
+              "qty": 1.0,
+              "total": 43.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000987",
+          "customer": "Walk-in",
+          "amount": 35.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:24",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02105] Essential Oil Lavender 10ml#7",
+              "qty": 1.0,
+              "total": 35.0
             }
           ]
         },
@@ -24629,7 +24693,7 @@
       ],
       "till": {
         "opening": 5115.0,
-        "expectedClosing": 3193.0,
+        "expectedClosing": 3271.0,
         "counted": null,
         "difference": null,
         "closed": false,
