@@ -24338,14 +24338,14 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T05:37:32Z",
+      "generatedAt": "2026-12-27T05:45:46Z",
       "pos": {
         "total": 207.0,
         "count": 1
       },
       "regularSales": {
-        "total": 1155.0,
-        "count": 2
+        "total": 1655.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 3100.0,
@@ -24356,8 +24356,8 @@
         "count": 0
       },
       "transfer": {
-        "total": 1362.0,
-        "count": 3
+        "total": 1862.0,
+        "count": 4
       },
       "other": {
         "total": 0,
@@ -24393,6 +24393,22 @@
               "name": "[R750-B50] Plastic Container R750 (Bundle 50pcs)",
               "qty": 3.0,
               "total": 525.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01096",
+          "customer": "Victorious Cafe",
+          "amount": 500.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:40",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
+              "qty": 2.0,
+              "total": 500.0
             }
           ]
         },
