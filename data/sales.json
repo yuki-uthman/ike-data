@@ -24338,14 +24338,14 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T09:45:46Z",
+      "generatedAt": "2026-12-27T10:01:12Z",
       "pos": {
         "total": 213.0,
         "count": 2
       },
       "regularSales": {
-        "total": 6695.0,
-        "count": 4
+        "total": 8495.0,
+        "count": 5
       },
       "pendingQuotations": {
         "total": 3100.0,
@@ -24356,8 +24356,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 1862.0,
-        "count": 4
+        "total": 3662.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24392,6 +24392,22 @@
               "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
               "qty": 12.0,
               "total": 0.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01098",
+          "customer": "Multi-Line Investment Pvt Ltd",
+          "amount": 1800.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:53",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70175] 51 Warehouse Rack White Medium",
+              "qty": 1.0,
+              "total": 1800.0
             }
           ]
         },
