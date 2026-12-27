@@ -24338,14 +24338,14 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T04:16:05Z",
+      "generatedAt": "2026-12-27T04:31:03Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 630.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 1900.0,
@@ -24356,14 +24356,31 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 630.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01094",
+          "customer": "Blooms Supplies",
+          "amount": 630.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:20",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[56296] Milkshake Powder Cookies & Cream",
+              "qty": 3.0,
+              "total": 630.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
