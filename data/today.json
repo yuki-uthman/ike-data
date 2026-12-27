@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T17:31:02Z",
+  "generatedAt": "2026-12-27T17:45:46Z",
   "cash": {
     "total": 10256.0,
     "count": 8
@@ -344,8 +344,8 @@
     }
   ],
   "cashOut": {
-    "total": 12100.0,
-    "count": 2
+    "total": 12620.0,
+    "count": 3
   },
   "cashOutTransactions": [
     {
@@ -354,6 +354,13 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "21:42"
+    },
+    {
+      "reason": "Engine oil--ASRAF",
+      "amount": 520.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:34"
     },
     {
       "reason": "Tea money 5 days--Jaffar",
@@ -365,7 +372,7 @@
   ],
   "till": {
     "opening": 5115.0,
-    "expectedClosing": 3271.0,
+    "expectedClosing": 2751.0,
     "counted": null,
     "difference": null,
     "closed": false,
