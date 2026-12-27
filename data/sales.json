@@ -24338,22 +24338,22 @@
     },
     {
       "date": "2026-12-27",
-      "generatedAt": "2026-12-27T11:01:16Z",
+      "generatedAt": "2026-12-27T11:15:46Z",
       "pos": {
-        "total": 213.0,
-        "count": 2
+        "total": 323.0,
+        "count": 3
       },
       "regularSales": {
         "total": 8495.0,
         "count": 5
       },
       "pendingQuotations": {
-        "total": 3100.0,
-        "count": 2
+        "total": 5810.0,
+        "count": 4
       },
       "cash": {
-        "total": 5046.0,
-        "count": 2
+        "total": 5156.0,
+        "count": 3
       },
       "transfer": {
         "total": 3662.0,
@@ -24481,6 +24481,22 @@
           ]
         },
         {
+          "ref": "Ike - 000983",
+          "customer": "Walk-in",
+          "amount": 110.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "16:07",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Geo Peck",
+              "qty": 1.0,
+              "total": 110.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000982",
           "customer": "Walk-in",
           "amount": 6.0,
@@ -24504,7 +24520,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 5115.0,
-        "expectedClosing": 10161.0,
+        "expectedClosing": 10271.0,
         "counted": null,
         "difference": null,
         "closed": false,
