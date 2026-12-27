@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T06:15:45Z",
+  "generatedAt": "2026-12-27T06:31:02Z",
   "cash": {
-    "total": 0,
-    "count": 0
+    "total": 5040.0,
+    "count": 1
   },
   "transfer": {
     "total": 1862.0,
@@ -16,6 +16,37 @@
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01097",
+      "customer": "Mr.Tek3",
+      "amount": 5040.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:24",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "2C Black Steel Barrier 900mm",
+          "qty": 60.0,
+          "total": 3300.0
+        },
+        {
+          "name": "[RD8-WHT-SHTOP-700] RD8 White Shelf Top 700x300mm",
+          "qty": 6.0,
+          "total": 1590.0
+        },
+        {
+          "name": "[70216] RD8 Price Border Strip White 900mm (875)",
+          "qty": 6.0,
+          "total": 150.0
+        },
+        {
+          "name": "[RD8-WHT-CLIP-300] RD8 White Clip 300mm",
+          "qty": 12.0,
+          "total": 0.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01094",
       "customer": "Blooms Supplies",
@@ -88,6 +119,12 @@
   ],
   "methodsSeen": [
     {
+      "name": "Cash",
+      "method": "cash",
+      "count": 1,
+      "total": 5040.0
+    },
+    {
       "name": "Bank",
       "method": "transfer",
       "count": 3,
@@ -107,7 +144,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 5115.0,
-    "expectedClosing": 5115.0,
+    "expectedClosing": 10155.0,
     "counted": null,
     "difference": null,
     "closed": false,
