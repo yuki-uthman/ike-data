@@ -24313,14 +24313,14 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T17:15:51Z",
+      "generatedAt": "2026-12-28T17:31:12Z",
       "pos": {
         "total": 674.0,
         "count": 8
       },
       "regularSales": {
-        "total": 47104.0,
-        "count": 13
+        "total": 51913.0,
+        "count": 14
       },
       "pendingQuotations": {
         "total": 7590.0,
@@ -24331,8 +24331,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 46216.0,
-        "count": 13
+        "total": 51025.0,
+        "count": 14
       },
       "other": {
         "total": 0,
@@ -24362,6 +24362,77 @@
               "name": "Tile White Double Layer 600x600mm",
               "qty": 140.0,
               "total": 8400.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01115",
+          "customer": "Maavani Mart O-11",
+          "amount": 4809.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "22:19",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 1.0,
+              "total": 885.0
+            },
+            {
+              "name": "[01933] Melamine Bowl Wavy 7.5\"",
+              "qty": 12.0,
+              "total": 468.0
+            },
+            {
+              "name": "[01624] Ceramic Plate 9\"#7",
+              "qty": 12.0,
+              "total": 420.0
+            },
+            {
+              "name": "[01616] Ceramic Plate 9\"#4",
+              "qty": 12.0,
+              "total": 420.0
+            },
+            {
+              "name": "[6957090021382] Ceramic plate white 9",
+              "qty": 12.0,
+              "total": 420.0
+            },
+            {
+              "name": "[01623] Ceramic Plate 8\"#12",
+              "qty": 12.0,
+              "total": 396.0
+            },
+            {
+              "name": "[01618] Ceramic Bowl 9\" #6",
+              "qty": 12.0,
+              "total": 384.0
+            },
+            {
+              "name": "[01614] Creamic Bowl 8\"#2",
+              "qty": 12.0,
+              "total": 336.0
+            },
+            {
+              "name": "[01617] Creamic Bowl 7\"#5",
+              "qty": 12.0,
+              "total": 300.0
+            },
+            {
+              "name": "[01613] Creamic Bowl 7\"#1",
+              "qty": 12.0,
+              "total": 300.0
+            },
+            {
+              "name": "[01620] Creamic Bowl 7\"#9",
+              "qty": 12.0,
+              "total": 300.0
+            },
+            {
+              "name": "[01928] Ceramic Mug#48-1",
+              "qty": 12.0,
+              "total": 180.0
             }
           ]
         },
