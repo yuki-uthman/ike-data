@@ -24313,14 +24313,14 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T16:01:35Z",
+      "generatedAt": "2026-12-28T16:15:55Z",
       "pos": {
         "total": 674.0,
         "count": 8
       },
       "regularSales": {
-        "total": 45474.0,
-        "count": 11
+        "total": 46264.0,
+        "count": 12
       },
       "pendingQuotations": {
         "total": 7590.0,
@@ -24331,8 +24331,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 44586.0,
-        "count": 11
+        "total": 45376.0,
+        "count": 12
       },
       "other": {
         "total": 0,
@@ -24560,6 +24560,27 @@
               "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
               "qty": 2.0,
               "total": 820.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01113",
+          "customer": "Faathin ali Eggamige R-1",
+          "amount": 790.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:08",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Salad Bowl 500ml (Case 300pcs)",
+              "qty": 1.0,
+              "total": 590.0
+            },
+            {
+              "name": "Salad Bowl Lid (Case 300pcs)",
+              "qty": 1.0,
+              "total": 200.0
             }
           ]
         },
