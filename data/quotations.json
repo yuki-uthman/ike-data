@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T09:45:58Z",
-  "openCount": 240,
-  "openTotal": 2846098.2,
-  "quotationCount": 161,
-  "quotationTotal": 1824978.75,
+  "generatedAt": "2026-12-28T10:01:26Z",
+  "openCount": 242,
+  "openTotal": 2852003.2,
+  "quotationCount": 163,
+  "quotationTotal": 1830883.75,
   "orderCount": 79,
   "orderTotal": 1021119.45,
   "days": [
@@ -749,9 +749,9 @@
     },
     {
       "date": "2026-12-28",
-      "count": 2,
-      "outstanding": 26179.0,
-      "total": 26179.0
+      "count": 4,
+      "outstanding": 32084.0,
+      "total": 32084.0
     }
   ],
   "quotations": [
@@ -870,6 +870,44 @@
           "name": "Tile White Double Layer 600x600mm",
           "qty": 70.0,
           "total": 4340.0
+        }
+      ]
+    },
+    {
+      "id": 1364,
+      "ref": "S01368",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-28",
+      "expires": "2027-01-27",
+      "total": 3250.0,
+      "settled": 0.0,
+      "outstanding": 3250.0,
+      "lines": [
+        {
+          "name": "Tile White Double Layer 600x600mm",
+          "qty": 50.0,
+          "total": 3250.0
+        }
+      ]
+    },
+    {
+      "id": 1362,
+      "ref": "S01366",
+      "kind": "quotation",
+      "customer": "Home Set B-12",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-28",
+      "expires": "2027-01-27",
+      "total": 2655.0,
+      "settled": 0.0,
+      "outstanding": 2655.0,
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 3.0,
+          "total": 2655.0
         }
       ]
     },

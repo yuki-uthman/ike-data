@@ -24313,26 +24313,26 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T09:45:49Z",
+      "generatedAt": "2026-12-28T10:01:17Z",
       "pos": {
         "total": 426.0,
         "count": 5
       },
       "regularSales": {
-        "total": 33369.0,
-        "count": 8
+        "total": 41769.0,
+        "count": 9
       },
       "pendingQuotations": {
-        "total": 4340.0,
-        "count": 1
+        "total": 10245.0,
+        "count": 3
       },
       "cash": {
         "total": 1314.0,
         "count": 5
       },
       "transfer": {
-        "total": 32481.0,
-        "count": 8
+        "total": 40881.0,
+        "count": 9
       },
       "other": {
         "total": 0,
@@ -24348,6 +24348,22 @@
           "time": "11:50",
           "source": "payment",
           "lines": []
+        },
+        {
+          "ref": "INV/2026/01109",
+          "customer": "Jihad P-7",
+          "amount": 8400.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:54",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Tile White Double Layer 600x600mm",
+              "qty": 140.0,
+              "total": 8400.0
+            }
+          ]
         },
         {
           "ref": "INV/2026/01105",
