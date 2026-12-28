@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T04:01:26Z",
-  "openCount": 241,
-  "openTotal": 2826749.2,
-  "quotationCount": 163,
-  "quotationTotal": 1825468.75,
+  "generatedAt": "2026-12-28T04:15:57Z",
+  "openCount": 240,
+  "openTotal": 2824999.2,
+  "quotationCount": 162,
+  "quotationTotal": 1823718.75,
   "orderCount": 78,
   "orderTotal": 1001280.45,
   "days": [
@@ -743,9 +743,9 @@
     },
     {
       "date": "2026-12-27",
-      "count": 5,
-      "outstanding": 7930.0,
-      "total": 7930.0
+      "count": 4,
+      "outstanding": 6180.0,
+      "total": 6180.0
     },
     {
       "date": "2026-12-28",
@@ -800,25 +800,6 @@
           "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
           "qty": 2.0,
           "total": 1900.0
-        }
-      ]
-    },
-    {
-      "id": 1355,
-      "ref": "S01359",
-      "kind": "quotation",
-      "customer": "Kvell Pvt Ltd Company",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-27",
-      "expires": "2027-01-26",
-      "total": 1750.0,
-      "settled": 0.0,
-      "outstanding": 1750.0,
-      "lines": [
-        {
-          "name": "[70175] 51 Warehouse Rack White Medium",
-          "qty": 1.0,
-          "total": 1750.0
         }
       ]
     },
