@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T15:46:24Z",
+  "generatedAt": "2026-12-28T16:01:45Z",
   "openCount": 242,
   "openTotal": 2850138.2,
-  "quotationCount": 163,
-  "quotationTotal": 1829018.75,
-  "orderCount": 79,
-  "orderTotal": 1021119.45,
+  "quotationCount": 162,
+  "quotationTotal": 1828228.75,
+  "orderCount": 80,
+  "orderTotal": 1021909.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -895,7 +895,7 @@
     {
       "id": 1366,
       "ref": "S01370",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Faathin ali Eggamige R-1",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-28",
