@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T06:31:24Z",
+  "generatedAt": "2026-12-28T06:46:26Z",
   "openCount": 240,
-  "openTotal": 2829774.2,
+  "openTotal": 2844373.2,
   "quotationCount": 162,
-  "quotationTotal": 1830493.75,
+  "quotationTotal": 1845092.75,
   "orderCount": 78,
   "orderTotal": 999280.45,
   "days": [
@@ -750,8 +750,8 @@
     {
       "date": "2026-12-28",
       "count": 1,
-      "outstanding": 7595.0,
-      "total": 7595.0
+      "outstanding": 22194.0,
+      "total": 22194.0
     }
   ],
   "quotations": [
@@ -763,9 +763,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-28",
       "expires": "2027-01-27",
-      "total": 7595.0,
+      "total": 22194.0,
       "settled": 0.0,
-      "outstanding": 7595.0,
+      "outstanding": 22194.0,
       "lines": [
         {
           "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
@@ -789,8 +789,8 @@
         },
         {
           "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
-          "qty": 1.0,
-          "total": 355.0
+          "qty": 2.0,
+          "total": 710.0
         },
         {
           "name": "Chuba Cassava Chips Cheese - Case (16pcs, 125 gr)",
@@ -799,8 +799,58 @@
         },
         {
           "name": "Better Sandwich Biscuit - Case (12 bundles, 23 gr)",
-          "qty": 10.0,
-          "total": 3500.0
+          "qty": 5.0,
+          "total": 1750.0
+        },
+        {
+          "name": "Sponges Colorful 10pcs#31",
+          "qty": 16.0,
+          "total": 512.0
+        },
+        {
+          "name": "[731015129508] Sponge 5pcs WJ631",
+          "qty": 12.0,
+          "total": 180.0
+        },
+        {
+          "name": "[89843] Hand Towel",
+          "qty": 12.0,
+          "total": 468.0
+        },
+        {
+          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
+          "qty": 12.0,
+          "total": 11400.0
+        },
+        {
+          "name": "[02033] Plastic Strainer Green",
+          "qty": 12.0,
+          "total": 300.0
+        },
+        {
+          "name": "[01787] Strainer Flour Plastic 20cm#236-8815M",
+          "qty": 12.0,
+          "total": 180.0
+        },
+        {
+          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+          "qty": 1.0,
+          "total": 1850.0
+        },
+        {
+          "name": "[01915] Kiwi Knife 475",
+          "qty": 12.0,
+          "total": 384.0
+        },
+        {
+          "name": "Chuba Ubee Chips Spicy Garlic - Case (30pcs, 45 gr)",
+          "qty": 1.0,
+          "total": 360.0
+        },
+        {
+          "name": "Chuba Ubee Chips Sweet Corn - Case (30pcs, 45 gr)",
+          "qty": 1.0,
+          "total": 360.0
         }
       ]
     },
