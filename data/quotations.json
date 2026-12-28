@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T09:01:26Z",
+  "generatedAt": "2026-12-28T09:15:57Z",
   "openCount": 241,
   "openTotal": 2844238.2,
   "quotationCount": 162,
@@ -877,7 +877,7 @@
       "id": 1356,
       "ref": "S01360",
       "kind": "quotation",
-      "customer": "Maregin Free C-16",
+      "customer": "Econ maldives pvt ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-27",
       "expires": "2027-01-26",
