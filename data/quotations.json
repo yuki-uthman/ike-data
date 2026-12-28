@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T09:15:57Z",
-  "openCount": 241,
-  "openTotal": 2844238.2,
-  "quotationCount": 162,
-  "quotationTotal": 1823118.75,
-  "orderCount": 79,
-  "orderTotal": 1021119.45,
+  "generatedAt": "2026-12-28T09:31:18Z",
+  "openCount": 240,
+  "openTotal": 2844018.2,
+  "quotationCount": 160,
+  "quotationTotal": 1820638.75,
+  "orderCount": 80,
+  "orderTotal": 1023379.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -743,15 +743,15 @@
     },
     {
       "date": "2026-12-27",
-      "count": 3,
-      "outstanding": 5360.0,
-      "total": 5360.0
+      "count": 2,
+      "outstanding": 3100.0,
+      "total": 3100.0
     },
     {
       "date": "2026-12-28",
       "count": 2,
-      "outstanding": 22059.0,
-      "total": 22059.0
+      "outstanding": 24099.0,
+      "total": 24099.0
     }
   ],
   "quotations": [
@@ -855,31 +855,12 @@
       ]
     },
     {
-      "id": 1360,
-      "ref": "S01364",
-      "kind": "quotation",
-      "customer": "Dolphin View Cafe",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-28",
-      "expires": "2027-01-27",
-      "total": 220.0,
-      "settled": 0.0,
-      "outstanding": 220.0,
-      "lines": [
-        {
-          "name": "[90036] Milkshake Powder Chocolate",
-          "qty": 1.0,
-          "total": 220.0
-        }
-      ]
-    },
-    {
       "id": 1356,
       "ref": "S01360",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Econ maldives pvt ltd",
       "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "expires": "2027-01-26",
       "total": 2260.0,
       "settled": 0.0,
