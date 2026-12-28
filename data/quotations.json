@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T06:46:26Z",
+  "generatedAt": "2026-12-28T07:01:35Z",
   "openCount": 240,
-  "openTotal": 2844373.2,
+  "openTotal": 2822399.2,
   "quotationCount": 162,
-  "quotationTotal": 1845092.75,
+  "quotationTotal": 1823118.75,
   "orderCount": 78,
   "orderTotal": 999280.45,
   "days": [
@@ -750,107 +750,27 @@
     {
       "date": "2026-12-28",
       "count": 1,
-      "outstanding": 22194.0,
-      "total": 22194.0
+      "outstanding": 220.0,
+      "total": 220.0
     }
   ],
   "quotations": [
     {
-      "id": 1359,
-      "ref": "S01363",
+      "id": 1360,
+      "ref": "S01364",
       "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "customer": "Dolphin View Cafe",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
       "date": "2026-12-28",
       "expires": "2027-01-27",
-      "total": 22194.0,
+      "total": 220.0,
       "settled": 0.0,
-      "outstanding": 22194.0,
+      "outstanding": 220.0,
       "lines": [
         {
-          "name": "Soklin Softergent Rosy Pink - Case (12pcs, 700 gr)",
-          "qty": 2.0,
-          "total": 710.0
-        },
-        {
-          "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
-          "qty": 2.0,
-          "total": 710.0
-        },
-        {
-          "name": "Soklin Softergent Fleurs De Lis (Blue) - Case (12pcs, 700 gr)",
-          "qty": 2.0,
-          "total": 710.0
-        },
-        {
-          "name": "Soklin Softergent Fleurs Blanches No.7 (Purple) - Case (12pcs, 700 gr)",
-          "qty": 2.0,
-          "total": 710.0
-        },
-        {
-          "name": "Soklin Softergent Velvet Orchid (Purple) - Case (12pcs, 700 gr)",
-          "qty": 2.0,
-          "total": 710.0
-        },
-        {
-          "name": "Chuba Cassava Chips Cheese - Case (16pcs, 125 gr)",
-          "qty": 3.0,
-          "total": 900.0
-        },
-        {
-          "name": "Better Sandwich Biscuit - Case (12 bundles, 23 gr)",
-          "qty": 5.0,
-          "total": 1750.0
-        },
-        {
-          "name": "Sponges Colorful 10pcs#31",
-          "qty": 16.0,
-          "total": 512.0
-        },
-        {
-          "name": "[731015129508] Sponge 5pcs WJ631",
-          "qty": 12.0,
-          "total": 180.0
-        },
-        {
-          "name": "[89843] Hand Towel",
-          "qty": 12.0,
-          "total": 468.0
-        },
-        {
-          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
-          "qty": 12.0,
-          "total": 11400.0
-        },
-        {
-          "name": "[02033] Plastic Strainer Green",
-          "qty": 12.0,
-          "total": 300.0
-        },
-        {
-          "name": "[01787] Strainer Flour Plastic 20cm#236-8815M",
-          "qty": 12.0,
-          "total": 180.0
-        },
-        {
-          "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+          "name": "[90036] Milkshake Powder Chocolate",
           "qty": 1.0,
-          "total": 1850.0
-        },
-        {
-          "name": "[01915] Kiwi Knife 475",
-          "qty": 12.0,
-          "total": 384.0
-        },
-        {
-          "name": "Chuba Ubee Chips Spicy Garlic - Case (30pcs, 45 gr)",
-          "qty": 1.0,
-          "total": 360.0
-        },
-        {
-          "name": "Chuba Ubee Chips Sweet Corn - Case (30pcs, 45 gr)",
-          "qty": 1.0,
-          "total": 360.0
+          "total": 220.0
         }
       ]
     },
