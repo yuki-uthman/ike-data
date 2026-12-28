@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T10:46:01Z",
+  "generatedAt": "2026-12-28T11:01:54Z",
   "openCount": 242,
   "openTotal": 2852003.2,
-  "quotationCount": 163,
-  "quotationTotal": 1830883.75,
-  "orderCount": 79,
-  "orderTotal": 1021119.45,
+  "quotationCount": 162,
+  "quotationTotal": 1828228.75,
+  "orderCount": 80,
+  "orderTotal": 1023774.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -895,7 +895,7 @@
     {
       "id": 1362,
       "ref": "S01366",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Home Set B-12",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-28",
