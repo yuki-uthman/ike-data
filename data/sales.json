@@ -24313,32 +24313,48 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T06:01:13Z",
+      "generatedAt": "2026-12-28T06:15:55Z",
       "pos": {
         "total": 376.0,
         "count": 4
       },
       "regularSales": {
-        "total": 5450.0,
-        "count": 4
+        "total": 9050.0,
+        "count": 5
       },
       "pendingQuotations": {
-        "total": 3600.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 1044.0,
         "count": 3
       },
       "transfer": {
-        "total": 4782.0,
-        "count": 5
+        "total": 8382.0,
+        "count": 6
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01105",
+          "customer": "Maivaara S-2",
+          "amount": 3600.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:09",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
+              "qty": 1.0,
+              "total": 3600.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00877",
           "customer": "Zilaal Mart R-1",
