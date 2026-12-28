@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T05:31:20Z",
+  "generatedAt": "2026-12-28T05:45:58Z",
   "openCount": 240,
   "openTotal": 2822999.2,
-  "quotationCount": 162,
-  "quotationTotal": 1823718.75,
-  "orderCount": 78,
-  "orderTotal": 999280.45,
+  "quotationCount": 161,
+  "quotationTotal": 1822898.75,
+  "orderCount": 79,
+  "orderTotal": 1000100.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -743,18 +743,37 @@
     },
     {
       "date": "2026-12-27",
-      "count": 4,
-      "outstanding": 6180.0,
-      "total": 6180.0
+      "count": 3,
+      "outstanding": 5360.0,
+      "total": 5360.0
     },
     {
       "date": "2026-12-28",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 820.0,
+      "total": 820.0
     }
   ],
   "quotations": [
+    {
+      "id": 1353,
+      "ref": "S01357",
+      "kind": "order",
+      "customer": "Farigulshan Traders N-3",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-28",
+      "expires": "2027-01-26",
+      "total": 820.0,
+      "settled": 0.0,
+      "outstanding": 820.0,
+      "lines": [
+        {
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+          "qty": 2.0,
+          "total": 820.0
+        }
+      ]
+    },
     {
       "id": 1356,
       "ref": "S01360",
@@ -819,25 +838,6 @@
           "name": "Paper Straw 8mm (Case 5000pcs)",
           "qty": 1.0,
           "total": 1200.0
-        }
-      ]
-    },
-    {
-      "id": 1353,
-      "ref": "S01357",
-      "kind": "quotation",
-      "customer": "Farigulshan Traders N-3",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-27",
-      "expires": "2027-01-26",
-      "total": 820.0,
-      "settled": 0.0,
-      "outstanding": 820.0,
-      "lines": [
-        {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 2.0,
-          "total": 820.0
         }
       ]
     },
