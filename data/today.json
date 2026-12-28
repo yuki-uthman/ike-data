@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:45:49Z",
+  "generatedAt": "2026-12-28T06:01:13Z",
   "cash": {
     "total": 1044.0,
     "count": 3
   },
   "transfer": {
-    "total": 3962.0,
-    "count": 4
+    "total": 4782.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -125,6 +125,22 @@
       ]
     },
     {
+      "ref": "INV/2026/01104",
+      "customer": "Farigulshan Traders N-3",
+      "amount": 820.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:48",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+          "qty": 2.0,
+          "total": 820.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000989",
       "customer": "Walk-in",
       "amount": 195.0,
@@ -198,8 +214,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 2,
-      "total": 3750.0
+      "count": 3,
+      "total": 4570.0
     },
     {
       "name": "Cash",

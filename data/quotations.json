@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T05:45:58Z",
+  "generatedAt": "2026-12-28T06:01:21Z",
   "openCount": 240,
-  "openTotal": 2822999.2,
-  "quotationCount": 161,
-  "quotationTotal": 1822898.75,
-  "orderCount": 79,
-  "orderTotal": 1000100.45,
+  "openTotal": 2825779.2,
+  "quotationCount": 162,
+  "quotationTotal": 1826498.75,
+  "orderCount": 78,
+  "orderTotal": 999280.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -750,27 +750,27 @@
     {
       "date": "2026-12-28",
       "count": 1,
-      "outstanding": 820.0,
-      "total": 820.0
+      "outstanding": 3600.0,
+      "total": 3600.0
     }
   ],
   "quotations": [
     {
-      "id": 1353,
-      "ref": "S01357",
-      "kind": "order",
-      "customer": "Farigulshan Traders N-3",
+      "id": 1358,
+      "ref": "S01362",
+      "kind": "quotation",
+      "customer": "Sales",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-28",
-      "expires": "2027-01-26",
-      "total": 820.0,
+      "expires": "2027-01-27",
+      "total": 3600.0,
       "settled": 0.0,
-      "outstanding": 820.0,
+      "outstanding": 3600.0,
       "lines": [
         {
-          "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
-          "qty": 2.0,
-          "total": 820.0
+          "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
+          "qty": 1.0,
+          "total": 3600.0
         }
       ]
     },
