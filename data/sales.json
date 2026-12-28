@@ -24313,14 +24313,14 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T16:15:55Z",
+      "generatedAt": "2026-12-28T16:31:17Z",
       "pos": {
         "total": 674.0,
         "count": 8
       },
       "regularSales": {
-        "total": 46264.0,
-        "count": 12
+        "total": 47104.0,
+        "count": 13
       },
       "pendingQuotations": {
         "total": 7590.0,
@@ -24331,8 +24331,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 45376.0,
-        "count": 12
+        "total": 46216.0,
+        "count": 13
       },
       "other": {
         "total": 0,
@@ -24544,6 +24544,37 @@
               "name": "[06705] Milkshake Powder Vanilla",
               "qty": 1.0,
               "total": 220.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01114",
+          "customer": "Blooms Supplies",
+          "amount": 840.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:19",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90035] Milkshake Powder Strawberry",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[90051] Milkshake Powder Hazelnut Chocolate",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[02440] Milkshake Powder Pistachio",
+              "qty": 1.0,
+              "total": 210.0
+            },
+            {
+              "name": "[56296] Milkshake Powder Cookies & Cream",
+              "qty": 1.0,
+              "total": 210.0
             }
           ]
         },
