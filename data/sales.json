@@ -24313,10 +24313,10 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T10:01:17Z",
+      "generatedAt": "2026-12-28T10:15:49Z",
       "pos": {
-        "total": 426.0,
-        "count": 5
+        "total": 576.0,
+        "count": 6
       },
       "regularSales": {
         "total": 41769.0,
@@ -24327,8 +24327,8 @@
         "count": 3
       },
       "cash": {
-        "total": 1314.0,
-        "count": 5
+        "total": 1464.0,
+        "count": 6
       },
       "transfer": {
         "total": 40881.0,
@@ -24564,6 +24564,22 @@
           ]
         },
         {
+          "ref": "INV/2026/01110 (Ike - 000994)",
+          "customer": "United Huvadhoo Holding PVT LTD",
+          "amount": 150.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "15:07",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[MILO900] Milo 900g",
+              "qty": 1.0,
+              "total": 150.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 000991",
           "customer": "Walk-in",
           "amount": 95.0,
@@ -24640,7 +24656,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2751.0,
-        "expectedClosing": 4065.0,
+        "expectedClosing": 4215.0,
         "counted": null,
         "difference": null,
         "closed": false,
