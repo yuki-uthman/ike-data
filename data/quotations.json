@@ -1,7 +1,7 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T05:16:01Z",
+  "generatedAt": "2026-12-28T05:31:20Z",
   "openCount": 240,
   "openTotal": 2822999.2,
   "quotationCount": 162,
@@ -826,7 +826,7 @@
       "id": 1353,
       "ref": "S01357",
       "kind": "quotation",
-      "customer": "Sales",
+      "customer": "Farigulshan Traders N-3",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-27",
       "expires": "2027-01-26",
