@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-28T09:31:18Z",
+  "generatedAt": "2026-12-28T09:44:11Z",
   "openCount": 240,
-  "openTotal": 2844018.2,
-  "quotationCount": 160,
-  "quotationTotal": 1820638.75,
-  "orderCount": 80,
-  "orderTotal": 1023379.45,
+  "openTotal": 2846098.2,
+  "quotationCount": 161,
+  "quotationTotal": 1824978.75,
+  "orderCount": 79,
+  "orderTotal": 1021119.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -750,8 +750,8 @@
     {
       "date": "2026-12-28",
       "count": 2,
-      "outstanding": 24099.0,
-      "total": 24099.0
+      "outstanding": 26179.0,
+      "total": 26179.0
     }
   ],
   "quotations": [
@@ -855,31 +855,21 @@
       ]
     },
     {
-      "id": 1356,
-      "ref": "S01360",
-      "kind": "order",
-      "customer": "Econ maldives pvt ltd",
+      "id": 1361,
+      "ref": "S01365",
+      "kind": "quotation",
+      "customer": "Sales",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-12-28",
-      "expires": "2027-01-26",
-      "total": 2260.0,
+      "expires": "2027-01-27",
+      "total": 4340.0,
       "settled": 0.0,
-      "outstanding": 2260.0,
+      "outstanding": 4340.0,
       "lines": [
         {
-          "name": "[70142] Hook Net 6\"",
-          "qty": 20.0,
-          "total": 200.0
-        },
-        {
-          "name": "[70139] Hook Net 12\"",
-          "qty": 10.0,
-          "total": 160.0
-        },
-        {
-          "name": "[70186] Trolley Stand 5 Layer Black",
-          "qty": 1.0,
-          "total": 1900.0
+          "name": "Tile White Double Layer 600x600mm",
+          "qty": 70.0,
+          "total": 4340.0
         }
       ]
     },

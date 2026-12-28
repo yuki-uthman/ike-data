@@ -24313,26 +24313,26 @@
     },
     {
       "date": "2026-12-28",
-      "generatedAt": "2026-12-28T09:31:09Z",
+      "generatedAt": "2026-12-28T09:44:01Z",
       "pos": {
         "total": 426.0,
         "count": 5
       },
       "regularSales": {
-        "total": 31109.0,
-        "count": 7
+        "total": 33369.0,
+        "count": 8
       },
       "pendingQuotations": {
-        "total": 0,
-        "count": 0
+        "total": 4340.0,
+        "count": 1
       },
       "cash": {
         "total": 1314.0,
         "count": 5
       },
       "transfer": {
-        "total": 30221.0,
-        "count": 7
+        "total": 32481.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24362,6 +24362,32 @@
               "name": "[RD8-WHT-DSP-1950-X01] #RD8 White Double Side Perforated 1950mm x1",
               "qty": 1.0,
               "total": 3600.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01108",
+          "customer": "Econ maldives pvt ltd",
+          "amount": 2260.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:38",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[70186] Trolley Stand 5 Layer Black",
+              "qty": 1.0,
+              "total": 1900.0
+            },
+            {
+              "name": "[70142] Hook Net 6\"",
+              "qty": 20.0,
+              "total": 200.0
+            },
+            {
+              "name": "[70139] Hook Net 12\"",
+              "qty": 10.0,
+              "total": 160.0
             }
           ]
         },
