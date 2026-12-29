@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:01:42Z",
+  "generatedAt": "2026-12-29T16:15:59Z",
   "cash": {
     "total": 1764.0,
     "count": 4
   },
   "transfer": {
-    "total": 16174.0,
-    "count": 7
+    "total": 16824.0,
+    "count": 8
   },
   "other": {
     "total": 0,
@@ -127,6 +127,22 @@
       ]
     },
     {
+      "ref": "INV/2026/01123",
+      "customer": "Yellow Spoon I-10",
+      "amount": 650.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:03",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Paper Straw Wrapped 8mm - bundle (100pcs)",
+          "qty": 10.0,
+          "total": 650.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01117",
       "customer": "Blooms Supplies",
       "amount": 210.0,
@@ -227,8 +243,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 5,
-      "total": 16045.0
+      "count": 6,
+      "total": 16695.0
     },
     {
       "name": "Cash",
