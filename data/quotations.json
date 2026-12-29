@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-29T06:31:19Z",
+  "generatedAt": "2026-12-29T06:46:07Z",
   "openCount": 243,
-  "openTotal": 2898048.2,
+  "openTotal": 2892528.2,
   "quotationCount": 164,
-  "quotationTotal": 1876928.75,
+  "quotationTotal": 1871408.75,
   "orderCount": 79,
   "orderTotal": 1021119.45,
   "days": [
@@ -756,8 +756,8 @@
     {
       "date": "2026-12-29",
       "count": 2,
-      "outstanding": 48700.0,
-      "total": 48700.0
+      "outstanding": 43180.0,
+      "total": 43180.0
     }
   ],
   "quotations": [
@@ -788,29 +788,29 @@
       "salesperson": "Ike.Retail.Sales@Gmail.Com",
       "date": "2026-12-29",
       "expires": "2027-01-28",
-      "total": 9200.0,
+      "total": 3680.0,
       "settled": 0.0,
-      "outstanding": 9200.0,
+      "outstanding": 3680.0,
       "lines": [
         {
           "name": "Salad Bowl 500ml (Case 300pcs)",
-          "qty": 5.0,
-          "total": 2950.0
+          "qty": 2.0,
+          "total": 1180.0
         },
         {
           "name": "Salad Bowl Lid (Case 300pcs)",
-          "qty": 5.0,
-          "total": 1000.0
+          "qty": 2.0,
+          "total": 400.0
         },
         {
           "name": "[SBR172L-C300] Salad Bowl Rectangular Lid 172mm (Case 300pcs)",
-          "qty": 5.0,
-          "total": 1250.0
+          "qty": 2.0,
+          "total": 500.0
         },
         {
           "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
-          "qty": 5.0,
-          "total": 4000.0
+          "qty": 2.0,
+          "total": 1600.0
         }
       ]
     },
