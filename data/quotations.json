@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-29T11:31:23Z",
-  "openCount": 245,
-  "openTotal": 2912658.2,
-  "quotationCount": 166,
-  "quotationTotal": 1891538.75,
+  "generatedAt": "2026-12-29T11:46:05Z",
+  "openCount": 244,
+  "openTotal": 2904708.2,
+  "quotationCount": 165,
+  "quotationTotal": 1883588.75,
   "orderCount": 79,
   "orderTotal": 1021119.45,
   "days": [
@@ -737,9 +737,9 @@
     },
     {
       "date": "2026-12-26",
-      "count": 1,
-      "outstanding": 7950.0,
-      "total": 7950.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     },
     {
       "date": "2026-12-27",
@@ -1030,40 +1030,6 @@
       "settled": 0.0,
       "outstanding": 1200.0,
       "lines": [
-        {
-          "name": "Paper Straw 8mm (Case 5000pcs)",
-          "qty": 1.0,
-          "total": 1200.0
-        }
-      ]
-    },
-    {
-      "id": 1332,
-      "ref": "S01336",
-      "kind": "quotation",
-      "customer": "Mnt Home Decore Q-10",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-26",
-      "expires": "2027-01-25",
-      "total": 7950.0,
-      "settled": 0.0,
-      "outstanding": 7950.0,
-      "lines": [
-        {
-          "name": "Paper Straw Wrapped 12mm (Case 2000pcs)",
-          "qty": 2.0,
-          "total": 2400.0
-        },
-        {
-          "name": "[BIGBRITE-SS-C336] Big Brite Stainless Steel Scourer (Case 336pcs)",
-          "qty": 1.0,
-          "total": 950.0
-        },
-        {
-          "name": "[02532] Printer roll",
-          "qty": 250.0,
-          "total": 3400.0
-        },
         {
           "name": "Paper Straw 8mm (Case 5000pcs)",
           "qty": 1.0,
