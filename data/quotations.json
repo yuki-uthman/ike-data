@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-29T04:31:20Z",
-  "openCount": 242,
-  "openTotal": 2852018.2,
-  "quotationCount": 163,
-  "quotationTotal": 1830898.75,
+  "generatedAt": "2026-12-29T04:45:56Z",
+  "openCount": 243,
+  "openTotal": 2891518.2,
+  "quotationCount": 164,
+  "quotationTotal": 1870398.75,
   "orderCount": 79,
   "orderTotal": 1021119.45,
   "days": [
@@ -755,12 +755,31 @@
     },
     {
       "date": "2026-12-29",
-      "count": 1,
-      "outstanding": 2670.0,
-      "total": 2670.0
+      "count": 2,
+      "outstanding": 42170.0,
+      "total": 42170.0
     }
   ],
   "quotations": [
+    {
+      "id": 1370,
+      "ref": "S01374",
+      "kind": "quotation",
+      "customer": "Mtcc",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-29",
+      "expires": "2027-01-01",
+      "total": 39500.0,
+      "settled": 0.0,
+      "outstanding": 39500.0,
+      "lines": [
+        {
+          "name": "[34808] 33 Warehouse RACK Gray 1800X600X2000MM",
+          "qty": 10.0,
+          "total": 39500.0
+        }
+      ]
+    },
     {
       "id": 1369,
       "ref": "S01373",
@@ -4635,7 +4654,7 @@
       "customer": "Mtcc",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2026-09-12",
-      "expires": "2026-10-28",
+      "expires": "2026-12-29",
       "total": 39500.0,
       "settled": 0.0,
       "outstanding": 39500.0,
