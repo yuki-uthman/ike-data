@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-29T11:46:05Z",
-  "openCount": 244,
-  "openTotal": 2904708.2,
-  "quotationCount": 165,
-  "quotationTotal": 1883588.75,
+  "generatedAt": "2026-12-29T12:01:48Z",
+  "openCount": 245,
+  "openTotal": 2905216.2,
+  "quotationCount": 166,
+  "quotationTotal": 1884096.75,
   "orderCount": 79,
   "orderTotal": 1021119.45,
   "days": [
@@ -755,9 +755,9 @@
     },
     {
       "date": "2026-12-29",
-      "count": 4,
-      "outstanding": 63310.0,
-      "total": 63310.0
+      "count": 5,
+      "outstanding": 63818.0,
+      "total": 63818.0
     }
   ],
   "quotations": [
@@ -859,6 +859,30 @@
           "name": "[SBR1100-C300] Salad Bowl Rectangular 1100ml (Case 300pcs)",
           "qty": 2.0,
           "total": 1600.0
+        }
+      ]
+    },
+    {
+      "id": 1375,
+      "ref": "S01379",
+      "kind": "quotation",
+      "customer": "Eevaan Ahmed I-7",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-29",
+      "expires": "2027-01-28",
+      "total": 508.0,
+      "settled": 0.0,
+      "outstanding": 508.0,
+      "lines": [
+        {
+          "name": "[70142] Hook Net 6\"",
+          "qty": 30.0,
+          "total": 300.0
+        },
+        {
+          "name": "[70139] Hook Net 12\"",
+          "qty": 13.0,
+          "total": 208.0
         }
       ]
     },

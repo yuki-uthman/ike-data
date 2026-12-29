@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T11:45:53Z",
+  "generatedAt": "2026-12-29T12:01:36Z",
   "cash": {
     "total": 269.0,
     "count": 2
   },
   "transfer": {
-    "total": 10959.0,
-    "count": 5
+    "total": 11844.0,
+    "count": 6
   },
   "other": {
     "total": 0,
@@ -65,6 +65,22 @@
           "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
           "qty": 2.0,
           "total": 820.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01119",
+      "customer": "Wadheeefa F-1",
+      "amount": 885.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:53",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 1.0,
+          "total": 885.0
         }
       ]
     },
@@ -153,8 +169,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 10830.0
+      "count": 4,
+      "total": 11715.0
     },
     {
       "name": "Cash",
