@@ -24682,10 +24682,10 @@
     },
     {
       "date": "2026-12-29",
-      "generatedAt": "2026-12-29T06:45:58Z",
+      "generatedAt": "2026-12-29T07:01:20Z",
       "pos": {
-        "total": 60.0,
-        "count": 1
+        "total": 129.0,
+        "count": 2
       },
       "regularSales": {
         "total": 2670.0,
@@ -24700,8 +24700,8 @@
         "count": 0
       },
       "transfer": {
-        "total": 2730.0,
-        "count": 2
+        "total": 2799.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -24726,6 +24726,22 @@
               "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
               "qty": 2.0,
               "total": 820.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000998",
+          "customer": "Walk-in",
+          "amount": 69.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "12:01",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70047] slipper#2",
+              "qty": 1.0,
+              "total": 69.0
             }
           ]
         },
