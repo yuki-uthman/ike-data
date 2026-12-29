@@ -24682,14 +24682,14 @@
     },
     {
       "date": "2026-12-29",
-      "generatedAt": "2026-12-29T05:31:17Z",
+      "generatedAt": "2026-12-29T05:46:04Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 60.0,
+        "count": 1
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 2670.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 39500.0,
@@ -24700,14 +24700,52 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 2730.0,
+        "count": 2
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01116",
+          "customer": "Nees Garden (F12)",
+          "amount": 2670.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "10:34",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[8368-C900] Aluminium Foil Box 8368 (Case 900pcs)",
+              "qty": 1.0,
+              "total": 1850.0
+            },
+            {
+              "name": "Pizza Box 12\" Brown - Bundle (100pcs)",
+              "qty": 2.0,
+              "total": 820.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 000997",
+          "customer": "Walk-in",
+          "amount": 60.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "10:37",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Hanger Plastic A17 - Bundle (6pcs)",
+              "qty": 2.0,
+              "total": 60.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
