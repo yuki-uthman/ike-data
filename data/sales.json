@@ -24682,10 +24682,10 @@
     },
     {
       "date": "2026-12-29",
-      "generatedAt": "2026-12-29T17:45:47Z",
+      "generatedAt": "2026-12-29T18:01:24Z",
       "pos": {
-        "total": 815.0,
-        "count": 6
+        "total": 870.0,
+        "count": 8
       },
       "regularSales": {
         "total": 30590.0,
@@ -24696,12 +24696,12 @@
         "count": 5
       },
       "cash": {
-        "total": 1764.0,
-        "count": 4
+        "total": 1789.0,
+        "count": 5
       },
       "transfer": {
-        "total": 29641.0,
-        "count": 11
+        "total": 29671.0,
+        "count": 12
       },
       "other": {
         "total": 0,
@@ -25002,13 +25002,52 @@
               "total": 60.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 001004",
+          "customer": "Walk-in",
+          "amount": 30.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:53",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Soklin Softergent Magnolia Berries (Red) (700 gr)",
+              "qty": 1.0,
+              "total": 30.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001003",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:47",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02228] Paper Cup 6oz (Bundle)",
+              "qty": 1.0,
+              "total": 25.0
+            }
+          ]
         }
       ],
       "cashOut": {
-        "total": 190.0,
-        "count": 2
+        "total": 2190.0,
+        "count": 3
       },
       "cashOutTransactions": [
+        {
+          "reason": "Owners drawing--Aaisha mam",
+          "amount": 2000.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:48"
+        },
         {
           "reason": "PEN-1 \u00b7 Super colour market -1 \u00b7 Permanent marker-8 \u00b7 Jaffar",
           "amount": 100.0,
@@ -25026,10 +25065,10 @@
       ],
       "till": {
         "opening": 3639.0,
-        "expectedClosing": 5213.0,
-        "counted": null,
-        "difference": null,
-        "closed": false,
+        "expectedClosing": 3238.0,
+        "counted": 3238.0,
+        "difference": 0.0,
+        "closed": true,
         "sessionCount": 1
       }
     }
