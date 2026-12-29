@@ -2,20 +2,51 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:15:59Z",
+  "generatedAt": "2026-12-29T16:31:06Z",
   "cash": {
     "total": 1764.0,
     "count": 4
   },
   "transfer": {
-    "total": 16824.0,
-    "count": 8
+    "total": 29224.0,
+    "count": 9
   },
   "other": {
     "total": 0,
     "count": 0
   },
   "transactions": [
+    {
+      "ref": "INV/2026/01079",
+      "customer": "Palminvestments Maldives",
+      "amount": 12400.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "21:17",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[RD8-WHT-DSP-1950-X02] #RD8 White Double Side Perforated 1950mm x2",
+          "qty": 2.0,
+          "total": 13400.0
+        },
+        {
+          "name": "[RD8-WHT-ERP-1950] #RD8 White End Rack Perforated 1950mm",
+          "qty": 4.0,
+          "total": 7800.0
+        },
+        {
+          "name": "[70216] RD8 Price Border Strip White 900mm (875)",
+          "qty": 60.0,
+          "total": 1500.0
+        },
+        {
+          "name": "Discount",
+          "qty": 1.0,
+          "total": -300.0
+        }
+      ]
+    },
     {
       "ref": "INV/2026/01118",
       "customer": "Mnt Home Decore Q-10",
@@ -243,8 +274,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 6,
-      "total": 16695.0
+      "count": 7,
+      "total": 29095.0
     },
     {
       "name": "Cash",
