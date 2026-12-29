@@ -2,7 +2,7 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T15:45:47Z",
+  "generatedAt": "2026-12-29T16:01:42Z",
   "cash": {
     "total": 1764.0,
     "count": 4
@@ -244,8 +244,8 @@
     }
   ],
   "cashOut": {
-    "total": 100.0,
-    "count": 1
+    "total": 190.0,
+    "count": 2
   },
   "cashOutTransactions": [
     {
@@ -254,11 +254,18 @@
       "method": "cash",
       "rawMethod": "Cash",
       "time": "20:15"
+    },
+    {
+      "reason": "A5 paper 2 bundles--Jaffar",
+      "amount": 90.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:49"
     }
   ],
   "till": {
     "opening": 3639.0,
-    "expectedClosing": 5303.0,
+    "expectedClosing": 5213.0,
     "counted": null,
     "difference": null,
     "closed": false,
