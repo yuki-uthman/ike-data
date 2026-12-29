@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:45:54Z",
+  "generatedAt": "2026-12-29T17:01:25Z",
   "cash": {
     "total": 1764.0,
     "count": 4
   },
   "transfer": {
-    "total": 29224.0,
-    "count": 9
+    "total": 29402.0,
+    "count": 10
   },
   "other": {
     "total": 0,
@@ -190,6 +190,22 @@
       ]
     },
     {
+      "ref": "Ike - 001001",
+      "customer": "Walk-in",
+      "amount": 178.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "21:56",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70029] Rain Coat Bunny#1",
+          "qty": 2.0,
+          "total": 178.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 000999",
       "customer": "Walk-in",
       "amount": 149.0,
@@ -286,8 +302,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 2,
-      "total": 129.0
+      "count": 3,
+      "total": 307.0
     }
   ],
   "cashOut": {
