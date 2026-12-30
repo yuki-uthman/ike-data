@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-30T08:46:03Z",
-  "openCount": 243,
-  "openTotal": 2888486.2,
-  "quotationCount": 165,
-  "quotationTotal": 1879766.75,
+  "generatedAt": "2026-12-30T09:01:44Z",
+  "openCount": 244,
+  "openTotal": 2889206.2,
+  "quotationCount": 166,
+  "quotationTotal": 1880486.75,
   "orderCount": 78,
   "orderTotal": 1008719.45,
   "days": [
@@ -761,12 +761,36 @@
     },
     {
       "date": "2026-12-30",
-      "count": 0,
-      "outstanding": 0.0,
-      "total": 0.0
+      "count": 1,
+      "outstanding": 720.0,
+      "total": 720.0
     }
   ],
   "quotations": [
+    {
+      "id": 1385,
+      "ref": "S01389",
+      "kind": "quotation",
+      "customer": "Victorious Cafe",
+      "salesperson": "Ike.Retail.Sales@Gmail.Com",
+      "date": "2026-12-30",
+      "expires": "2027-01-29",
+      "total": 720.0,
+      "settled": 0.0,
+      "outstanding": 720.0,
+      "lines": [
+        {
+          "name": "[3039] Mix-Lah Iced Tea Premix Peach Tea",
+          "qty": 2.0,
+          "total": 500.0
+        },
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 1.0,
+          "total": 220.0
+        }
+      ]
+    },
     {
       "id": 1370,
       "ref": "S01374",
