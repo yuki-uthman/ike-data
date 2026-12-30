@@ -24748,10 +24748,10 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T12:07:31Z",
+      "generatedAt": "2026-12-30T12:15:52Z",
       "pos": {
-        "total": 329.0,
-        "count": 3
+        "total": 354.0,
+        "count": 4
       },
       "regularSales": {
         "total": 14505.0,
@@ -24766,8 +24766,8 @@
         "count": 4
       },
       "transfer": {
-        "total": 10184.0,
-        "count": 7
+        "total": 10209.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24996,6 +24996,22 @@
               "name": "[09041] Towel 042-02 30*40cm",
               "qty": 1.0,
               "total": 15.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001008",
+          "customer": "Walk-in",
+          "amount": 25.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:13",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02228] Paper Cup 6oz (Bundle)",
+              "qty": 1.0,
+              "total": 25.0
             }
           ]
         },
