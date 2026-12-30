@@ -24748,10 +24748,10 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T17:45:56Z",
+      "generatedAt": "2026-12-30T18:01:27Z",
       "pos": {
-        "total": 551.0,
-        "count": 10
+        "total": 584.0,
+        "count": 11
       },
       "regularSales": {
         "total": 19065.0,
@@ -24762,8 +24762,8 @@
         "count": 1
       },
       "cash": {
-        "total": 7602.0,
-        "count": 10
+        "total": 7635.0,
+        "count": 11
       },
       "transfer": {
         "total": 12014.0,
@@ -25120,6 +25120,22 @@
           ]
         },
         {
+          "ref": "Ike - 001015",
+          "customer": "Walk-in",
+          "amount": 33.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:52",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02222] Paper Salad Bowl 500ml",
+              "qty": 11.0,
+              "total": 33.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001014",
           "customer": "Walk-in",
           "amount": 33.0,
@@ -25257,10 +25273,10 @@
       ],
       "till": {
         "opening": 3238.0,
-        "expectedClosing": 2840.0,
-        "counted": null,
-        "difference": null,
-        "closed": false,
+        "expectedClosing": 2873.0,
+        "counted": 2873.0,
+        "difference": 0.0,
+        "closed": true,
         "sessionCount": 1
       }
     }
