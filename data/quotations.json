@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-30T11:15:57Z",
-  "openCount": 244,
-  "openTotal": 2889656.2,
-  "quotationCount": 166,
-  "quotationTotal": 1880936.75,
+  "generatedAt": "2026-12-30T11:31:37Z",
+  "openCount": 245,
+  "openTotal": 2893556.2,
+  "quotationCount": 167,
+  "quotationTotal": 1884836.75,
   "orderCount": 78,
   "orderTotal": 1008719.45,
   "days": [
@@ -761,12 +761,31 @@
     },
     {
       "date": "2026-12-30",
-      "count": 1,
-      "outstanding": 1170.0,
-      "total": 1170.0
+      "count": 2,
+      "outstanding": 5070.0,
+      "total": 5070.0
     }
   ],
   "quotations": [
+    {
+      "id": 1388,
+      "ref": "S01392",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-30",
+      "expires": "2027-01-29",
+      "total": 3900.0,
+      "settled": 0.0,
+      "outstanding": 3900.0,
+      "lines": [
+        {
+          "name": "Tile White Double Layer 600x600mm",
+          "qty": 60.0,
+          "total": 3900.0
+        }
+      ]
+    },
     {
       "id": 1386,
       "ref": "S01390",

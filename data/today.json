@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T11:15:47Z",
+  "generatedAt": "2026-12-30T11:31:28Z",
   "cash": {
     "total": 4650.0,
     "count": 4
   },
   "transfer": {
-    "total": 9304.0,
-    "count": 6
+    "total": 10184.0,
+    "count": 7
   },
   "other": {
     "total": 0,
@@ -148,6 +148,37 @@
       ]
     },
     {
+      "ref": "INV/2026/01131",
+      "customer": "Big Save Maldives Pvt Ltd",
+      "amount": 880.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "16:19",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[02440] Milkshake Powder Pistachio",
+          "qty": 1.0,
+          "total": 220.0
+        },
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 1.0,
+          "total": 220.0
+        },
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 1.0,
+          "total": 220.0
+        },
+        {
+          "name": "[90042] Milkshake Powder Avocado",
+          "qty": 1.0,
+          "total": 220.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2026/01129",
       "customer": "Victorious Cafe",
       "amount": 720.0,
@@ -231,8 +262,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 9000.0
+      "count": 5,
+      "total": 9880.0
     },
     {
       "name": "Cash",
