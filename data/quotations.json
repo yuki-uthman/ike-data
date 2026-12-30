@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-30T06:46:00Z",
-  "openCount": 244,
-  "openTotal": 2890586.2,
+  "generatedAt": "2026-12-30T07:01:29Z",
+  "openCount": 243,
+  "openTotal": 2888486.2,
   "quotationCount": 165,
   "quotationTotal": 1879766.75,
-  "orderCount": 79,
-  "orderTotal": 1010819.45,
+  "orderCount": 78,
+  "orderTotal": 1008719.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -761,46 +761,12 @@
     },
     {
       "date": "2026-12-30",
-      "count": 1,
-      "outstanding": 2100.0,
-      "total": 2100.0
+      "count": 0,
+      "outstanding": 0.0,
+      "total": 0.0
     }
   ],
   "quotations": [
-    {
-      "id": 1383,
-      "ref": "S01387",
-      "kind": "order",
-      "customer": "Blooms Supplies",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-30",
-      "expires": "2027-01-29",
-      "total": 2100.0,
-      "settled": 0.0,
-      "outstanding": 2100.0,
-      "lines": [
-        {
-          "name": "[90036] Milkshake Powder Chocolate",
-          "qty": 4.0,
-          "total": 840.0
-        },
-        {
-          "name": "[90037] Milkshake Powder Blueberry",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[56296] Milkshake Powder Cookies & Cream",
-          "qty": 2.0,
-          "total": 420.0
-        },
-        {
-          "name": "[90035] Milkshake Powder Strawberry",
-          "qty": 2.0,
-          "total": 420.0
-        }
-      ]
-    },
     {
       "id": 1370,
       "ref": "S01374",

@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T06:45:49Z",
+  "generatedAt": "2026-12-30T07:01:19Z",
   "cash": {
-    "total": 1585.0,
-    "count": 1
+    "total": 3685.0,
+    "count": 2
   },
   "transfer": {
     "total": 4114.0,
@@ -29,6 +29,37 @@
           "name": "[60001] Tool Box x5",
           "qty": 14.0,
           "total": 2730.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2026/01127",
+      "customer": "Blooms Supplies",
+      "amount": 2100.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "11:46",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 4.0,
+          "total": 840.0
+        },
+        {
+          "name": "[90037] Milkshake Powder Blueberry",
+          "qty": 2.0,
+          "total": 420.0
+        },
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 2.0,
+          "total": 420.0
+        },
+        {
+          "name": "[90035] Milkshake Powder Strawberry",
+          "qty": 2.0,
+          "total": 420.0
         }
       ]
     },
@@ -106,8 +137,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 1,
-      "total": 1585.0
+      "count": 2,
+      "total": 3685.0
     },
     {
       "name": "Bank Transfer",
@@ -123,7 +154,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 3238.0,
-    "expectedClosing": 4823.0,
+    "expectedClosing": 6923.0,
     "counted": null,
     "difference": null,
     "closed": false,
