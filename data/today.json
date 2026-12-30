@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T17:31:10Z",
+  "generatedAt": "2026-12-30T17:45:56Z",
   "cash": {
-    "total": 7582.0,
-    "count": 9
+    "total": 7602.0,
+    "count": 10
   },
   "transfer": {
-    "total": 11981.0,
-    "count": 11
+    "total": 12014.0,
+    "count": 12
   },
   "other": {
     "total": 0,
@@ -362,6 +362,27 @@
       ]
     },
     {
+      "ref": "Ike - 001014",
+      "customer": "Walk-in",
+      "amount": 33.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "22:40",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[09805] Towel 042-0980 30*30cm",
+          "qty": 2.0,
+          "total": 18.0
+        },
+        {
+          "name": "Soft Napkin ARMAAN",
+          "qty": 1.0,
+          "total": 15.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 001010",
       "customer": "Walk-in",
       "amount": 33.0,
@@ -431,6 +452,22 @@
       ]
     },
     {
+      "ref": "Ike - 001013",
+      "customer": "Walk-in",
+      "amount": 20.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:33",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02200] plastic cups colorful Loose Pc #183-588",
+          "qty": 4.0,
+          "total": 20.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 001012",
       "customer": "Walk-in",
       "amount": 20.0,
@@ -457,24 +494,32 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 9,
-      "total": 7582.0
+      "count": 10,
+      "total": 7602.0
     },
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 4,
-      "total": 361.0
+      "count": 5,
+      "total": 394.0
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 8000.0,
+    "count": 1
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Owner's drawing--Aisha mam",
+      "amount": 8000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:41"
+    }
+  ],
   "till": {
     "opening": 3238.0,
-    "expectedClosing": 10820.0,
+    "expectedClosing": 2840.0,
     "counted": null,
     "difference": null,
     "closed": false,
