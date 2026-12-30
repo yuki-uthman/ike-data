@@ -24748,10 +24748,10 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T12:31:09Z",
+      "generatedAt": "2026-12-30T12:45:49Z",
       "pos": {
-        "total": 354.0,
-        "count": 4
+        "total": 413.0,
+        "count": 5
       },
       "regularSales": {
         "total": 14505.0,
@@ -24762,8 +24762,8 @@
         "count": 2
       },
       "cash": {
-        "total": 4650.0,
-        "count": 4
+        "total": 4709.0,
+        "count": 5
       },
       "transfer": {
         "total": 10209.0,
@@ -24979,6 +24979,22 @@
           ]
         },
         {
+          "ref": "Ike - 001009",
+          "customer": "Walk-in",
+          "amount": 59.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "17:34",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70044] Slipper#1112",
+              "qty": 1.0,
+              "total": 59.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001005",
           "customer": "Walk-in",
           "amount": 34.0,
@@ -25039,7 +25055,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3238.0,
-        "expectedClosing": 7888.0,
+        "expectedClosing": 7947.0,
         "counted": null,
         "difference": null,
         "closed": false,
