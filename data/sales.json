@@ -24748,10 +24748,10 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T17:01:19Z",
+      "generatedAt": "2026-12-30T17:15:51Z",
       "pos": {
-        "total": 478.0,
-        "count": 7
+        "total": 498.0,
+        "count": 8
       },
       "regularSales": {
         "total": 19065.0,
@@ -24762,8 +24762,8 @@
         "count": 1
       },
       "cash": {
-        "total": 7562.0,
-        "count": 8
+        "total": 7582.0,
+        "count": 9
       },
       "transfer": {
         "total": 11981.0,
@@ -25187,6 +25187,22 @@
               "total": 25.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 001012",
+          "customer": "Walk-in",
+          "amount": 20.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "22:01",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue (360 ml)",
+              "qty": 1.0,
+              "total": 20.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -25196,7 +25212,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 3238.0,
-        "expectedClosing": 10800.0,
+        "expectedClosing": 10820.0,
         "counted": null,
         "difference": null,
         "closed": false,
