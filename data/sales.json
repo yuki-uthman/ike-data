@@ -24748,26 +24748,26 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T09:01:31Z",
+      "generatedAt": "2026-12-30T09:15:50Z",
       "pos": {
         "total": 34.0,
         "count": 1
       },
       "regularSales": {
-        "total": 11965.0,
-        "count": 5
+        "total": 12685.0,
+        "count": 6
       },
       "pendingQuotations": {
-        "total": 720.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 3685.0,
         "count": 2
       },
       "transfer": {
-        "total": 8314.0,
-        "count": 4
+        "total": 9034.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -24876,6 +24876,27 @@
               "name": "Bagasse Clamshell 6x6\" (Case 500pcs)",
               "qty": 1.0,
               "total": 1350.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01129",
+          "customer": "Victorious Cafe",
+          "amount": 720.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:10",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[3039] Mix-Lah Iced Tea Premix Peach Tea",
+              "qty": 2.0,
+              "total": 500.0
+            },
+            {
+              "name": "[56296] Milkshake Powder Cookies & Cream",
+              "qty": 1.0,
+              "total": 220.0
             }
           ]
         },
