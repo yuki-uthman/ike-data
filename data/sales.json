@@ -24748,32 +24748,48 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T08:31:25Z",
+      "generatedAt": "2026-12-30T08:45:49Z",
       "pos": {
         "total": 34.0,
         "count": 1
       },
       "regularSales": {
-        "total": 7765.0,
-        "count": 4
+        "total": 11965.0,
+        "count": 5
       },
       "pendingQuotations": {
-        "total": 4200.0,
-        "count": 1
+        "total": 0,
+        "count": 0
       },
       "cash": {
         "total": 3685.0,
         "count": 2
       },
       "transfer": {
-        "total": 4114.0,
-        "count": 3
+        "total": 8314.0,
+        "count": 4
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01128",
+          "customer": "Snap Buy",
+          "amount": 4200.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "13:32",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 20.0,
+              "total": 4200.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01124",
           "customer": "Iyaaru C-16",
