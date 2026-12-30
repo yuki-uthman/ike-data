@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-30T15:01:35Z",
-  "openCount": 246,
-  "openTotal": 2893606.2,
+  "generatedAt": "2026-12-30T15:16:01Z",
+  "openCount": 245,
+  "openTotal": 2893556.2,
   "quotationCount": 167,
   "quotationTotal": 1884836.75,
-  "orderCount": 79,
-  "orderTotal": 1008769.45,
+  "orderCount": 78,
+  "orderTotal": 1008719.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -761,9 +761,9 @@
     },
     {
       "date": "2026-12-30",
-      "count": 3,
-      "outstanding": 5120.0,
-      "total": 5120.0
+      "count": 2,
+      "outstanding": 5070.0,
+      "total": 5070.0
     }
   ],
   "quotations": [
@@ -817,25 +817,6 @@
           "name": "[3044] Mix-Lah Cheese Foam Powder 500g",
           "qty": 3.0,
           "total": 450.0
-        }
-      ]
-    },
-    {
-      "id": 1390,
-      "ref": "S01394",
-      "kind": "order",
-      "customer": "Daka Traders",
-      "salesperson": "Ike.Retail.Sales@Gmail.Com",
-      "date": "2026-12-30",
-      "expires": "2027-01-29",
-      "total": 50.0,
-      "settled": 0.0,
-      "outstanding": 50.0,
-      "lines": [
-        {
-          "name": "[02228] Paper Cup 6oz (Bundle)",
-          "qty": 2.0,
-          "total": 50.0
         }
       ]
     },
