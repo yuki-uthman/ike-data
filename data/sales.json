@@ -24748,14 +24748,14 @@
     },
     {
       "date": "2026-12-30",
-      "generatedAt": "2026-12-30T16:31:09Z",
+      "generatedAt": "2026-12-30T16:45:49Z",
       "pos": {
         "total": 478.0,
         "count": 7
       },
       "regularSales": {
-        "total": 17375.0,
-        "count": 11
+        "total": 19065.0,
+        "count": 12
       },
       "pendingQuotations": {
         "total": 3900.0,
@@ -24766,8 +24766,8 @@
         "count": 8
       },
       "transfer": {
-        "total": 10291.0,
-        "count": 10
+        "total": 11981.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -24875,6 +24875,22 @@
               "name": "Candle Nut (Spice) 1kg",
               "qty": 1.0,
               "total": 210.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01135",
+          "customer": "Sales",
+          "amount": 1690.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:40",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Tile White Double Layer 600x600mm",
+              "qty": 26.0,
+              "total": 1690.0
             }
           ]
         },
