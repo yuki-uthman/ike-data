@@ -24894,26 +24894,26 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T09:15:48Z",
+      "generatedAt": "2026-12-31T09:31:04Z",
       "pos": {
-        "total": 35.0,
-        "count": 1
+        "total": 58.0,
+        "count": 2
       },
       "regularSales": {
         "total": 5050.0,
         "count": 3
       },
       "pendingQuotations": {
-        "total": 2640.0,
-        "count": 1
+        "total": 7255.0,
+        "count": 2
       },
       "cash": {
         "total": 2735.0,
         "count": 2
       },
       "transfer": {
-        "total": 2350.0,
-        "count": 2
+        "total": 2373.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -25016,6 +25016,27 @@
               "name": "[83241-OLD] Aluminium Foil Box 83241 (old)",
               "qty": 5.0,
               "total": 35.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001017",
+          "customer": "Walk-in",
+          "amount": 23.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "14:19",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[09041] Towel 042-02 30*40cm",
+              "qty": 1.0,
+              "total": 15.0
+            },
+            {
+              "name": "[35796] Towel",
+              "qty": 1.0,
+              "total": 8.0
             }
           ]
         }
