@@ -24894,26 +24894,26 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T15:45:44Z",
+      "generatedAt": "2026-12-31T16:01:13Z",
       "pos": {
-        "total": 529.0,
-        "count": 10
+        "total": 548.0,
+        "count": 11
       },
       "regularSales": {
-        "total": 10430.0,
-        "count": 5
+        "total": 12430.0,
+        "count": 6
       },
       "pendingQuotations": {
-        "total": 19810.0,
-        "count": 5
+        "total": 17810.0,
+        "count": 4
       },
       "cash": {
         "total": 8329.0,
         "count": 9
       },
       "transfer": {
-        "total": 2630.0,
-        "count": 6
+        "total": 4649.0,
+        "count": 8
       },
       "other": {
         "total": 0,
@@ -24959,6 +24959,27 @@
               "name": "PET Lid 90 Dome Lid (Case 1000pcs)",
               "qty": 1.0,
               "total": 500.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2026/01141",
+          "customer": "Nahuza",
+          "amount": 2000.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "20:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
+              "qty": 5.0,
+              "total": 1250.0
+            },
+            {
+              "name": "[3040] Mix-Lah Iced Tea Premix Mixberry Tea",
+              "qty": 3.0,
+              "total": 750.0
             }
           ]
         },
@@ -25188,6 +25209,22 @@
           ]
         },
         {
+          "ref": "Ike - 001026",
+          "customer": "Walk-in",
+          "amount": 19.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "20:57",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02688] Sponge 4pcs*5pk#22",
+              "qty": 1.0,
+              "total": 19.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001023",
           "customer": "Walk-in",
           "amount": 19.0,
@@ -25237,10 +25274,17 @@
         }
       ],
       "cashOut": {
-        "total": 45.0,
-        "count": 2
+        "total": 125.0,
+        "count": 3
       },
       "cashOutTransactions": [
+        {
+          "reason": "Tea money 4 days-- Jaffar",
+          "amount": 80.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:54"
+        },
         {
           "reason": "Gate pass--Nagarajan",
           "amount": 30.0,
@@ -25258,7 +25302,7 @@
       ],
       "till": {
         "opening": 2873.0,
-        "expectedClosing": 11157.0,
+        "expectedClosing": 11077.0,
         "counted": null,
         "difference": null,
         "closed": false,
