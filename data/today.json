@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T17:15:45Z",
+  "generatedAt": "2026-12-31T17:31:15Z",
   "cash": {
-    "total": 8398.0,
-    "count": 10
+    "total": 8508.0,
+    "count": 11
   },
   "transfer": {
-    "total": 22674.0,
-    "count": 9
+    "total": 22739.0,
+    "count": 10
   },
   "other": {
     "total": 0,
@@ -236,6 +236,22 @@
       ]
     },
     {
+      "ref": "Ike - 001028",
+      "customer": "Walk-in",
+      "amount": 110.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:22",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Geo Peck",
+          "qty": 1.0,
+          "total": 110.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 001027",
       "customer": "Walk-in",
       "amount": 69.0,
@@ -248,6 +264,22 @@
           "name": "[70015] Cutlery Box Plastic#2202",
           "qty": 1.0,
           "total": 69.0
+        }
+      ]
+    },
+    {
+      "ref": "Ike - 001029",
+      "customer": "Walk-in",
+      "amount": 65.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "22:26",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "Soklin Detergent Liquid White (1 liter)",
+          "qty": 1.0,
+          "total": 65.0
         }
       ]
     },
@@ -421,14 +453,14 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 10,
-      "total": 8398.0
+      "count": 11,
+      "total": 8508.0
     },
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 5,
-      "total": 299.0
+      "count": 6,
+      "total": 364.0
     }
   ],
   "cashOut": {
@@ -460,7 +492,7 @@
   ],
   "till": {
     "opening": 2873.0,
-    "expectedClosing": 11146.0,
+    "expectedClosing": 11256.0,
     "counted": null,
     "difference": null,
     "closed": false,
