@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T11:01:18Z",
+  "generatedAt": "2026-12-31T11:15:51Z",
   "cash": {
     "total": 4339.0,
     "count": 4
   },
   "transfer": {
-    "total": 2575.0,
-    "count": 4
+    "total": 2615.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -152,6 +152,22 @@
       ]
     },
     {
+      "ref": "Ike - 001020",
+      "customer": "Walk-in",
+      "amount": 40.0,
+      "method": "transfer",
+      "rawMethod": "Bank Transfer",
+      "time": "16:06",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[02393] Dustbin Bag",
+          "qty": 1.0,
+          "total": 40.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 001016",
       "customer": "Walk-in",
       "amount": 35.0,
@@ -221,8 +237,8 @@
     {
       "name": "Bank Transfer",
       "method": "transfer",
-      "count": 2,
-      "total": 225.0
+      "count": 3,
+      "total": 265.0
     }
   ],
   "cashOut": {
