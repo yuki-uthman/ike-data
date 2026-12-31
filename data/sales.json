@@ -24894,10 +24894,10 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T15:01:22Z",
+      "generatedAt": "2026-12-31T15:15:48Z",
       "pos": {
-        "total": 490.0,
-        "count": 9
+        "total": 529.0,
+        "count": 10
       },
       "regularSales": {
         "total": 10430.0,
@@ -24908,8 +24908,8 @@
         "count": 4
       },
       "cash": {
-        "total": 8290.0,
-        "count": 8
+        "total": 8329.0,
+        "count": 9
       },
       "transfer": {
         "total": 2630.0,
@@ -25109,6 +25109,32 @@
           ]
         },
         {
+          "ref": "Ike - 001025",
+          "customer": "Walk-in",
+          "amount": 39.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:03",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[01911] Spray Bottle A34",
+              "qty": 1.0,
+              "total": 15.0
+            },
+            {
+              "name": "[01912] Spray Bottle A33",
+              "qty": 1.0,
+              "total": 15.0
+            },
+            {
+              "name": "[09805] Towel 042-0980 30*30cm",
+              "qty": 1.0,
+              "total": 9.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001016",
           "customer": "Walk-in",
           "amount": 35.0,
@@ -25211,13 +25237,28 @@
         }
       ],
       "cashOut": {
-        "total": 0,
-        "count": 0
+        "total": 45.0,
+        "count": 2
       },
-      "cashOutTransactions": [],
+      "cashOutTransactions": [
+        {
+          "reason": "Gate pass--Nagarajan",
+          "amount": 30.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:13"
+        },
+        {
+          "reason": "Water bottle--Nagarajan",
+          "amount": 15.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:13"
+        }
+      ],
       "till": {
         "opening": 2873.0,
-        "expectedClosing": 11163.0,
+        "expectedClosing": 11157.0,
         "counted": null,
         "difference": null,
         "closed": false,
