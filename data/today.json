@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T17:45:43Z",
+  "generatedAt": "2026-12-31T18:01:13Z",
   "cash": {
-    "total": 8508.0,
-    "count": 11
+    "total": 9733.0,
+    "count": 12
   },
   "transfer": {
     "total": 22813.0,
@@ -154,6 +154,27 @@
           "name": "[56296] Milkshake Powder Cookies & Cream",
           "qty": 1.0,
           "total": 210.0
+        }
+      ]
+    },
+    {
+      "ref": "Ike - 001031",
+      "customer": "Walk-in",
+      "amount": 1225.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:50",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[70182] Gas Burner ( High Pressure )",
+          "qty": 1.0,
+          "total": 800.0
+        },
+        {
+          "name": "Gas Burner Table",
+          "qty": 1.0,
+          "total": 425.0
         }
       ]
     },
@@ -474,8 +495,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 11,
-      "total": 8508.0
+      "count": 12,
+      "total": 9733.0
     },
     {
       "name": "Bank Transfer",
@@ -485,10 +506,17 @@
     }
   ],
   "cashOut": {
-    "total": 125.0,
-    "count": 3
+    "total": 10125.0,
+    "count": 4
   },
   "cashOutTransactions": [
+    {
+      "reason": "Owners drawing--Aaisha mam",
+      "amount": 10000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:48"
+    },
     {
       "reason": "Tea money 4 days-- Jaffar",
       "amount": 80.0,
@@ -513,10 +541,10 @@
   ],
   "till": {
     "opening": 2873.0,
-    "expectedClosing": 11256.0,
-    "counted": null,
-    "difference": null,
-    "closed": false,
+    "expectedClosing": 2481.0,
+    "counted": 2481.0,
+    "difference": 0.0,
+    "closed": true,
     "sessionCount": 1
   }
 }
