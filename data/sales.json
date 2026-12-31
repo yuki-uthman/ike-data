@@ -24894,10 +24894,10 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T17:31:15Z",
+      "generatedAt": "2026-12-31T17:45:43Z",
       "pos": {
-        "total": 792.0,
-        "count": 14
+        "total": 866.0,
+        "count": 15
       },
       "regularSales": {
         "total": 30455.0,
@@ -24912,8 +24912,8 @@
         "count": 11
       },
       "transfer": {
-        "total": 22739.0,
-        "count": 10
+        "total": 22813.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -25152,6 +25152,27 @@
               "name": "Bagasse Plate 9\" Geo Peck",
               "qty": 1.0,
               "total": 110.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001030",
+          "customer": "Walk-in",
+          "amount": 74.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "22:42",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[02138] Plastic container round medium 02061",
+              "qty": 1.0,
+              "total": 45.0
+            },
+            {
+              "name": "[02139] Plastic container round big 02061 small",
+              "qty": 1.0,
+              "total": 29.0
             }
           ]
         },
