@@ -24894,26 +24894,26 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T11:45:53Z",
+      "generatedAt": "2026-12-31T12:01:14Z",
       "pos": {
-        "total": 331.0,
-        "count": 6
+        "total": 346.0,
+        "count": 7
       },
       "regularSales": {
         "total": 6630.0,
         "count": 4
       },
       "pendingQuotations": {
-        "total": 16130.0,
-        "count": 2
+        "total": 16514.0,
+        "count": 3
       },
       "cash": {
         "total": 4346.0,
         "count": 5
       },
       "transfer": {
-        "total": 2615.0,
-        "count": 5
+        "total": 2630.0,
+        "count": 6
       },
       "other": {
         "total": 0,
@@ -25121,6 +25121,22 @@
               "name": "[35796] Towel",
               "qty": 1.0,
               "total": 8.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001022",
+          "customer": "Walk-in",
+          "amount": 15.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "16:54",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[731015129508] Sponge 5pcs WJ631",
+              "qty": 1.0,
+              "total": 15.0
             }
           ]
         },

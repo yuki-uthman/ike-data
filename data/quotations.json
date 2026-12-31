@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-31T11:46:01Z",
-  "openCount": 246,
-  "openTotal": 2908516.2,
-  "quotationCount": 168,
-  "quotationTotal": 1899796.75,
+  "generatedAt": "2026-12-31T12:01:25Z",
+  "openCount": 247,
+  "openTotal": 2908900.2,
+  "quotationCount": 169,
+  "quotationTotal": 1900180.75,
   "orderCount": 78,
   "orderTotal": 1008719.45,
   "days": [
@@ -767,9 +767,9 @@
     },
     {
       "date": "2026-12-31",
-      "count": 2,
-      "outstanding": 16130.0,
-      "total": 16130.0
+      "count": 3,
+      "outstanding": 16514.0,
+      "total": 16514.0
     }
   ],
   "quotations": [
@@ -833,6 +833,25 @@
           "name": "[90037] Milkshake Powder Blueberry",
           "qty": 3.0,
           "total": 660.0
+        }
+      ]
+    },
+    {
+      "id": 1399,
+      "ref": "S01403",
+      "kind": "quotation",
+      "customer": "Sales",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-31",
+      "expires": "2027-01-30",
+      "total": 384.0,
+      "settled": 0.0,
+      "outstanding": 384.0,
+      "lines": [
+        {
+          "name": "[01963] Ocean connexion double rock 350ml",
+          "qty": 12.0,
+          "total": 384.0
         }
       ]
     },
