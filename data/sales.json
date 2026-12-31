@@ -24894,10 +24894,10 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T09:01:11Z",
+      "generatedAt": "2026-12-31T09:15:48Z",
       "pos": {
-        "total": 0,
-        "count": 0
+        "total": 35.0,
+        "count": 1
       },
       "regularSales": {
         "total": 5050.0,
@@ -24908,8 +24908,8 @@
         "count": 1
       },
       "cash": {
-        "total": 2700.0,
-        "count": 1
+        "total": 2735.0,
+        "count": 2
       },
       "transfer": {
         "total": 2350.0,
@@ -25002,6 +25002,22 @@
               "total": 220.0
             }
           ]
+        },
+        {
+          "ref": "Ike - 001016",
+          "customer": "Walk-in",
+          "amount": 35.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "14:11",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[83241-OLD] Aluminium Foil Box 83241 (old)",
+              "qty": 5.0,
+              "total": 35.0
+            }
+          ]
         }
       ],
       "cashOut": {
@@ -25011,7 +25027,7 @@
       "cashOutTransactions": [],
       "till": {
         "opening": 2873.0,
-        "expectedClosing": 5573.0,
+        "expectedClosing": 5608.0,
         "counted": null,
         "difference": null,
         "closed": false,
