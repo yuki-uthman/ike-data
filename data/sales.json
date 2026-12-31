@@ -24894,32 +24894,58 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T16:45:49Z",
+      "generatedAt": "2026-12-31T17:01:19Z",
       "pos": {
-        "total": 548.0,
-        "count": 11
+        "total": 617.0,
+        "count": 12
       },
       "regularSales": {
-        "total": 12430.0,
-        "count": 6
+        "total": 30455.0,
+        "count": 7
       },
       "pendingQuotations": {
         "total": 17810.0,
         "count": 4
       },
       "cash": {
-        "total": 8329.0,
-        "count": 9
+        "total": 8398.0,
+        "count": 10
       },
       "transfer": {
-        "total": 4649.0,
-        "count": 8
+        "total": 22674.0,
+        "count": 9
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2026/01142",
+          "customer": "Shas ,Link D-13",
+          "amount": 18025.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "21:52",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-GRY-DSP-1950-X01] #RD8 Gray Double Side Perforated 1950mm x1",
+              "qty": 4.0,
+              "total": 14400.0
+            },
+            {
+              "name": "[RD8-GRY-SSP-1950-X01] #RD8 Gray Single Side Perforated 1950mm x1",
+              "qty": 1.0,
+              "total": 2500.0
+            },
+            {
+              "name": "[70216] RD8 Price Border Strip White 900mm (875)",
+              "qty": 45.0,
+              "total": 1125.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/01140",
           "customer": "Coral inn",
@@ -25114,6 +25140,22 @@
           ]
         },
         {
+          "ref": "Ike - 001027",
+          "customer": "Walk-in",
+          "amount": 69.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "21:59",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70015] Cutlery Box Plastic#2202",
+              "qty": 1.0,
+              "total": 69.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001020",
           "customer": "Walk-in",
           "amount": 40.0,
@@ -25302,7 +25344,7 @@
       ],
       "till": {
         "opening": 2873.0,
-        "expectedClosing": 11077.0,
+        "expectedClosing": 11146.0,
         "counted": null,
         "difference": null,
         "closed": false,
