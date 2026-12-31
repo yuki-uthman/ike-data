@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2026-12-31T15:33:20Z",
-  "openCount": 248,
-  "openTotal": 2910196.2,
+  "generatedAt": "2026-12-31T15:45:57Z",
+  "openCount": 249,
+  "openTotal": 2912196.2,
   "quotationCount": 170,
   "quotationTotal": 1901476.75,
-  "orderCount": 78,
-  "orderTotal": 1008719.45,
+  "orderCount": 79,
+  "orderTotal": 1010719.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -767,9 +767,9 @@
     },
     {
       "date": "2026-12-31",
-      "count": 4,
-      "outstanding": 17810.0,
-      "total": 17810.0
+      "count": 5,
+      "outstanding": 19810.0,
+      "total": 19810.0
     }
   ],
   "quotations": [
@@ -833,6 +833,30 @@
           "name": "[90037] Milkshake Powder Blueberry",
           "qty": 3.0,
           "total": 660.0
+        }
+      ]
+    },
+    {
+      "id": 1402,
+      "ref": "S01406",
+      "kind": "order",
+      "customer": "Nahuza",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2026-12-31",
+      "expires": "2027-01-30",
+      "total": 2000.0,
+      "settled": 0.0,
+      "outstanding": 2000.0,
+      "lines": [
+        {
+          "name": "[3038] Mix-Lah Iced Tea Premix Lemon Tea",
+          "qty": 5.0,
+          "total": 1250.0
+        },
+        {
+          "name": "[3040] Mix-Lah Iced Tea Premix Mixberry Tea",
+          "qty": 3.0,
+          "total": 750.0
         }
       ]
     },
