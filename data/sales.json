@@ -24894,14 +24894,14 @@
     },
     {
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T04:15:50Z",
+      "generatedAt": "2026-12-31T04:31:13Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 0,
-        "count": 0
+        "total": 880.0,
+        "count": 1
       },
       "pendingQuotations": {
         "total": 0,
@@ -24912,14 +24912,46 @@
         "count": 0
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 880.0,
+        "count": 1
       },
       "other": {
         "total": 0,
         "count": 0
       },
-      "transactions": [],
+      "transactions": [
+        {
+          "ref": "INV/2026/01136",
+          "customer": "Snack Out C-16",
+          "amount": 880.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:29",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[06705] Milkshake Powder Vanilla",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[90051] Milkshake Powder Hazelnut Chocolate",
+              "qty": 1.0,
+              "total": 220.0
+            },
+            {
+              "name": "[90042] Milkshake Powder Avocado",
+              "qty": 1.0,
+              "total": 220.0
+            }
+          ]
+        }
+      ],
       "cashOut": {
         "total": 0,
         "count": 0
