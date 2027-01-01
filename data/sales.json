@@ -25102,10 +25102,10 @@
     },
     {
       "date": "2027-01-01",
-      "generatedAt": "2027-01-01T12:15:44Z",
+      "generatedAt": "2027-01-01T12:30:58Z",
       "pos": {
-        "total": 1259.0,
-        "count": 2
+        "total": 1469.0,
+        "count": 3
       },
       "regularSales": {
         "total": 0,
@@ -25120,8 +25120,8 @@
         "count": 2
       },
       "transfer": {
-        "total": 0,
-        "count": 0
+        "total": 210.0,
+        "count": 1
       },
       "other": {
         "total": 0,
@@ -25146,6 +25146,27 @@
               "name": "Paper straw 12 mm 100 pcs(bundle)",
               "qty": 2.0,
               "total": 130.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001034",
+          "customer": "Walk-in",
+          "amount": 210.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "17:23",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[260-6282] Lunch Box Plastic 22*12*10cm #260-6282",
+              "qty": 1.0,
+              "total": 115.0
+            },
+            {
+              "name": "[70050] Slipper#1",
+              "qty": 1.0,
+              "total": 95.0
             }
           ]
         },
