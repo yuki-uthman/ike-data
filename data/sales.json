@@ -25102,7 +25102,7 @@
     },
     {
       "date": "2027-01-01",
-      "generatedAt": "2027-01-01T09:31:01Z",
+      "generatedAt": "2027-01-01T09:42:09Z",
       "pos": {
         "total": 0,
         "count": 0
@@ -25133,7 +25133,14 @@
         "count": 0
       },
       "cashOutTransactions": [],
-      "till": null
+      "till": {
+        "opening": 2481.0,
+        "expectedClosing": 2481.0,
+        "counted": null,
+        "difference": null,
+        "closed": false,
+        "sessionCount": 1
+      }
     }
   ]
 }
