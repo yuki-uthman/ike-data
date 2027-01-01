@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T09:45:43Z",
+  "generatedAt": "2027-01-01T10:01:07Z",
   "cash": {
-    "total": 0,
-    "count": 0
+    "total": 1250.0,
+    "count": 1
   },
   "transfer": {
     "total": 0,
@@ -15,8 +15,37 @@
     "total": 0,
     "count": 0
   },
-  "transactions": [],
-  "methodsSeen": [],
+  "transactions": [
+    {
+      "ref": "Ike - 001032",
+      "customer": "Walk-in",
+      "amount": 1250.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "14:47",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[90048] Milkshake Powder Belgian Chocolate",
+          "qty": 4.0,
+          "total": 1120.0
+        },
+        {
+          "name": "Paper straw 12 mm 100 pcs(bundle)",
+          "qty": 2.0,
+          "total": 130.0
+        }
+      ]
+    }
+  ],
+  "methodsSeen": [
+    {
+      "name": "Cash",
+      "method": "cash",
+      "count": 1,
+      "total": 1250.0
+    }
+  ],
   "cashOut": {
     "total": 0,
     "count": 0
@@ -24,7 +53,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2481.0,
-    "expectedClosing": 2481.0,
+    "expectedClosing": 3731.0,
     "counted": null,
     "difference": null,
     "closed": false,
