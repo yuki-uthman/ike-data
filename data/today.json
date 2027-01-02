@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T09:30:58Z",
+  "generatedAt": "2027-01-02T09:45:42Z",
   "cash": {
     "total": 2814.0,
     "count": 3
   },
   "transfer": {
-    "total": 14600.0,
-    "count": 7
+    "total": 16375.0,
+    "count": 8
   },
   "other": {
     "total": 0,
@@ -218,6 +218,27 @@
       ]
     },
     {
+      "ref": "INV/2027/00008",
+      "customer": "Menaa Mart O-11",
+      "amount": 1775.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "14:37",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
+          "qty": 3.0,
+          "total": 1065.0
+        },
+        {
+          "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
+          "qty": 2.0,
+          "total": 710.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2027/00006",
       "customer": "Secret Desire Q-4",
       "amount": 1135.0,
@@ -316,8 +337,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 7,
-      "total": 14600.0
+      "count": 8,
+      "total": 16375.0
     },
     {
       "name": "Cash",
