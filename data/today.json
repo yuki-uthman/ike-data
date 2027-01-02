@@ -2,10 +2,10 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T11:45:41Z",
+  "generatedAt": "2027-01-02T12:01:07Z",
   "cash": {
-    "total": 3111.0,
-    "count": 4
+    "total": 3261.0,
+    "count": 5
   },
   "transfer": {
     "total": 16445.0,
@@ -307,6 +307,22 @@
       ]
     },
     {
+      "ref": "Ike - 001046",
+      "customer": "Walk-in",
+      "amount": 150.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "16:51",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[A16] Plastic Container A16",
+          "qty": 50.0,
+          "total": 150.0
+        }
+      ]
+    },
+    {
       "ref": "Ike - 001044",
       "customer": "Walk-in",
       "amount": 95.0,
@@ -380,8 +396,8 @@
     {
       "name": "Cash",
       "method": "cash",
-      "count": 4,
-      "total": 3111.0
+      "count": 5,
+      "total": 3261.0
     },
     {
       "name": "Bank Transfer",
@@ -397,7 +413,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2619.0,
-    "expectedClosing": 5730.0,
+    "expectedClosing": 5880.0,
     "counted": null,
     "difference": null,
     "closed": false,
