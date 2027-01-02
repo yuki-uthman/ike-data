@@ -24963,7 +24963,7 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T04:01:16Z",
+      "generatedAt": "2027-01-02T04:15:42Z",
       "pos": {
         "total": 0,
         "count": 0
@@ -24973,8 +24973,8 @@
         "count": 0
       },
       "pendingQuotations": {
-        "total": 0,
-        "count": 0
+        "total": 2130.0,
+        "count": 1
       },
       "cash": {
         "total": 0,
@@ -24994,7 +24994,14 @@
         "count": 0
       },
       "cashOutTransactions": [],
-      "till": null
+      "till": {
+        "opening": 2619.0,
+        "expectedClosing": 2619.0,
+        "counted": null,
+        "difference": null,
+        "closed": false,
+        "sessionCount": 1
+      }
     }
   ]
 }
