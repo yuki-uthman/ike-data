@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T05:31:21Z",
+  "generatedAt": "2027-01-02T05:45:41Z",
   "cash": {
-    "total": 0,
-    "count": 0
+    "total": 9.0,
+    "count": 1
   },
   "transfer": {
-    "total": 7630.0,
-    "count": 3
+    "total": 10270.0,
+    "count": 4
   },
   "other": {
     "total": 0,
@@ -83,6 +83,32 @@
       ]
     },
     {
+      "ref": "INV/2027/00003",
+      "customer": "Onirique B-12",
+      "amount": 2640.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "10:39",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 6.0,
+          "total": 1320.0
+        },
+        {
+          "name": "[06705] Milkshake Powder Vanilla",
+          "qty": 3.0,
+          "total": 660.0
+        },
+        {
+          "name": "[90037] Milkshake Powder Blueberry",
+          "qty": 3.0,
+          "total": 660.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2027/00002",
       "customer": "Ali Rizvy, V.Thaiz(36)",
       "amount": 2500.0,
@@ -118,14 +144,36 @@
           "total": 1065.0
         }
       ]
+    },
+    {
+      "ref": "Ike - 001043",
+      "customer": "Walk-in",
+      "amount": 9.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "10:35",
+      "source": "pos",
+      "lines": [
+        {
+          "name": "[5069] Aluminium Foil Container Round 5069 Loose",
+          "qty": 3.0,
+          "total": 9.0
+        }
+      ]
     }
   ],
   "methodsSeen": [
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 3,
-      "total": 7630.0
+      "count": 4,
+      "total": 10270.0
+    },
+    {
+      "name": "Cash",
+      "method": "cash",
+      "count": 1,
+      "total": 9.0
     }
   ],
   "cashOut": {
@@ -135,7 +183,7 @@
   "cashOutTransactions": [],
   "till": {
     "opening": 2619.0,
-    "expectedClosing": 2619.0,
+    "expectedClosing": 2628.0,
     "counted": null,
     "difference": null,
     "closed": false,

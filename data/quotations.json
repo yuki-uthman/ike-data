@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T05:31:30Z",
-  "openCount": 250,
-  "openTotal": 2920256.2,
-  "quotationCount": 172,
-  "quotationTotal": 1914536.75,
+  "generatedAt": "2027-01-02T05:45:51Z",
+  "openCount": 249,
+  "openTotal": 2917616.2,
+  "quotationCount": 171,
+  "quotationTotal": 1911896.75,
   "orderCount": 78,
   "orderTotal": 1005719.45,
   "days": [
@@ -767,9 +767,9 @@
     },
     {
       "date": "2026-12-31",
-      "count": 4,
-      "outstanding": 17810.0,
-      "total": 17810.0
+      "count": 3,
+      "outstanding": 15170.0,
+      "total": 15170.0
     },
     {
       "date": "2027-01-01",
@@ -884,35 +884,6 @@
           "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
           "qty": 10.0,
           "total": 3550.0
-        }
-      ]
-    },
-    {
-      "id": 1395,
-      "ref": "S01399",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-31",
-      "expires": "2027-01-30",
-      "total": 2640.0,
-      "settled": 0.0,
-      "outstanding": 2640.0,
-      "lines": [
-        {
-          "name": "[90036] Milkshake Powder Chocolate",
-          "qty": 6.0,
-          "total": 1320.0
-        },
-        {
-          "name": "[06705] Milkshake Powder Vanilla",
-          "qty": 3.0,
-          "total": 660.0
-        },
-        {
-          "name": "[90037] Milkshake Powder Blueberry",
-          "qty": 3.0,
-          "total": 660.0
         }
       ]
     },
