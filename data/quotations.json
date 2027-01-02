@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T08:45:56Z",
-  "openCount": 249,
-  "openTotal": 2916326.2,
-  "quotationCount": 171,
-  "quotationTotal": 1910606.75,
+  "generatedAt": "2027-01-02T09:01:37Z",
+  "openCount": 251,
+  "openTotal": 2918346.2,
+  "quotationCount": 173,
+  "quotationTotal": 1912626.75,
   "orderCount": 78,
   "orderTotal": 1005719.45,
   "days": [
@@ -779,9 +779,9 @@
     },
     {
       "date": "2027-01-02",
-      "count": 2,
-      "outstanding": 11770.0,
-      "total": 11770.0
+      "count": 4,
+      "outstanding": 13790.0,
+      "total": 13790.0
     }
   ],
   "quotations": [
@@ -830,6 +830,59 @@
           "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
           "qty": 2.0,
           "total": 710.0
+        }
+      ]
+    },
+    {
+      "id": 1411,
+      "ref": "S01415",
+      "kind": "quotation",
+      "customer": "Secret Desire",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2027-01-02",
+      "expires": "2027-02-01",
+      "total": 1135.0,
+      "settled": 0.0,
+      "outstanding": 1135.0,
+      "lines": [
+        {
+          "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
+          "qty": 1.0,
+          "total": 355.0
+        },
+        {
+          "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
+          "qty": 1.0,
+          "total": 255.0
+        },
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+          "qty": 2.0,
+          "total": 360.0
+        },
+        {
+          "name": "[1069257] Soklin Floor Cleaner Rose (Pink / Merah) - Case (12pcs, 400 ml)",
+          "qty": 1.0,
+          "total": 165.0
+        }
+      ]
+    },
+    {
+      "id": 1410,
+      "ref": "S01414",
+      "kind": "quotation",
+      "customer": "Koobe E-08",
+      "salesperson": "Ike.Salesperson@Gmail.Com",
+      "date": "2027-01-02",
+      "expires": "2027-02-01",
+      "total": 885.0,
+      "settled": 0.0,
+      "outstanding": 885.0,
+      "lines": [
+        {
+          "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+          "qty": 1.0,
+          "total": 885.0
         }
       ]
     },

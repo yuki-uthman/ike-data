@@ -24963,7 +24963,7 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T08:45:47Z",
+      "generatedAt": "2027-01-02T09:01:24Z",
       "pos": {
         "total": 104.0,
         "count": 2
@@ -24973,8 +24973,8 @@
         "count": 6
       },
       "pendingQuotations": {
-        "total": 11770.0,
-        "count": 2
+        "total": 13790.0,
+        "count": 4
       },
       "cash": {
         "total": 2814.0,
