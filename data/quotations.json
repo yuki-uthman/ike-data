@@ -1,13 +1,13 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T12:01:17Z",
+  "generatedAt": "2027-01-02T12:15:52Z",
   "openCount": 251,
-  "openTotal": 2922621.2,
-  "quotationCount": 173,
-  "quotationTotal": 1916901.75,
-  "orderCount": 78,
-  "orderTotal": 1005719.45,
+  "openTotal": 2922921.2,
+  "quotationCount": 172,
+  "quotationTotal": 1913631.75,
+  "orderCount": 79,
+  "orderTotal": 1009289.45,
   "days": [
     {
       "date": "2026-08-27",
@@ -780,8 +780,8 @@
     {
       "date": "2027-01-02",
       "count": 4,
-      "outstanding": 18065.0,
-      "total": 18065.0
+      "outstanding": 18365.0,
+      "total": 18365.0
     }
   ],
   "quotations": [
@@ -812,14 +812,14 @@
     {
       "id": 1415,
       "ref": "S01419",
-      "kind": "quotation",
+      "kind": "order",
       "customer": "Finifen Rose  I-2",
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2027-01-02",
       "expires": "2027-02-01",
-      "total": 3420.0,
+      "total": 3570.0,
       "settled": 0.0,
-      "outstanding": 3420.0,
+      "outstanding": 3570.0,
       "lines": [
         {
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
@@ -829,7 +829,7 @@
         {
           "name": "Wings Porcelain Cleaner Blue - Case (6pcs, 750 ml)",
           "qty": 10.0,
-          "total": 1650.0
+          "total": 1800.0
         }
       ]
     },
@@ -841,9 +841,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2027-01-02",
       "expires": "2027-02-01",
-      "total": 3070.0,
+      "total": 3220.0,
       "settled": 0.0,
-      "outstanding": 3070.0,
+      "outstanding": 3220.0,
       "lines": [
         {
           "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
@@ -858,7 +858,7 @@
         {
           "name": "Wings Porcelain Cleaner Blue - Case (6pcs, 750 ml)",
           "qty": 10.0,
-          "total": 1650.0
+          "total": 1800.0
         }
       ]
     },
