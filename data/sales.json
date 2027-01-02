@@ -24963,10 +24963,10 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T15:30:57Z",
+      "generatedAt": "2027-01-02T15:45:51Z",
       "pos": {
-        "total": 384.0,
-        "count": 5
+        "total": 534.0,
+        "count": 6
       },
       "regularSales": {
         "total": 25857.0,
@@ -24977,8 +24977,8 @@
         "count": 2
       },
       "cash": {
-        "total": 3261.0,
-        "count": 5
+        "total": 3411.0,
+        "count": 6
       },
       "transfer": {
         "total": 22980.0,
@@ -25349,6 +25349,22 @@
           ]
         },
         {
+          "ref": "Ike - 001048",
+          "customer": "Walk-in",
+          "amount": 150.0,
+          "method": "cash",
+          "rawMethod": "Cash",
+          "time": "20:45",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "[70143] Hook Slat 6\"",
+              "qty": 15.0,
+              "total": 150.0
+            }
+          ]
+        },
+        {
           "ref": "Ike - 001046",
           "customer": "Walk-in",
           "amount": 150.0,
@@ -25466,7 +25482,7 @@
       ],
       "till": {
         "opening": 2619.0,
-        "expectedClosing": 5840.0,
+        "expectedClosing": 5990.0,
         "counted": null,
         "difference": null,
         "closed": false,
