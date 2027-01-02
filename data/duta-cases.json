@@ -3,8 +3,8 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T09:16:05Z",
-  "totalCases": 892.0,
+  "generatedAt": "2027-01-02T09:31:15Z",
+  "totalCases": 897.0,
   "quoted": {
     "cases": 196.0,
     "orders": 18
@@ -96,9 +96,9 @@
       "size": "140 gr",
       "pack": "16 pcs",
       "active": true,
-      "cases": 34.0,
+      "cases": 35.0,
       "profitBasis": "sold",
-      "profitPct": 18.7
+      "profitPct": 18.8
     },
     {
       "id": 2032,
@@ -106,9 +106,9 @@
       "size": "140 gr",
       "pack": "16 pcs",
       "active": true,
-      "cases": 65.0,
+      "cases": 66.0,
       "profitBasis": "sold",
-      "profitPct": 18.5
+      "profitPct": 18.2
     },
     {
       "id": 2078,
@@ -176,7 +176,7 @@
       "size": "400 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 6.0,
+      "cases": 7.0,
       "profitBasis": "sold",
       "profitPct": 11.6
     },
@@ -296,7 +296,7 @@
       "size": "360 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 32.0,
+      "cases": 34.0,
       "profitBasis": "sold",
       "profitPct": 11.9
     },
@@ -377,17 +377,17 @@
           "productId": 2030,
           "cases": 30.0,
           "cost": 256.82,
-          "netPrice": 316.07,
-          "profitPerCase": 59.25,
-          "profit": 1777.5
+          "netPrice": 316.43,
+          "profitPerCase": 59.61,
+          "profit": 1788.3
         },
         {
           "productId": 2032,
           "cases": 60.0,
           "cost": 256.82,
-          "netPrice": 315.03,
-          "profitPerCase": 58.21,
-          "profit": 3492.6
+          "netPrice": 313.83,
+          "profitPerCase": 57.01,
+          "profit": 3420.6
         },
         {
           "productId": 2034,
@@ -568,17 +568,17 @@
           "productId": 2030,
           "cases": 70,
           "cost": 265.19,
-          "netPrice": 316.07,
-          "profitPerCase": 50.88,
-          "profit": 3561.6
+          "netPrice": 316.43,
+          "profitPerCase": 51.24,
+          "profit": 3586.8
         },
         {
           "productId": 2032,
           "cases": 100,
           "cost": 265.19,
-          "netPrice": 315.03,
-          "profitPerCase": 49.84,
-          "profit": 4984.0
+          "netPrice": 313.83,
+          "profitPerCase": 48.64,
+          "profit": 4864.0
         },
         {
           "productId": 2034,
@@ -1486,15 +1486,17 @@
     },
     {
       "date": "2027-01-02",
-      "cases": 14.0,
-      "orders": 2,
+      "cases": 19.0,
+      "orders": 3,
       "byProduct": {
-        "2030": 5.0,
-        "2032": 5.0,
+        "2030": 6.0,
+        "2032": 6.0,
         "2034": 1.0,
+        "2042": 1.0,
         "2044": 1.0,
         "2046": 1.0,
-        "2048": 1.0
+        "2048": 1.0,
+        "2062": 2.0
       }
     }
   ]

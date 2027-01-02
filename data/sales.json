@@ -24963,26 +24963,26 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T09:15:46Z",
+      "generatedAt": "2027-01-02T09:30:58Z",
       "pos": {
         "total": 104.0,
         "count": 2
       },
       "regularSales": {
-        "total": 15290.0,
-        "count": 6
+        "total": 17310.0,
+        "count": 8
       },
       "pendingQuotations": {
-        "total": 13790.0,
-        "count": 4
+        "total": 13545.0,
+        "count": 3
       },
       "cash": {
         "total": 2814.0,
         "count": 3
       },
       "transfer": {
-        "total": 12580.0,
-        "count": 5
+        "total": 14600.0,
+        "count": 7
       },
       "other": {
         "total": 0,
@@ -25187,6 +25187,53 @@
               "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
               "qty": 3.0,
               "total": 1065.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2027/00006",
+          "customer": "Secret Desire Q-4",
+          "amount": 1135.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:19",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (12pcs, 360 ml)",
+              "qty": 2.0,
+              "total": 360.0
+            },
+            {
+              "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
+              "qty": 1.0,
+              "total": 355.0
+            },
+            {
+              "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
+              "qty": 1.0,
+              "total": 255.0
+            },
+            {
+              "name": "[1069257] Soklin Floor Cleaner Rose (Pink / Merah) - Case (12pcs, 400 ml)",
+              "qty": 1.0,
+              "total": 165.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2027/00007",
+          "customer": "Koobe E-08",
+          "amount": 885.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "14:22",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 1.0,
+              "total": 885.0
             }
           ]
         },
