@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T10:16:05Z",
+  "generatedAt": "2027-01-02T10:31:07Z",
   "openCount": 249,
-  "openTotal": 2916326.2,
+  "openTotal": 2917976.2,
   "quotationCount": 171,
-  "quotationTotal": 1910606.75,
+  "quotationTotal": 1912256.75,
   "orderCount": 78,
   "orderTotal": 1005719.45,
   "days": [
@@ -780,8 +780,8 @@
     {
       "date": "2027-01-02",
       "count": 2,
-      "outstanding": 11770.0,
-      "total": 11770.0
+      "outstanding": 13420.0,
+      "total": 13420.0
     }
   ],
   "quotations": [
@@ -817,9 +817,9 @@
       "salesperson": "Ike.Salesperson@Gmail.Com",
       "date": "2027-01-02",
       "expires": "2027-02-01",
-      "total": 1420.0,
+      "total": 3070.0,
       "settled": 0.0,
-      "outstanding": 1420.0,
+      "outstanding": 3070.0,
       "lines": [
         {
           "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
@@ -830,6 +830,11 @@
           "name": "Maitos Tortilla Chips Corn Chilli - Case (16pcs, 140 gr)",
           "qty": 2.0,
           "total": 710.0
+        },
+        {
+          "name": "Wings Porcelain Cleaner Blue - Case (6pcs, 750 ml)",
+          "qty": 10.0,
+          "total": 1650.0
         }
       ]
     },
