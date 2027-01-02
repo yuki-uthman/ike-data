@@ -24963,14 +24963,14 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T04:45:44Z",
+      "generatedAt": "2027-01-02T05:01:09Z",
       "pos": {
         "total": 0,
         "count": 0
       },
       "regularSales": {
-        "total": 5130.0,
-        "count": 2
+        "total": 7630.0,
+        "count": 3
       },
       "pendingQuotations": {
         "total": 2710.0,
@@ -24981,8 +24981,8 @@
         "count": 0
       },
       "transfer": {
-        "total": 5130.0,
-        "count": 2
+        "total": 7630.0,
+        "count": 3
       },
       "other": {
         "total": 0,
@@ -25052,6 +25052,22 @@
               "name": "Nitto Wafer Chocolate - Case (20 bundles, 17 gr)",
               "qty": 1.0,
               "total": 460.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2027/00002",
+          "customer": "Ali Rizvy, V.Thaiz(36)",
+          "amount": 2500.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "09:48",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[RD8-WHT-SSP-1950-X01] #RD8 White Single Side Perforated 1950mm x1",
+              "qty": 1.0,
+              "total": 2500.0
             }
           ]
         },
