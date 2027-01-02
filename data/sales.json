@@ -24963,10 +24963,10 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T15:01:12Z",
+      "generatedAt": "2027-01-02T15:15:59Z",
       "pos": {
-        "total": 324.0,
-        "count": 4
+        "total": 384.0,
+        "count": 5
       },
       "regularSales": {
         "total": 22952.0,
@@ -24981,8 +24981,8 @@
         "count": 5
       },
       "transfer": {
-        "total": 20015.0,
-        "count": 10
+        "total": 20075.0,
+        "count": 11
       },
       "other": {
         "total": 0,
@@ -25360,6 +25360,22 @@
               "name": "Wings Porcelain Cleaner Blue (750 ml)",
               "qty": 2.0,
               "total": 70.0
+            }
+          ]
+        },
+        {
+          "ref": "Ike - 001047",
+          "customer": "Walk-in",
+          "amount": 60.0,
+          "method": "transfer",
+          "rawMethod": "Bank Transfer",
+          "time": "20:09",
+          "source": "pos",
+          "lines": [
+            {
+              "name": "Hanger Plastic A17 - Bundle (6pcs)",
+              "qty": 2.0,
+              "total": 60.0
             }
           ]
         },
