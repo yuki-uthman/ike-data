@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T15:16:10Z",
-  "openCount": 250,
-  "openTotal": 2919351.2,
-  "quotationCount": 172,
-  "quotationTotal": 1913631.75,
+  "generatedAt": "2027-01-02T15:31:05Z",
+  "openCount": 247,
+  "openTotal": 2916446.2,
+  "quotationCount": 169,
+  "quotationTotal": 1910726.75,
   "orderCount": 78,
   "orderTotal": 1005719.45,
   "days": [
@@ -767,9 +767,9 @@
     },
     {
       "date": "2026-12-31",
-      "count": 3,
-      "outstanding": 15170.0,
-      "total": 15170.0
+      "count": 1,
+      "outstanding": 13490.0,
+      "total": 13490.0
     },
     {
       "date": "2027-01-01",
@@ -779,9 +779,9 @@
     },
     {
       "date": "2027-01-02",
-      "count": 3,
-      "outstanding": 14795.0,
-      "total": 14795.0
+      "count": 2,
+      "outstanding": 13570.0,
+      "total": 13570.0
     }
   ],
   "quotations": [
@@ -839,25 +839,6 @@
       ]
     },
     {
-      "id": 1414,
-      "ref": "S01418",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2027-01-02",
-      "expires": "2027-02-01",
-      "total": 1225.0,
-      "settled": 0.0,
-      "outstanding": 1225.0,
-      "lines": [
-        {
-          "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
-          "qty": 1.0,
-          "total": 1225.0
-        }
-      ]
-    },
-    {
       "id": 1397,
       "ref": "S01401",
       "kind": "quotation",
@@ -888,44 +869,6 @@
           "name": "Soklin Softergent Lavender Lily (Purple) - Case (12pcs, 700 gr)",
           "qty": 10.0,
           "total": 3550.0
-        }
-      ]
-    },
-    {
-      "id": 1400,
-      "ref": "S01404",
-      "kind": "quotation",
-      "customer": "United Huvadhoo Holding PVT LTD",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-31",
-      "expires": "2027-01-30",
-      "total": 1296.0,
-      "settled": 0.0,
-      "outstanding": 1296.0,
-      "lines": [
-        {
-          "name": "[LG103509-C72] Glass LG-103509 (LG-35) 256ml (Case 72pcs)",
-          "qty": 1.0,
-          "total": 1296.0
-        }
-      ]
-    },
-    {
-      "id": 1399,
-      "ref": "S01403",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2026-12-31",
-      "expires": "2027-01-30",
-      "total": 384.0,
-      "settled": 0.0,
-      "outstanding": 384.0,
-      "lines": [
-        {
-          "name": "[01963] Ocean connexion double rock 350ml",
-          "qty": 12.0,
-          "total": 384.0
         }
       ]
     },

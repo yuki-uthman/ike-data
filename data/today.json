@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T15:15:59Z",
+  "generatedAt": "2027-01-02T15:30:57Z",
   "cash": {
     "total": 3261.0,
     "count": 5
   },
   "transfer": {
-    "total": 20075.0,
-    "count": 11
+    "total": 22980.0,
+    "count": 14
   },
   "other": {
     "total": 0,
@@ -260,6 +260,38 @@
       ]
     },
     {
+      "ref": "INV/2027/00011",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 1296.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:21",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[LG103509-C72] Glass LG-103509 (LG-35) 256ml (Case 72pcs)",
+          "qty": 1.0,
+          "total": 1296.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2027/00012",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 1225.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:24",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[83458-C48] Carnation Extra Evaporated Milk 385g (Case 48pcs)",
+          "qty": 1.0,
+          "total": 1225.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2027/00006",
       "customer": "Secret Desire Q-4",
       "amount": 1135.0,
@@ -303,6 +335,22 @@
           "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
           "qty": 1.0,
           "total": 885.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2027/00013",
+      "customer": "United Huvadhoo Holding PVT LTD",
+      "amount": 384.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "20:27",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[01963] Ocean connexion double rock 350ml",
+          "qty": 12.0,
+          "total": 384.0
         }
       ]
     },
@@ -427,8 +475,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 9,
-      "total": 19945.0
+      "count": 12,
+      "total": 22850.0
     },
     {
       "name": "Cash",
@@ -444,13 +492,28 @@
     }
   ],
   "cashOut": {
-    "total": 0,
-    "count": 0
+    "total": 40.0,
+    "count": 2
   },
-  "cashOutTransactions": [],
+  "cashOutTransactions": [
+    {
+      "reason": "Marker 15/- \u00b7 Water bottle 15/-",
+      "amount": 30.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:19"
+    },
+    {
+      "reason": "Gate pass--Nagarajan",
+      "amount": 10.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "20:20"
+    }
+  ],
   "till": {
     "opening": 2619.0,
-    "expectedClosing": 5880.0,
+    "expectedClosing": 5840.0,
     "counted": null,
     "difference": null,
     "closed": false,
