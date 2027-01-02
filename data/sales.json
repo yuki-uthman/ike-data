@@ -24963,14 +24963,14 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T12:15:43Z",
+      "generatedAt": "2027-01-02T12:31:21Z",
       "pos": {
         "total": 324.0,
         "count": 4
       },
       "regularSales": {
-        "total": 19382.0,
-        "count": 10
+        "total": 22952.0,
+        "count": 11
       },
       "pendingQuotations": {
         "total": 14795.0,
@@ -24981,14 +24981,35 @@
         "count": 5
       },
       "transfer": {
-        "total": 16445.0,
-        "count": 9
+        "total": 20015.0,
+        "count": 10
       },
       "other": {
         "total": 0,
         "count": 0
       },
       "transactions": [
+        {
+          "ref": "INV/2027/00010",
+          "customer": "Finifen Rose  I-2",
+          "amount": 3570.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "17:16",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "Wings Porcelain Cleaner Blue - Case (6pcs, 750 ml)",
+              "qty": 10.0,
+              "total": 1800.0
+            },
+            {
+              "name": "Bagasse Plate 9\" Bio Based - Case (10 bundles/500pcs)",
+              "qty": 2.0,
+              "total": 1770.0
+            }
+          ]
+        },
         {
           "ref": "INV/2026/00877",
           "customer": "Zilaal Mart R-1",
