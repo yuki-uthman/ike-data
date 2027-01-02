@@ -1,11 +1,11 @@
 {
   "company": "MRH Investment",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T17:15:57Z",
-  "openCount": 248,
-  "openTotal": 2918084.2,
-  "quotationCount": 170,
-  "quotationTotal": 1912364.75,
+  "generatedAt": "2027-01-02T17:31:09Z",
+  "openCount": 247,
+  "openTotal": 2916446.2,
+  "quotationCount": 169,
+  "quotationTotal": 1910726.75,
   "orderCount": 78,
   "orderTotal": 1005719.45,
   "days": [
@@ -779,9 +779,9 @@
     },
     {
       "date": "2027-01-02",
-      "count": 3,
-      "outstanding": 15208.0,
-      "total": 15208.0
+      "count": 2,
+      "outstanding": 13570.0,
+      "total": 13570.0
     }
   ],
   "quotations": [
@@ -835,25 +835,6 @@
           "name": "Wings Porcelain Cleaner Blue - Case (6pcs, 750 ml)",
           "qty": 10.0,
           "total": 1800.0
-        }
-      ]
-    },
-    {
-      "id": 1417,
-      "ref": "S01421",
-      "kind": "quotation",
-      "customer": "Sales",
-      "salesperson": "Ike.Salesperson@Gmail.Com",
-      "date": "2027-01-02",
-      "expires": "2027-02-01",
-      "total": 1638.0,
-      "settled": 0.0,
-      "outstanding": 1638.0,
-      "lines": [
-        {
-          "name": "Sponge Green D6 4pcs",
-          "qty": 78.0,
-          "total": 1638.0
         }
       ]
     },

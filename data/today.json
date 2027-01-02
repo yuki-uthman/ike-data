@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T17:15:43Z",
+  "generatedAt": "2027-01-02T17:30:57Z",
   "cash": {
     "total": 3766.0,
     "count": 7
   },
   "transfer": {
-    "total": 23070.0,
-    "count": 15
+    "total": 24708.0,
+    "count": 16
   },
   "other": {
     "total": 0,
@@ -256,6 +256,22 @@
           "name": "Maitos Tortilla Chips Corn Bbq - Case (16pcs, 140 gr)",
           "qty": 2.0,
           "total": 710.0
+        }
+      ]
+    },
+    {
+      "ref": "INV/2027/00015",
+      "customer": "Sales",
+      "amount": 1638.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "22:19",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "Sponge Green D6 4pcs",
+          "qty": 78.0,
+          "total": 1638.0
         }
       ]
     },
@@ -523,8 +539,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 12,
-      "total": 22850.0
+      "count": 13,
+      "total": 24488.0
     },
     {
       "name": "Cash",
@@ -540,10 +556,17 @@
     }
   ],
   "cashOut": {
-    "total": 40.0,
-    "count": 2
+    "total": 4040.0,
+    "count": 3
   },
   "cashOutTransactions": [
+    {
+      "reason": "Owners drawing--Aisha mam.",
+      "amount": 4000.0,
+      "method": "cash",
+      "rawMethod": "Cash",
+      "time": "22:18"
+    },
     {
       "reason": "Marker 15/- \u00b7 Water bottle 15/-",
       "amount": 30.0,
@@ -561,7 +584,7 @@
   ],
   "till": {
     "opening": 2619.0,
-    "expectedClosing": 6345.0,
+    "expectedClosing": 2345.0,
     "counted": null,
     "difference": null,
     "closed": false,
