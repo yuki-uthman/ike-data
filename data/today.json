@@ -2,14 +2,14 @@
   "company": "MRH Investment",
   "currency": "MVR",
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T06:30:56Z",
+  "generatedAt": "2027-01-02T06:45:43Z",
   "cash": {
     "total": 104.0,
     "count": 2
   },
   "transfer": {
-    "total": 10270.0,
-    "count": 4
+    "total": 12580.0,
+    "count": 5
   },
   "other": {
     "total": 0,
@@ -125,6 +125,37 @@
       ]
     },
     {
+      "ref": "INV/2027/00004",
+      "customer": "Blooms Supplies",
+      "amount": 2310.0,
+      "method": "transfer",
+      "rawMethod": "Bank",
+      "time": "11:38",
+      "source": "payment",
+      "lines": [
+        {
+          "name": "[56296] Milkshake Powder Cookies & Cream",
+          "qty": 4.0,
+          "total": 840.0
+        },
+        {
+          "name": "[90036] Milkshake Powder Chocolate",
+          "qty": 3.0,
+          "total": 630.0
+        },
+        {
+          "name": "[90038] Milkshake Powder Hazelnut Coffee",
+          "qty": 2.0,
+          "total": 420.0
+        },
+        {
+          "name": "[02440] Milkshake Powder Pistachio",
+          "qty": 2.0,
+          "total": 420.0
+        }
+      ]
+    },
+    {
       "ref": "INV/2027/00001",
       "customer": "Koobe E-08",
       "amount": 2130.0,
@@ -197,8 +228,8 @@
     {
       "name": "Bank",
       "method": "transfer",
-      "count": 4,
-      "total": 10270.0
+      "count": 5,
+      "total": 12580.0
     },
     {
       "name": "Cash",

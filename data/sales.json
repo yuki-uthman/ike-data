@@ -24963,26 +24963,26 @@
     },
     {
       "date": "2027-01-02",
-      "generatedAt": "2027-01-02T06:30:56Z",
+      "generatedAt": "2027-01-02T06:45:43Z",
       "pos": {
         "total": 104.0,
         "count": 2
       },
       "regularSales": {
-        "total": 10270.0,
-        "count": 4
+        "total": 12580.0,
+        "count": 5
       },
       "pendingQuotations": {
-        "total": 15370.0,
-        "count": 3
+        "total": 13060.0,
+        "count": 2
       },
       "cash": {
         "total": 104.0,
         "count": 2
       },
       "transfer": {
-        "total": 10270.0,
-        "count": 4
+        "total": 12580.0,
+        "count": 5
       },
       "other": {
         "total": 0,
@@ -25094,6 +25094,37 @@
               "name": "[RD8-WHT-SSP-1950-X01] #RD8 White Single Side Perforated 1950mm x1",
               "qty": 1.0,
               "total": 2500.0
+            }
+          ]
+        },
+        {
+          "ref": "INV/2027/00004",
+          "customer": "Blooms Supplies",
+          "amount": 2310.0,
+          "method": "transfer",
+          "rawMethod": "Bank",
+          "time": "11:38",
+          "source": "payment",
+          "lines": [
+            {
+              "name": "[56296] Milkshake Powder Cookies & Cream",
+              "qty": 4.0,
+              "total": 840.0
+            },
+            {
+              "name": "[90036] Milkshake Powder Chocolate",
+              "qty": 3.0,
+              "total": 630.0
+            },
+            {
+              "name": "[90038] Milkshake Powder Hazelnut Coffee",
+              "qty": 2.0,
+              "total": 420.0
+            },
+            {
+              "name": "[02440] Milkshake Powder Pistachio",
+              "qty": 2.0,
+              "total": 420.0
             }
           ]
         },
