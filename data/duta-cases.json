@@ -3,10 +3,10 @@
   "supplier": "CV Duta",
   "unit": "case",
   "currency": "MVR",
-  "generatedAt": "2027-01-02T08:31:19Z",
-  "totalCases": 884.0,
+  "generatedAt": "2027-01-02T08:46:02Z",
+  "totalCases": 892.0,
   "quoted": {
-    "cases": 195.0,
+    "cases": 191.0,
     "orders": 17
   },
   "products": [
@@ -96,9 +96,9 @@
       "size": "140 gr",
       "pack": "16 pcs",
       "active": true,
-      "cases": 32.0,
+      "cases": 34.0,
       "profitBasis": "sold",
-      "profitPct": 18.5
+      "profitPct": 18.7
     },
     {
       "id": 2032,
@@ -106,9 +106,9 @@
       "size": "140 gr",
       "pack": "16 pcs",
       "active": true,
-      "cases": 63.0,
+      "cases": 65.0,
       "profitBasis": "sold",
-      "profitPct": 18.4
+      "profitPct": 18.5
     },
     {
       "id": 2078,
@@ -156,9 +156,9 @@
       "size": "800 ml",
       "pack": "6 pcs",
       "active": true,
-      "cases": 28.0,
+      "cases": 29.0,
       "profitBasis": "sold",
-      "profitPct": 10.9
+      "profitPct": 11.3
     },
     {
       "id": 2038,
@@ -196,9 +196,9 @@
       "size": "820 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 0.0,
-      "profitBasis": "list",
-      "profitPct": 9.3
+      "cases": 1.0,
+      "profitBasis": "sold",
+      "profitPct": 35.3
     },
     {
       "id": 2046,
@@ -206,9 +206,9 @@
       "size": "820 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 19.0,
+      "cases": 20.0,
       "profitBasis": "sold",
-      "profitPct": 9.3
+      "profitPct": 11.0
     },
     {
       "id": 2048,
@@ -216,9 +216,9 @@
       "size": "820 ml",
       "pack": "12 pcs",
       "active": true,
-      "cases": 29.0,
+      "cases": 30.0,
       "profitBasis": "sold",
-      "profitPct": 9.3
+      "profitPct": 10.5
     },
     {
       "id": 2050,
@@ -377,25 +377,25 @@
           "productId": 2030,
           "cases": 30.0,
           "cost": 256.82,
-          "netPrice": 315.28,
-          "profitPerCase": 58.46,
-          "profit": 1753.8
+          "netPrice": 316.07,
+          "profitPerCase": 59.25,
+          "profit": 1777.5
         },
         {
           "productId": 2032,
           "cases": 60.0,
           "cost": 256.82,
-          "netPrice": 314.6,
-          "profitPerCase": 57.78,
-          "profit": 3466.8
+          "netPrice": 315.03,
+          "profitPerCase": 58.21,
+          "profit": 3492.6
         },
         {
           "productId": 2034,
           "cases": 50.0,
           "cost": 131.74,
-          "netPrice": 147.88,
-          "profitPerCase": 16.14,
-          "profit": 807.0
+          "netPrice": 148.53,
+          "profitPerCase": 16.79,
+          "profit": 839.5
         },
         {
           "productId": 2036,
@@ -433,25 +433,25 @@
           "productId": 2044,
           "cases": 1.0,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 22.64
+          "netPrice": 342.59,
+          "profitPerCase": 120.79,
+          "profit": 120.79
         },
         {
           "productId": 2046,
           "cases": 20.0,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 452.8
+          "netPrice": 249.35,
+          "profitPerCase": 27.55,
+          "profit": 551.0
         },
         {
           "productId": 2048,
           "cases": 30.0,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 679.2
+          "netPrice": 247.72,
+          "profitPerCase": 25.92,
+          "profit": 777.6
         },
         {
           "productId": 2050,
@@ -568,25 +568,25 @@
           "productId": 2030,
           "cases": 70,
           "cost": 265.19,
-          "netPrice": 315.28,
-          "profitPerCase": 50.09,
-          "profit": 3506.3
+          "netPrice": 316.07,
+          "profitPerCase": 50.88,
+          "profit": 3561.6
         },
         {
           "productId": 2032,
           "cases": 100,
           "cost": 265.19,
-          "netPrice": 314.6,
-          "profitPerCase": 49.41,
-          "profit": 4941.0
+          "netPrice": 315.03,
+          "profitPerCase": 49.84,
+          "profit": 4984.0
         },
         {
           "productId": 2034,
           "cases": 140,
           "cost": 131.74,
-          "netPrice": 147.88,
-          "profitPerCase": 16.14,
-          "profit": 2259.6
+          "netPrice": 148.53,
+          "profitPerCase": 16.79,
+          "profit": 2350.6
         },
         {
           "productId": 2038,
@@ -608,25 +608,25 @@
           "productId": 2044,
           "cases": 190,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 4301.6
+          "netPrice": 342.59,
+          "profitPerCase": 120.79,
+          "profit": 22950.1
         },
         {
           "productId": 2046,
           "cases": 190,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 4301.6
+          "netPrice": 249.35,
+          "profitPerCase": 27.55,
+          "profit": 5234.5
         },
         {
           "productId": 2048,
           "cases": 180,
           "cost": 221.8,
-          "netPrice": 244.44,
-          "profitPerCase": 22.64,
-          "profit": 4075.2
+          "netPrice": 247.72,
+          "profitPerCase": 25.92,
+          "profit": 4665.6
         },
         {
           "productId": 2062,
@@ -1486,11 +1486,15 @@
     },
     {
       "date": "2027-01-02",
-      "cases": 6.0,
-      "orders": 1,
+      "cases": 14.0,
+      "orders": 2,
       "byProduct": {
-        "2030": 3.0,
-        "2032": 3.0
+        "2030": 5.0,
+        "2032": 5.0,
+        "2034": 1.0,
+        "2044": 1.0,
+        "2046": 1.0,
+        "2048": 1.0
       }
     }
   ]
